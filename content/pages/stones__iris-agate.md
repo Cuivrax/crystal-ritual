@@ -60,7 +60,7 @@ Iris agate is a banded agate whose silica layers are so fine that light shining 
 | Sun | Unknown |
 | Heat | Unknown |
 | Chemicals | Brief only |
-| Salt | Unknown |
+| Salt | Brief only |
 | Toxic to handle | Low risk. Cutting dust is a silica hazard |
 | Scratches | OK, it is hard enough for most jewelry |
 | Price range | Modest, like most agate. Set by the strength of the rainbow, the size and the cutting |
@@ -167,7 +167,7 @@ Most of the care data for iris agate is still Unknown, so we stay gentle. Here i
 - **Water.** Unknown. We found no reference source on washing iris agate. A soft dry cloth is the gentle default. Chalcedony is relatively porous, which is why it takes dye so easily, one more reason not to soak a slice until a source says it is safe.
 - **Sun.** Unknown.
 - **Heat.** Unknown.
-- **Salt.** Unknown.
+- **Salt.** Brief only. Agate is porous and absorbs liquids, so keep salt water contact brief.
 
 ### Can Iris Agate Go in Salt Water or the Sun?
 

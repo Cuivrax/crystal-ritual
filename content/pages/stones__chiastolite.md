@@ -58,10 +58,10 @@ Chiastolite is a variety of the mineral andalusite whose crystals hide a natural
 | What makes the cross | Carbon (graphite), sometimes clay, gathered along the crystal's axes |
 | Transparency | Opaque |
 | Main sources | Spain (Asturias), Portugal, China, Australia, Russia and the US (California, Massachusetts) |
-| Water | Unknown |
+| Water | OK |
 | Sun | Unknown |
 | Salt | Unknown |
-| Toxic to handle | Unknown for chiastolite. No known risk for andalusite in general |
+| Toxic to handle | OK |
 | Common fakes | None documented. Staurolite is a different cross stone |
 | Price range | One tumbled listing about $10 (see Price Guide) |
 | Birthstone | None on the modern list |
@@ -160,14 +160,14 @@ Sold in a kit as "rare"? Chiastolite is abundant around Boal, so a cheap piece c
 
 ## How to Care for Chiastolite
 
-Our care data has no rating for chiastolite yet. Every field below is Unknown, and the [Care Checker](/tools/crystal-care-checker/) shows the same.
+Most of our care data for chiastolite comes from its parent mineral, andalusite. Sun and salt stay Unknown, and the [Care Checker](/tools/crystal-care-checker/) shows the same.
 
-- **Water.** Unknown. For gem andalusite, the usual advice is a soft brush, mild detergent and warm water. Chiastolite is softer, and many Asturian pieces are partly altered to mica and clay, so we wipe it with a damp cloth and dry it rather than soak it.
+- **Water.** OK. For andalusite in general, the International Gem Society recommends washing with warm water and mild detergent.
 - **Sun.** Unknown. We found no reference source on light and chiastolite.
-- **Heat.** Unknown. In gem andalusite, inclusions could shatter if heated or vibrated, so skip ultrasonic cleaners and steam.
+- **Heat.** Brief only. For andalusite in general, the International Gem Society warns that inclusions could shatter if the stone is heated.
 - **Salt.** Unknown. Some guides suggest burying chiastolite in dry salt overnight or cleaning it in salted water. Our data cannot clear that, so skip it.
-- **Toxicity.** Unknown for chiastolite. No toxicity risk is known for andalusite. Our house rule still keeps it out of drinking water, like every stone our data has not cleared.
-- **Storage.** Unknown. Our data has no rule, but at 5 to 5.5 a slice can be scratched by harder stones such as quartz, so a pouch of its own is our habit.
+- **Toxicity.** OK. For andalusite in general, the International Gem Society lists no known toxicity risk.
+- **Storage.** Brief only. For andalusite in general, the International Gem Society says it has distinct cleavage and is brittle.
 
 Some guides say chiastolite can be submerged in water, or charged in the sun for two hours. With no source behind either, our care data wins, and the gentle way costs you nothing.
 

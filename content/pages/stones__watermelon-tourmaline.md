@@ -47,7 +47,7 @@ Watermelon tourmaline is a single tourmaline crystal that grew pink or red at it
 | Color cause | Manganese for the pink, iron and possibly titanium for the green |
 | Main sources | Brazil, Maine and California, plus Afghanistan, Madagascar, Namibia and Nigeria |
 | Our ladder | Natural, sometimes treated (heated or irradiated). Glass and plastic imitations exist |
-| Water | Unknown for soaking. Washing with warm soapy water is OK |
+| Water | OK |
 | Sun | OK, except irradiated color |
 | Heat | Avoid |
 | Chemicals | OK |
@@ -151,7 +151,7 @@ A price far below the market is one more warning sign. Ask the seller three ques
 
 **Mineral Fact.** With a hardness of 7 to 7.5, no cleavage and only slight brittleness, tourmaline makes a good stone for everyday jewelry. Its toughness is rated fair.
 
-- **Water.** Unknown for soaking. The reference advice covers washing only.
+- **Water.** OK. For tourmaline in general, the International Gem Society recommends warm water, detergent and a soft brush.
 - **Cleaning.** OK. Warm, soapy water is the best way to clean tourmaline, and ultrasonic and steam cleaners are not recommended.
 - **Sun.** OK. Tourmaline is generally stable to light. The exception is color created by irradiation, which can fade with bright light or heat.
 - **Heat.** Avoid. High heat can alter the color, and sudden temperature change can crack the stone.
@@ -162,7 +162,7 @@ A price far below the market is one more warning sign. Ask the seller three ques
 
 ### Can Watermelon Tourmaline Go in Water or Sun?
 
-A wash in warm soapy water, yes. A long soak or a monthly session under running water, as one German site suggests, has no reference guidance behind it, so our Care Checker rates water Unknown. Sun is the easier one. Tourmaline is generally stable to light, so a few hours on the sill is fine unless the color came from irradiation. Skip salt, which is also Unknown, and skip drinking elixirs too. Check your exact piece in the [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data, with the reason and the source.
+A wash in warm soapy water, yes. A long soak or a monthly session under running water, as one German site suggests, has no reference guidance behind it, so our Care Checker rates washing OK and leaves the long soak out. Sun is the easier one. Tourmaline is generally stable to light, so a few hours on the sill is fine unless the color came from irradiation. Skip salt, which is also Unknown, and skip drinking elixirs too. Check your exact piece in the [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data, with the reason and the source.
 
 ## Watermelon Tourmaline vs Look-Alikes
 

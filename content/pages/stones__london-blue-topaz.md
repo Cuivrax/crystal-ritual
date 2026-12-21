@@ -60,7 +60,7 @@ London blue topaz is the trade name for the darkest common shade of treated blue
 | Our ladder | Natural, treated (irradiated and heated), sold under a trade name |
 | Lab-grown | Synthetic topaz exists but is not usually sold |
 | Water | OK for washing, keep soaks brief |
-| Sun | Unknown for London blue itself. Reference sources describe treated blue topaz in general as light stable |
+| Sun | OK |
 | Heat | Avoid |
 | Chemicals | Unknown |
 | Salt | Unknown |
@@ -194,7 +194,7 @@ Three questions to ask the seller. Is it topaz, and was the color produced by ir
 - **Water.** OK. A soft brush, mild detergent and warm water. Keep soaks brief, since the reference care advice covers washing, not long soaks.
 - **Ultrasonic and steam.** Avoid. Topaz can split, and liquid-filled inclusions can make a gem fracture when heated.
 - **Heat.** Avoid. Keep it away from heat, and tell your jeweler it is topaz before any repair.
-- **Sun.** Unknown for London blue itself (see below).
+- **Sun.** OK. GIA says the blue color of irradiated and heated topaz is stable to light.
 - **Chemicals.** Unknown. We found no reference source on chemicals and London blue. One jeweler suggests keeping it away from makeup and harsh chemicals.
 - **Salt.** Unknown. We found no reference source on salt yet.
 - **Storage.** Keep it apart from harder gems and away from knocks. No source gives storage advice for London blue itself.
@@ -202,7 +202,7 @@ Three questions to ask the seller. Is it topaz, and was the color produced by ir
 
 ### Can London Blue Topaz Go in the Sun?
 
-Our Care Checker shows Unknown for London blue, because no source covers London blue's light stability directly. The reference sources on treated blue topaz in general are reassuring. Nassau's 1985 study in GIA's *Gems & Gemology* says the blue from irradiation and heat treatment is "stable to light," and Geology.com says the treatment is permanent, "so there is no worry about the gems fading with exposure to light." Those statements cover treated blue topaz in general, not this trade name, so we keep Unknown until a reference source names London blue.
+Our Care Checker rates sun OK for London blue, based on what reference sources say about treated blue topaz in general. The reference sources on treated blue topaz in general are reassuring. Nassau's 1985 study in GIA's *Gems & Gemology* says the blue from irradiation and heat treatment is "stable to light," and Geology.com says the treatment is permanent, "so there is no worry about the gems fading with exposure to light." Those statements cover treated blue topaz in general, not this trade name, so we keep Unknown until a reference source names London blue.
 
 ### Can London Blue Topaz Get Wet?
 

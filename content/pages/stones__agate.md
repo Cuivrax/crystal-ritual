@@ -58,7 +58,8 @@ Agate is a banded, translucent variety of chalcedony, the microcrystalline form 
 | Colors | Brown, white, red, gray, pink, black and yellow, usually in bands |
 | Color cause | Traces of metal oxides, such as iron and manganese |
 | Main sources | Brazil, Uruguay, Madagascar, Mexico, the US. Moss agate also from India and Scotland |
-| Water, sun, salt | Unknown |
+| Water | OK for washing |
+| Sun, salt | Unknown |
 | Toxic to handle | No. Cutting dust is a silica hazard |
 | Common fakes | Undisclosed dye |
 | Price range | Generally modest (see Price Guide) |
@@ -178,13 +179,15 @@ Ask the seller whether the color was dyed or heated, and where the stone was fou
 
 **Mineral Fact.** Agate is tough enough for most jewelry.
 
-- **Water, sun, heat, chemicals and salt.** Unknown. We found no reference source that covers them for agate yet.
+- **Water and cleaning.** OK. For chalcedony in general, the International Gem Society recommends mild detergent, warm water and a soft brush.
+- **Heat.** Brief only. For chalcedony in general, the International Gem Society says heating in an oven can turn it red.
+- **Sun, chemicals and salt.** Unknown.
 - **Storage.** OK. Durable enough for most jewelry.
 - **Toxicity.** OK to wear and handle. Agate's toxicity is rated low, and the hazard listed, silicosis, concerns dust from cutting and polishing.
 
 ### Can You Cleanse Agate with Water, Sun or Salt?
 
-Not by our data yet. Many guides rinse agate under running water, one French guide soaks it in lightly salted water, and some set it in the sun. Our Care Checker rates all three Unknown because no reference source we use covers agate yet, and our care data wins over the guides. Until one does, skip salt soaks and long hours on a sunny sill, especially with dyed pieces, which one shop guide warns can fade. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
+A wash, yes. A soak, sun or salt, not by our data yet. Many guides rinse agate under running water, one French guide soaks it in lightly salted water, and some set it in the sun. Our Care Checker rates washing OK, following the International Gem Society's advice for chalcedony, and rates sun and salt Unknown. Until a reference covers them, skip salt soaks and long hours on a sunny sill, especially with dyed pieces, which one shop guide warns can fade. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Agate vs Look-Alikes
 

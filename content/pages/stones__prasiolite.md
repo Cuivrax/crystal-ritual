@@ -56,7 +56,7 @@ Prasiolite is a yellow-green to green variety of quartz, and most of it is ameth
 | Sun | Avoid |
 | Heat | Avoid |
 | Salt | Unknown |
-| Toxic to handle | Unknown |
+| Toxic to handle | OK |
 | Common fakes | Lab-grown green quartz, dyed quartz |
 | Trade names | "Green amethyst" (incorrect). Some sellers also say vermarine or lime citrine |
 | Price range | Bags of six tumbled stones about $7 to $10 (November 2026), see the price guide below |
@@ -168,7 +168,7 @@ Not always. Prasiolite is transparent green quartz. Chrysoprase is green chalced
 - **Water.** Unknown. The Care Checker has no reliable data for prasiolite itself, so we do not guess and we do not borrow advice from amethyst.
 - **Chemicals.** Unknown.
 - **Salt.** Unknown. One shop guide warns that salt can damage the surface, but no reference source covers it, so skip salt.
-- **Toxicity.** Unknown. The Care Checker has no rating for prasiolite itself yet.
+- **Toxicity.** OK. The only listed hazard is dust from cutting, not handling.
 - **Wear and storage.** OK. As hard as amethyst, it suits rings and bracelets, as long as it stays out of the sun.
 
 ### Can Prasiolite Go in the Sun?

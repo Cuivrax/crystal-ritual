@@ -75,7 +75,7 @@ Green tourmaline is the green color variety of tourmaline, a boron silicate gem 
 | Color cause | Iron and possibly titanium. Chromium or vanadium in chrome tourmaline |
 | Main sources | Brazil, Afghanistan, Mozambique, Namibia, Tanzania, and Maine in the US |
 | Water | OK for washing, keep soaks brief |
-| Sun | Unknown |
+| Sun | Brief only |
 | Heat | Brief only |
 | Salt | Unknown |
 | Toxic to handle | No known toxicity |
@@ -202,7 +202,7 @@ They are different minerals. Emerald is the bluish green to green variety of ber
 
 - **Water.** OK for washing. Warm water, mild detergent and a soft brush.
 - **Soaking.** Brief only in our Care Checker. Keep it to a quick wash.
-- **Sun.** Unknown for green tourmaline in our Care Checker.
+- **Sun.** Brief only. For tourmaline in general, the International Gem Society says irradiated stones may fade in prolonged bright light.
 - **Heat.** Brief only. Tourmaline is moderately sensitive to heat. High heat can alter the color, and sudden temperature change can cause fracturing. Skip hot cars and radiator shelves.
 - **Chemicals.** Unknown.
 - **Salt.** Unknown.
@@ -212,7 +212,7 @@ They are different minerals. Emerald is the bluish green to green variety of ber
 
 ### Can Green Tourmaline Go in Water?
 
-A wash, yes. A quick wash in warm soapy water is the standard cleaning method for tourmaline. A long soak is a different question, so our Care Checker keeps soaking at Brief only. Salt and long sun stay at Unknown in our Care Checker, so skip salt baths and sunny-windowsill charging for now. Keep every stone out of drinking water, and check your exact piece in the [Care Checker](/tools/crystal-care-checker/).
+A wash, yes. A quick wash in warm soapy water is the standard cleaning method for tourmaline. A long soak is a different question, so our Care Checker keeps soaking at Brief only. Salt stays at Unknown and long sun at Brief only in our Care Checker, so skip salt baths and sunny-windowsill charging for now. Keep every stone out of drinking water, and check your exact piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Green Tourmaline vs Look-Alikes
 

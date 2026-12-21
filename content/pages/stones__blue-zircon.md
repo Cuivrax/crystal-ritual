@@ -72,7 +72,7 @@ Blue zircon is a natural gem, the mineral zircon, and not cubic zirconia, the la
 | Water | OK for washing, keep soaks brief |
 | Sun and UV | Avoid |
 | Heat | Brief only |
-| Chemicals | Unknown |
+| Chemicals | Avoid |
 | Salt | Unknown |
 | Toxic to handle | No. Wearing zircon typically poses no significant health risk |
 | Common fakes | Cubic zirconia, synthetic spinel, glass |
@@ -191,7 +191,7 @@ No home test can tell you whether the blue is natural, since the heating is unde
 - **Cleaning.** OK by hand. Never use an ultrasonic cleaner, and steam cleaners are not recommended either.
 - **Sun and UV.** Avoid (see below).
 - **Heat.** Brief only. Zircon can be affected by heat extremes, and heat can alter the color of some zircon.
-- **Chemicals.** Unknown for blue zircon. Zircon in general is stable when exposed to chemicals, but that statement does not single out blue zircon, so blue zircon itself stays unrated.
+- **Chemicals.** Avoid. For zircon in general, the International Gem Society lists it as soluble in acids.
 - **Salt.** Unknown. No reference covers salt and zircon.
 - **Knocks and storage.** Brief only. It scratches far more easily than diamond and chips at the facet edges, so a protective setting helps. No care source gives storage advice for it.
 - **Toxicity.** OK to wear and handle (see the radioactivity note above).

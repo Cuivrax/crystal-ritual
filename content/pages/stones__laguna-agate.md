@@ -54,7 +54,7 @@ Laguna agate is a banded agate from the Ojo Laguna area of northern Chihuahua, M
 | Water | Unknown (a damp cloth is fine) |
 | Sun | Brief only |
 | Heat | Unknown |
-| Salt | Unknown |
+| Salt | Brief only |
 | Toxic to handle | No. Cutting dust is a silica hazard |
 | Common fakes | Dyed agate, or another agate sold under the Laguna name |
 | Price range | See Price Guide |
@@ -164,7 +164,7 @@ Ask the seller where the stone was mined, whether the color was dyed, and how th
 - **Sun.** Brief only. The rating rests on a dealer's display tip, to avoid mirrored light and use diffused LED lighting, so keep it off a sunny sill.
 - **Heat.** Unknown.
 - **Chemicals.** Unknown.
-- **Salt.** Unknown.
+- **Salt.** Brief only. Agate is porous and absorbs liquids, so keep salt water contact brief.
 - **Storage.** OK. Hard and durable.
 - **Toxicity.** OK to wear and handle. Agate is rated low risk, and its hazard, silicosis, comes from cutting dust, not from a finished stone.
 

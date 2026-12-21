@@ -58,7 +58,7 @@ Kingman turquoise is turquoise mined in the Kingman district of Mohave County, A
 | Water | Brief only |
 | Sun | Brief only |
 | Heat | Avoid |
-| Salt | Unknown |
+| Salt | Brief only |
 | Toxic to handle | Brief only (copper) |
 | Common fakes | Dyed howlite or magnesite, plastic, glass, reconstituted turquoise, other turquoise sold as Kingman |
 | Price | Set mainly by quality, not the mine name, see the Price Guide |
@@ -172,7 +172,7 @@ Three checks at home, with their limits.
 - **Sun.** Brief only. Turquoise is generally stable to light, but store it away from bright light or heat, and a sunny sill gets hot.
 - **Heat.** Avoid. High heat can cause discoloration and breakage.
 - **Chemicals.** Avoid. Cleaners soak in and can turn it green. Keep acids and cosmetics off it too.
-- **Salt.** Unknown. Our care data has no rating yet, so skip salt.
+- **Salt.** Brief only. For turquoise in general, geology.com says it is often porous and absorbs liquids.
 - **Cleaning machines.** Never ultrasonic or steam.
 - **Storage.** Brief only. It scratches easily, so keep it apart from other jewelry.
 - **Toxicity.** Brief only. Turquoise is rated a low risk, with copper as the hazard. Wash your hands after handling rough, and keep it out of drinks and mouths.
@@ -181,7 +181,7 @@ Three checks at home, with their limits.
 
 A quick wipe, yes. A shower, a swim or the dishes, no. Soap, detergents and cleaning solutions soak into turquoise and can turn it green, so take it off first. Check your piece in the [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data with the reason and the source.
 
-**Where the beliefs and the care data disagree.** Some crystal guides cleanse turquoise in sunlight for hours or in salt water. Our care data rates sun and water Brief only and salt Unknown, so skip both. Moonlight keeps it dry, if you bring it in before the morning sun. Skip turquoise elixirs too, since it is porous, often filled with resin and contains copper.
+**Where the beliefs and the care data disagree.** Some crystal guides cleanse turquoise in sunlight for hours or in salt water. Our care data rates sun, water and salt Brief only, so skip both. Moonlight keeps it dry, if you bring it in before the morning sun. Skip turquoise elixirs too, since it is porous, often filled with resin and contains copper.
 
 ## Kingman Turquoise vs Look-Alikes
 

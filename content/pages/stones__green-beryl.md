@@ -68,7 +68,7 @@ Green beryl is light green beryl, the same mineral as emerald and aquamarine, wh
 | Colors | Light green. Bluish green beryl is usually sold as aquamarine |
 | Color cause | Often iron. Some green beryl holds chromium or vanadium but is too light for emerald |
 | Main sources | Beryl is found worldwide. Museum green beryls come from Brazil, Connecticut and Maine |
-| Water | Unknown beyond a wash with mild detergent |
+| Water | OK |
 | Sun | Unknown |
 | Heat | Brief only, sudden temperature changes can damage it |
 | Salt | Unknown |
@@ -176,7 +176,7 @@ Three questions for the seller. Is this green beryl or emerald, and by whose sta
 
 **Mineral Fact.** Beryl's hardness of 7.5 to 8 helps it resist scratches in jewelry, but it breaks by cleavage and is brittle, which leaves it vulnerable to impact, pressure and temperature change.
 
-- **Water.** Unknown beyond washing with warm water and mild detergent. Soaking is not covered.
+- **Water.** OK. The International Gem Society recommends mild detergent and warm water for beryl.
 - **Sun.** Unknown. No reference covers green beryl in sunlight, so keep it out of long, strong sun.
 - **Heat.** Brief only. Avoid sudden temperature changes, like hot water on a cold stone.
 - **Chemicals.** Unknown. There is no reliable guidance yet, so keep harsh cleaners away.
