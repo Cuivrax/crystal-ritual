@@ -63,9 +63,9 @@ Goethite, pronounced GUR-tite, is a common brown iron mineral, an iron oxyhydrox
 | Sun | Unknown |
 | Heat | Unknown. Heat changes the mineral, and dried-out goethite becomes hematite |
 | Salt | Unknown |
-| Chemicals | Unknown |
+| Chemicals | Avoid |
 | Toxic to handle | Unknown |
-| Storage | Unknown. Needle sprays and crusts break easily |
+| Storage | Brief only |
 | Common fakes | None described in mineral references |
 | Price range | Common as ore, prized only as fine specimens (see Price Guide) |
 | Birthstone | Not on the modern list |
@@ -181,9 +181,9 @@ Ask the seller two questions. Is this goethite, limonite or hematite, and how wa
 - **Sun.** Unknown.
 - **Heat.** Unknown. As mineral facts, dehydrated goethite becomes hematite and heated goethite turns magnetic, so heat changes the mineral itself.
 - **Salt.** Unknown.
-- **Chemicals.** Unknown. One seller warns that hydrochloric acid dissolves goethite. That is one seller's warning, not a tested rating.
+- **Chemicals.** Avoid. Sulfuric acid alters goethite, so keep chemicals away.
 - **Toxicity.** Unknown. No reference rates goethite for handling, so treat it like any unrated mineral specimen. Wash your hands afterward and keep it away from children and pets.
-- **Scratches and storage.** Unknown. No reference gives storage advice. As mineral facts, goethite is brittle with one perfect cleavage, and needle sprays and crusts are delicate, so handle a specimen by its base, not its needles.
+- **Scratches and storage.** Brief only. As mineral facts, goethite is brittle with one perfect cleavage, and needle sprays and crusts are delicate, so handle a specimen by its base, not its needles.
 
 ### Can Goethite Go in Water?
 

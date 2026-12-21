@@ -49,7 +49,7 @@ Orca agate is a recent trade name for banded agate in black, white and gray, the
 | Sun | Not Enough Data |
 | Heat | Keep Away From Heat |
 | Chemicals | No Chemicals |
-| Salt | Not Enough Data |
+| Salt | Brief only |
 | Toxic to handle | Not Enough Data (agate in general is rated low risk) |
 | Price range | Modest, see the Price Guide |
 | Birthstone | None on the modern US list |
@@ -138,7 +138,7 @@ Three questions for the seller. Is this agate, and where was it mined? Is the co
 - **Sun.** Not Enough Data. One guide warns that direct sunlight can fade its colors, so keep it off the sunny windowsill.
 - **Heat.** Keep Away From Heat. Dyed agate should not be exposed to heat.
 - **Chemicals.** No Chemicals. Dyed agate should not meet harsh cleaners.
-- **Salt.** Not Enough Data. Skip salt bowls.
+- **Salt.** Brief only. Chalcedony is always somewhat porous, according to the University of Oxford's Mineral Susceptibility Database, so keep salt contact brief.
 - **Cleaning.** OK. Normal care suits agate, but dyed stones should skip ultrasonic cleaners, one dealer says.
 - **Toxicity.** Not Enough Data for orca agate. Agate in general is rated low risk, and its silicosis hazard concerns cutting dust.
 

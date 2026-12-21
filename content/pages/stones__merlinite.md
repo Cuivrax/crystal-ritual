@@ -60,7 +60,7 @@ Merlinite is a trade name, not a mineral. Sellers use it for pale chalcedony or 
 | Water | OK for washing, keep soaks brief |
 | Sun | Unknown |
 | Heat | Brief only |
-| Salt | Unknown |
+| Salt | Brief only |
 | Toxic to handle | No. Cutting dust is a silica hazard |
 | Common mix-ups | Mystic Merlinite (indigo gabbro), iron oxide dendrites, moss agate |
 | Price range | Generally modest, set mostly by the pattern (see Price Guide) |
@@ -179,7 +179,8 @@ None of these tells you whether a chalcedony was dyed, a question for a gem lab.
 **Mineral Fact.** Chalcedony needs no special care and is tough enough for all jewelry. Our care data rates merlinite as chalcedony.
 
 - **Water.** OK. Mild detergent, warm water and a soft brush. Keep soaks brief.
-- **Sun, chemicals and salt.** Unknown. There is no reliable guidance yet, so skip the salt bowl and harsh cleaners.
+- **Sun and chemicals.** Unknown. There is no reliable guidance yet, so skip harsh cleaners.
+- **Salt.** Brief only. Chalcedony is always somewhat porous, according to the University of Oxford's Mineral Susceptibility Database, so keep salt contact brief.
 - **Heat.** Brief only. Heat can change the color of chalcedony.
 - **Storage.** Brief only. No storage advice exists yet, so a soft pouch is the cautious choice.
 - **Toxicity.** OK to wear and handle. The silicosis hazard listed for chalcedony concerns cutting dust, not finished stones.

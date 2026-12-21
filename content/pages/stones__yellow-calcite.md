@@ -163,7 +163,7 @@ Ask the seller three things. Is this calcite or citrine? Has it been dyed or wax
 - **Chemicals.** No Chemicals. Weak acids, vinegar included, dissolve calcite.
 - **Salt.** Not Enough Data. Skip salt, the cautious choice.
 - **Cleaning.** Not Enough Data. The same guide says never ultrasonic and never steam. A soft brush and a barely damp cloth are the cautious choice.
-- **Storage.** Not Enough Data. At hardness 3 with easy cleavage, it needs its own pouch.
+- **Storage.** Brief only. At hardness 3 with easy cleavage, it needs its own pouch.
 - **Toxicity.** Not Enough Data in our care data. The International Gem Society's toxicity table lists no known toxicity for calcite in general but notes that it dissolves in acids, stomach acid included. Keep it out of drinks.
 
 ### How to Clean Yellow Calcite at Home

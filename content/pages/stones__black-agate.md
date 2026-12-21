@@ -56,7 +56,7 @@ Black agate is agate or plain chalcedony, a fine-grained form of quartz, that ha
 | Water | OK |
 | Sun | Keep Out of Sun. Dyed colors can fade |
 | Heat | Keep Away From Heat |
-| Salt | Not Enough Data |
+| Salt | Brief only |
 | Toxic to handle | No. Cutting dust is a silica hazard |
 | Common fakes | Black glass, black cubic zirconia, black spinel |
 | Price range | Affordable, see the Price Guide |
@@ -163,7 +163,7 @@ The [Label Decoder](/tools/crystal-label-decoder/) turns the words on a tag into
 - **Sun.** Keep Out of Sun. Organic dyes can fade in direct sunlight, and you rarely know which treatment you have.
 - **Heat.** Keep Away From Heat. Black onyx is heat sensitive, so a jeweler should remove the stone before sizing or retipping a ring.
 - **Chemicals.** Brief only. Dyed gems should avoid acids and chemicals when cleaning.
-- **Salt.** Not Enough Data, so skip it.
+- **Salt.** Brief only. Chalcedony is always somewhat porous, according to the University of Oxford's Mineral Susceptibility Database, so keep salt contact brief.
 - **Cleaning.** OK with warm water, mild detergent and a soft brush. JCK sees no problem with ultrasonic cleaners for permanently enhanced chalcedony, while the International Gem Society advises against them for onyx, so wash it by hand.
 - **Scratches and storage.** Handle Gently. Polished black onyx scratches fairly easily and visibly, which is why most carvings are matte. Store it apart from harder gems, and ask before any repolishing, which can remove the black.
 - **Toxicity.** OK to wear and handle. Agate's toxicity is rated low, and its silicosis hazard concerns cutting dust only.

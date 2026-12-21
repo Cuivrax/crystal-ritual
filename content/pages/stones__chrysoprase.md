@@ -55,7 +55,7 @@ Chrysoprase is the apple-green variety of chalcedony, a quartz made of microscop
 | Water | OK for washing, keep soaks brief |
 | Sun | Avoid, some stones fade |
 | Heat | Avoid, it can fade the color |
-| Salt | Unknown, no source yet |
+| Salt | Brief only |
 | Toxic to handle | Low risk. The silica hazard concerns cutting dust |
 | Common fakes | Ordinary chalcedony or agate dyed green |
 | Price range | The second most valuable chalcedony after gem silica. Color, translucency and whether it is dyed set the price |
@@ -173,7 +173,7 @@ A gem lab can confirm it. The 2026 GIA study recorded a refractive index of 1.53
 - **Water.** OK (see below).
 - **Sun.** Avoid (see below).
 - **Heat.** Avoid. Heat can fade the color, so jewelers should avoid heating it during repairs.
-- **Salt.** Unknown. Skip salt until a reference source covers it.
+- **Salt.** Brief only. Chalcedony is always somewhat porous, so keep salt contact brief.
 - **Chemicals.** Unknown.
 - **Storage.** A box, drawer or jewelry cabinet away from heat sources.
 - **Toxicity.** OK to wear and handle. The risk is low, and the silica hazard concerns cutting dust.

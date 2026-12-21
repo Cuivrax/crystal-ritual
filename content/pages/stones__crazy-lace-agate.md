@@ -52,7 +52,8 @@ Crazy lace agate is a banded agate from Chihuahua, Mexico, known for tight, twis
 | Main source | Sierra Santa Lucia, Chihuahua, Mexico |
 | Water | OK for washing, keep soaks brief |
 | Sun | OK for natural color |
-| Heat, salt | Unknown |
+| Heat | Unknown |
+| Salt | Brief only |
 | Toxic to handle | No. Cutting dust is a silica hazard |
 | Common fakes | Dyed agate in bright colors |
 | Trade names | Crazy lace, Mexican lace agate, Laughter Stone, Happy Lace |
@@ -168,13 +169,13 @@ Three questions to ask the seller. Is the color natural, or was it dyed or stain
 - **Sun.** OK. The same dealer page lists no light sensitivity for agate, but color-enhanced types can fade in prolonged sunlight, so keep a dyed piece off the sunny sill.
 - **Heat.** Unknown. No source covers it yet, so keep it away from heat until one does.
 - **Chemicals.** Avoid. Agate is sensitive to chemical attacks.
-- **Salt.** Unknown. No source covers it yet.
+- **Salt.** Brief only. Chalcedony is always somewhat porous, so keep salt contact brief.
 - **Cleaning machines.** Skip them. Ultrasonic and steam cleaning are rated not safe.
 - **Toxicity.** OK to wear and handle. Agate's toxicity risk is rated low, and the hazard, silicosis, concerns dust from cutting and polishing.
 
 ### Can Crazy Lace Agate Go in Water?
 
-A wash, yes. Warm soapy water and a soft brush, then dry it. Keep soaks short, since our Care Checker rates them Brief only. Salt stays Unknown, so skip salt bowls and salt water until a source covers them. Moonlight, a favorite cleanse in the guides, does the stone no harm.
+A wash, yes. Warm soapy water and a soft brush, then dry it. Keep soaks short, since our Care Checker rates them Brief only. Salt is Brief only too, since chalcedony is porous, so skip salt bowls and long salt water soaks. Moonlight, a favorite cleanse in the guides, does the stone no harm.
 
 Keep it out of anything you drink. Check your piece in the [Care Checker](/tools/crystal-care-checker/), which shows each rating with its reason and source.
 

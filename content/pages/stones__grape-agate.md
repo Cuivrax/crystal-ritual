@@ -54,7 +54,7 @@ Grape agate is a trade name for clusters of tiny purple quartz spheres from Sula
 | Water | OK, including soaks, based on agate |
 | Sun | Avoid. The purple can fade |
 | Heat | Avoid |
-| Salt | Unknown |
+| Salt | Brief only |
 | Toxic to handle | No. Cutting and polishing dust is a silica hazard |
 | Price range | Set mostly by color and sparkle (see Price Guide) |
 | Birthstone | Not on the modern list |
@@ -161,7 +161,8 @@ Ask the seller what the material is and where it was mined. The [Label Decoder](
 - **Soaking.** OK, by the same agate guidance.
 - **Sun.** Avoid. The purple can fade (see below).
 - **Heat.** Avoid. For agate, the same dealer warns against heat and extreme temperature changes, which can shock the stone.
-- **Chemicals and salt.** Unknown. There is no reliable guidance yet, so keep cleaners and salt away from it.
+- **Chemicals.** Unknown. There is no reliable guidance yet, so keep cleaners away from it.
+- **Salt.** Brief only. Chalcedony is always somewhat porous, according to the University of Oxford's Mineral Susceptibility Database, so keep salt contact brief.
 - **Scratches and storage.** Unknown. There is no specific guidance yet, so store clusters where nothing presses on the grapes.
 - **Cleaning.** OK. Rinse and use a soft brush.
 - **Toxicity.** OK to wear and handle. Agate is rated Low risk, with silicosis as the hazard, which concerns cutting and polishing dust, not an intact stone.

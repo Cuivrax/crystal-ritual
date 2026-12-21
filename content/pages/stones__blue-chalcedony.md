@@ -55,7 +55,7 @@ Blue chalcedony is the pale to medium blue variety of chalcedony, a quartz made 
 | Sun | Unknown |
 | Heat | Avoid |
 | Chemicals | Avoid |
-| Salt | Unknown |
+| Salt | Brief only |
 | Toxic to handle | No. Cutting dust is a silica hazard |
 | Common fakes | Dyed chalcedony, dyed quartzite, blue opal |
 | Price range | See the price guide below |
@@ -175,7 +175,7 @@ Three questions to ask the seller. Is the color natural or dyed? Is anything fil
 - **Sun.** Unknown (see below).
 - **Heat.** Avoid. Prolonged heat may cause permanent damage, so no steam cleaners.
 - **Chemicals.** Avoid household chemicals.
-- **Salt.** Unknown. Skip salt baths.
+- **Salt.** Brief only. Chalcedony is always somewhat porous, so keep salt contact brief.
 - **Toxicity.** OK to wear and handle. A standard gem toxicity table rates chalcedony Low, with silicosis from cutting dust as the hazard.
 - **Storage.** In a fabric-lined box or a soft cloth, apart from other gems.
 

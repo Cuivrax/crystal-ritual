@@ -63,7 +63,7 @@ Green opal is a color name, not one material. Most often it means green common o
 | Sun | Keep Out of Sun |
 | Heat | Keep Away From Heat |
 | Chemicals | No Chemicals |
-| Salt | Not Enough Data |
+| Salt | Brief only |
 | Knocks | Handle Gently |
 | Toxic to handle | No. Cutting dust is a silicosis hazard |
 | Common mix-ups | Chrysoprase, dyed green chalcedony, green glass sold as "opalite" |
@@ -176,7 +176,7 @@ Prase opal is hydrated silica, while [chrysoprase](/stones/chrysoprase/) is chal
 - **Sun.** Keep Out of Sun. Heat from intense light can cause fine fracture lines called crazing.
 - **Heat.** Keep Away From Heat, including sudden changes in temperature.
 - **Chemicals.** No Chemicals. Hydrofluoric acid and caustic alkaline solutions attack opal.
-- **Salt.** Not Enough Data. Leave salt bowls out.
+- **Salt.** Brief only. Opal holds water and takes it up from moist air, according to the University of Oxford's Mineral Susceptibility Database, so keep salt contact brief.
 - **Knocks.** Handle Gently. Opal scratches easily.
 - **Cleaning.** OK with warm, soapy water and a soft brush.
 - **Toxicity.** OK to handle. Opal is a low risk, and its silicosis hazard concerns cutting dust.

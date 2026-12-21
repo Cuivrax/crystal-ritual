@@ -60,7 +60,7 @@ Blue opal is usually Peruvian common opal, a soft sky-blue to teal stone with no
 | Water | Brief only |
 | Sun | Avoid |
 | Heat | Avoid |
-| Salt | Unknown |
+| Salt | Brief only |
 | Toxic to handle | No. Cutting dust is a silica hazard |
 | Common fakes and mix-ups | Glass or plastic "opalite", dyed or resin-treated stones, blue chalcedony |
 | Price range | Affordable. Color, translucency and treatment drive the price, see the price guide below |
@@ -175,7 +175,7 @@ There is no safe home test to tell them apart. Pure chrysocolla rates only 2 to 
 - **Sun.** Avoid. Heat from intense light can cause fine surface cracks called crazing.
 - **Heat.** Avoid. High heat or sudden temperature changes can fracture opal.
 - **Chemicals.** Avoid. Hydrofluoric acid and caustic alkaline solutions attack opal, and ultrasonic cleaners, steam and harsh solvents are out too.
-- **Salt.** Unknown. Skip it until there is solid data.
+- **Salt.** Brief only. Opal holds water and reacts to moist air, so keep salt contact brief.
 - **Storage.** Protect it from knocks. For long storage, one dealer suggests a slightly humid spot or a sealed box with a damp cloth. For rings, choose a bezel that surrounds the stone.
 - **Toxicity.** OK to wear and handle. Opal's toxicity risk is rated Low, with silicosis from cutting dust as the hazard.
 

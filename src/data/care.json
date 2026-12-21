@@ -591,10 +591,12 @@
      "sources": []
     },
     "salt": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "Agate is a banded form of chalcedony. The University of Oxford's Mineral Susceptibility Database notes that chalcedony is always somewhat porous. Salt water can work into the pores, so keep salt contact brief.",
+     "short": "Chalcedony is always somewhat porous, so keep salt contact brief.",
+     "sources": [
+      "https://mineralcare.web.ox.ac.uk/database"
+     ]
     },
     "toxicity": {
      "rating": "ok",
@@ -622,10 +624,12 @@
      ]
     },
     "soak": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "Agate is a banded form of chalcedony. The University of Oxford's Mineral Susceptibility Database notes that chalcedony is always somewhat porous. Water and whatever is in it can work into the pores, so keep soaks short.",
+     "short": "Chalcedony is always somewhat porous, so keep soaks short.",
+     "sources": [
+      "https://mineralcare.web.ox.ac.uk/database"
+     ]
     }
    }
   },
@@ -2641,10 +2645,12 @@
      ]
     },
     "salt": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "Agate is a banded form of chalcedony. The University of Oxford's Mineral Susceptibility Database notes that chalcedony is always somewhat porous. Salt water can work into the pores, so keep salt contact brief.",
+     "short": "Chalcedony is always somewhat porous, so keep salt contact brief.",
+     "sources": [
+      "https://mineralcare.web.ox.ac.uk/database"
+     ]
     },
     "toxicity": {
      "rating": "ok",
@@ -4048,10 +4054,12 @@
      ]
     },
     "salt": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "Blue chalcedony is a form of chalcedony. The University of Oxford's Mineral Susceptibility Database notes that chalcedony is always somewhat porous. Salt water can work into the pores, so keep salt contact brief.",
+     "short": "Chalcedony is always somewhat porous, so keep salt contact brief.",
+     "sources": [
+      "https://mineralcare.web.ox.ac.uk/database"
+     ]
     },
     "toxicity": {
      "rating": "ok",
@@ -4652,10 +4660,12 @@
      ]
     },
     "salt": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "The University of Oxford's Mineral Susceptibility Database notes that opal in general can hold up to 30% water and takes up water from moist air. Keep salt contact brief.",
+     "short": "Opal holds water and reacts to moist air, so keep salt contact brief.",
+     "sources": [
+      "https://mineralcare.web.ox.ac.uk/database"
+     ]
     },
     "toxicity": {
      "rating": "ok",
@@ -6546,10 +6556,12 @@
      "sources": []
     },
     "salt": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "The University of Oxford's Mineral Susceptibility Database notes that chalcedony is always somewhat porous. Salt water can work into the pores, so keep salt contact brief.",
+     "short": "Chalcedony is always somewhat porous, so keep salt contact brief.",
+     "sources": [
+      "https://mineralcare.web.ox.ac.uk/database"
+     ]
     },
     "toxicity": {
      "rating": "ok",
@@ -6629,10 +6641,12 @@
      ]
     },
     "salt": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "The University of Oxford's Mineral Susceptibility Database notes that chalcocite oxidises in moist air and tarnishes dull black. Keep contact with damp salt brief.",
+     "short": "Chalcocite tarnishes in moist air, so keep salt contact brief.",
+     "sources": [
+      "https://mineralcare.web.ox.ac.uk/database"
+     ]
     },
     "toxicity": {
      "rating": "brief_only",
@@ -7350,10 +7364,12 @@
      "sources": []
     },
     "salt": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "Chrysoprase is a green form of chalcedony. The University of Oxford's Mineral Susceptibility Database notes that chalcedony is always somewhat porous. Salt water can work into the pores, so keep salt contact brief.",
+     "short": "Chalcedony is always somewhat porous, so keep salt contact brief.",
+     "sources": [
+      "https://mineralcare.web.ox.ac.uk/database"
+     ]
     },
     "toxicity": {
      "rating": "ok",
@@ -7754,10 +7770,12 @@
      ]
     },
     "salt": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "Agate is a banded form of chalcedony. The University of Oxford's Mineral Susceptibility Database notes that chalcedony is always somewhat porous. Salt water can work into the pores, so keep salt contact brief.",
+     "short": "Chalcedony is always somewhat porous, so keep salt contact brief.",
+     "sources": [
+      "https://mineralcare.web.ox.ac.uk/database"
+     ]
     },
     "toxicity": {
      "rating": "ok",
@@ -10305,10 +10323,12 @@
      "sources": []
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "The University of Oxford's Mineral Susceptibility Database notes that sulfuric acid alters goethite into iron sulfides. Keep acids and chemical cleaners away from it.",
+     "short": "Sulfuric acid alters goethite, so keep chemicals away.",
+     "sources": [
+      "https://mineralcare.web.ox.ac.uk/database"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -10323,10 +10343,12 @@
      "sources": []
     },
     "scratches_storage": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "The University of Oxford's Mineral Susceptibility Database gives goethite a hardness of 5 to 5.5 and lists it as brittle. Store it apart from harder stones so it does not scratch or chip.",
+     "short": "Hardness 5 to 5.5 and brittle, so store it apart.",
+     "sources": [
+      "https://mineralcare.web.ox.ac.uk/database"
+     ]
     },
     "cleaning": {
      "rating": "unknown",
@@ -10820,10 +10842,12 @@
      "sources": []
     },
     "salt": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "Agate is a banded form of chalcedony. The University of Oxford's Mineral Susceptibility Database notes that chalcedony is always somewhat porous. Salt water can work into the pores, so keep salt contact brief.",
+     "short": "Chalcedony is always somewhat porous, so keep salt contact brief.",
+     "sources": [
+      "https://mineralcare.web.ox.ac.uk/database"
+     ]
     },
     "toxicity": {
      "rating": "ok",
@@ -11804,10 +11828,12 @@
      ]
     },
     "salt": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "The University of Oxford's Mineral Susceptibility Database notes that opal in general can hold up to 30% water and takes up water from moist air. Keep salt contact brief.",
+     "short": "Opal holds water and reacts to moist air, so keep salt contact brief.",
+     "sources": [
+      "https://mineralcare.web.ox.ac.uk/database"
+     ]
     },
     "toxicity": {
      "rating": "ok",
@@ -15870,10 +15896,12 @@
      "sources": []
     },
     "salt": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "Merlinite is a dendritic agate, a form of chalcedony. The University of Oxford's Mineral Susceptibility Database notes that chalcedony is always somewhat porous. Salt water can work into the pores, so keep salt contact brief.",
+     "short": "Chalcedony is always somewhat porous, so keep salt contact brief.",
+     "sources": [
+      "https://mineralcare.web.ox.ac.uk/database"
+     ]
     },
     "toxicity": {
      "rating": "ok",
@@ -17515,10 +17543,12 @@
      ]
     },
     "salt": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "Agate is a banded form of chalcedony. The University of Oxford's Mineral Susceptibility Database notes that chalcedony is always somewhat porous. Salt water can work into the pores, so keep salt contact brief.",
+     "short": "Chalcedony is always somewhat porous, so keep salt contact brief.",
+     "sources": [
+      "https://mineralcare.web.ox.ac.uk/database"
+     ]
     },
     "toxicity": {
      "rating": "ok",
@@ -17543,10 +17573,12 @@
      ]
     },
     "soak": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "Agate is a banded form of chalcedony. The University of Oxford's Mineral Susceptibility Database notes that chalcedony is always somewhat porous. Water and whatever is in it can work into the pores, so keep soaks short.",
+     "short": "Chalcedony is always somewhat porous, so keep soaks short.",
+     "sources": [
+      "https://mineralcare.web.ox.ac.uk/database"
+     ]
     }
    }
   },
@@ -26150,10 +26182,12 @@
      "sources": []
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "The University of Oxford's Mineral Susceptibility Database lists vesuvianite as partially soluble in acid. Keep acids and chemical cleaners away from it.",
+     "short": "Vesuvianite partly dissolves in acid, so keep chemicals away.",
+     "sources": [
+      "https://mineralcare.web.ox.ac.uk/database"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -27355,10 +27389,12 @@
      ]
     },
     "scratches_storage": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "The University of Oxford's Mineral Susceptibility Database lists calcite in general as brittle with a hardness of 3. It scratches and chips easily, so store it on its own.",
+     "short": "Calcite is soft and brittle, so it scratches and chips easily.",
+     "sources": [
+      "https://mineralcare.web.ox.ac.uk/database"
+     ]
     },
     "cleaning": {
      "rating": "unknown",

@@ -45,7 +45,7 @@ Chalcocite is a copper sulfide, Cu₂S, a heavy, metallic, blackish gray mineral
 | Water | Brief only |
 | Sun | OK |
 | Heat | Avoid |
-| Salt | Unknown |
+| Salt | Brief only |
 | Toxic to handle | Brief only. It is copper sulfide, so wash your hands after handling |
 | Common fakes | None found in reference sources. Watch for glued repairs and coatings |
 | Price | Set by crystal quality and locality, see the Price Guide |
@@ -154,7 +154,7 @@ Chalcocite dissolves in nitric acid, a lab test, not a home one. Ask the seller 
 - **Sun.** OK. Light itself is not a primary issue.
 - **Heat.** Avoid. Heat speeds up reactions like tarnish and can soften coatings, so skip sun-warmed windowsills and hot display lights.
 - **Chemicals.** Avoid acids, strong bases, steam, abrasives and ultrasonic cleaners.
-- **Salt.** Unknown. Our care data has no rating yet, so skip salt.
+- **Salt.** Brief only. Chalcocite tarnishes in moist air, so keep salt contact brief.
 - **Storage.** Brief only. Keep it dry in a closed cabinet with fresh silica gel and activated carbon, away from newly oiled wood, some foams and rubber, which give off sulfur gases.
 - **Toxicity.** Brief only. Chalcocite is copper sulfide. Like other copper minerals such as [malachite](/stones/malachite/), handle it briefly, wash your hands after, keep it out of drinking water, elixirs and baths, and away from children and pets. More in [toxic crystals](/care/toxic-crystals/).
 
