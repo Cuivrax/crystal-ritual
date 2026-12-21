@@ -563,10 +563,12 @@
    ],
    "care": {
     "water": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For chalcedony in general, the International Gem Society says it needs no special care and recommends mild detergent, warm water and a soft brush. It says nothing about soaking.",
+     "short": "For chalcedony in general, the International Gem Society recommends mild detergent, warm water and a soft brush.",
+     "sources": [
+      "https://www.gemsociety.org/article/chalcedony-jewelry-and-gemstone-information/"
+     ]
     },
     "sun_light": {
      "rating": "unknown",
@@ -575,10 +577,12 @@
      "sources": []
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "For chalcedony in general, the International Gem Society says almost any chalcedony turns red when heated in an oven, because the iron inside it oxidizes. Heat can change its color.",
+     "short": "For chalcedony in general, the International Gem Society says heating in an oven can turn it red.",
+     "sources": [
+      "https://www.gemsociety.org/article/chalcedony-jewelry-and-gemstone-information/"
+     ]
     },
     "chemicals": {
      "rating": "unknown",
@@ -610,10 +614,12 @@
      ]
     },
     "cleaning": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For chalcedony in general, the International Gem Society says it needs no special care and recommends mild detergent, warm water and a soft brush.",
+     "short": "For chalcedony in general, the International Gem Society recommends mild detergent, warm water and a soft brush.",
+     "sources": [
+      "https://www.gemsociety.org/article/chalcedony-jewelry-and-gemstone-information/"
+     ]
     },
     "soak": {
      "rating": "unknown",
@@ -2762,10 +2768,12 @@
    ],
    "care": {
     "water": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For jade in general, the International Gem Society recommends warm water, detergent and a soft brush.",
+     "short": "The International Gem Society recommends warm water, detergent and a soft brush for jade.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-care-guide/"
+     ]
     },
     "sun_light": {
      "rating": "unknown",
@@ -2798,22 +2806,28 @@
      "sources": []
     },
     "scratches_storage": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For jade in general, the International Gem Society says both jadeite and nephrite are tough with little to worry about.",
+     "short": "The International Gem Society says jade is tough with little to worry about.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-care-guide/"
+     ]
     },
     "cleaning": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For jade in general, the International Gem Society recommends warm water, detergent and a soft brush, and says jadeite and nephrite may withstand mechanical cleaning.",
+     "short": "The International Gem Society says jade may withstand mechanical cleaning.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-care-guide/"
+     ]
     },
     "soak": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "For jade in general, the International Gem Society recommends warm water, detergent and a soft brush. Our sources cover washing, not a long soak, so keep it brief.",
+     "short": "Our sources cover washing, not a long soak, so keep it brief.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-care-guide/"
+     ]
     }
    }
   },
@@ -3013,7 +3027,7 @@
      ]
     },
     "chemicals": {
-     "rating": "brief_only",
+     "rating": "avoid",
      "reason": "Opal family is listed as soluble in bases, methanol and hydrofluoric acid, per Wikipedia.",
      "short": "Opal family is listed as soluble in bases, methanol and hydrofluoric acid, per Wikipedia.",
      "sources": [
@@ -3095,10 +3109,12 @@
      ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For quartz in general, Geology.com says quartz is very resistant to both chemicals and heat and is chemically inert in contact with most substances.",
+     "short": "Geology.com says quartz is very resistant to chemicals.",
+     "sources": [
+      "https://geology.com/minerals/quartz.shtml"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -3115,10 +3131,12 @@
      ]
     },
     "scratches_storage": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For quartz in general, Geology.com says its hardness of 7 on the Mohs scale makes it very durable.",
+     "short": "Geology.com says quartz is hard and very durable.",
+     "sources": [
+      "https://geology.com/minerals/quartz.shtml"
+     ]
     },
     "cleaning": {
      "rating": "unknown",
@@ -4080,10 +4098,12 @@
    ],
    "care": {
     "water": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For jade in general, the International Gem Society recommends warm water, detergent and a soft brush.",
+     "short": "The International Gem Society recommends warm water, detergent and a soft brush for jade.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-care-guide/"
+     ]
     },
     "sun_light": {
      "rating": "brief_only",
@@ -4123,10 +4143,12 @@
      "sources": []
     },
     "scratches_storage": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For jade in general, the International Gem Society says both jadeite and nephrite are tough with little to worry about.",
+     "short": "The International Gem Society says jade is tough with little to worry about.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-care-guide/"
+     ]
     },
     "cleaning": {
      "rating": "brief_only",
@@ -4137,10 +4159,12 @@
      ]
     },
     "soak": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "For jade in general, the International Gem Society recommends warm water, detergent and a soft brush. Our sources cover washing, not a long soak, so keep it brief.",
+     "short": "Our sources cover washing, not a long soak, so keep it brief.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-care-guide/"
+     ]
     }
    }
   },
@@ -5176,10 +5200,12 @@
      ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "For zircon in general, the International Gem Society toxicity table lists it as soluble in acids. No other chemical guidance is given.",
+     "short": "For zircon in general, the International Gem Society lists it as soluble in acids.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-toxicity-table/"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -5643,10 +5669,12 @@
      "sources": []
     },
     "toxicity": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For jasper in general, the International Gem Society toxicity table rates the risk low, with silicosis from breathing cutting dust as the only hazard named.",
+     "short": "The International Gem Society rates jasper low risk, silicosis from cutting dust only.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-toxicity-table/"
+     ]
     },
     "scratches_storage": {
      "rating": "ok",
@@ -6490,10 +6518,12 @@
    ],
    "care": {
     "water": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "The International Gem Society says chalcedony requires no special care and that mild detergent, warm water and a soft brush are a good choice for cleaning.",
+     "short": "The International Gem Society recommends mild detergent, warm water and a soft brush.",
+     "sources": [
+      "https://www.gemsociety.org/article/chalcedony-jewelry-and-gemstone-information/"
+     ]
     },
     "sun_light": {
      "rating": "unknown",
@@ -6502,10 +6532,12 @@
      "sources": []
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "The International Gem Society says almost any chalcedony can be turned red by heating in an oven, so heat can change its color.",
+     "short": "Heat can change the color of chalcedony.",
+     "sources": [
+      "https://www.gemsociety.org/article/chalcedony-jewelry-and-gemstone-information/"
+     ]
     },
     "chemicals": {
      "rating": "unknown",
@@ -6528,10 +6560,13 @@
      ]
     },
     "scratches_storage": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "The International Gem Society calls chalcedony a tough gemstone, good for all jewelry applications, and minerals.net gives it a hardness of 7.",
+     "short": "The International Gem Society calls chalcedony tough and good for all jewelry.",
+     "sources": [
+      "https://www.gemsociety.org/article/chalcedony-jewelry-and-gemstone-information/",
+      "https://www.minerals.net/mineral/chalcedony"
+     ]
     },
     "cleaning": {
      "rating": "ok",
@@ -6542,10 +6577,12 @@
      ]
     },
     "soak": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "The International Gem Society recommends mild detergent, warm water and a soft brush for cleaning. Our sources cover washing, not a long soak, so keep it brief.",
+     "short": "Our sources cover washing, not a long soak, so keep it brief.",
+     "sources": [
+      "https://www.gemsociety.org/article/chalcedony-jewelry-and-gemstone-information/"
+     ]
     }
    }
   },
@@ -6779,10 +6816,12 @@
    ],
    "care": {
     "water": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For andalusite in general, the International Gem Society recommends a soft brush, mild detergent and warm water. It says nothing about soaking.",
+     "short": "For andalusite in general, the International Gem Society recommends washing with warm water and mild detergent.",
+     "sources": [
+      "https://www.gemsociety.org/article/andalusite-jewelry-and-gemstone-information/"
+     ]
     },
     "sun_light": {
      "rating": "unknown",
@@ -6791,10 +6830,12 @@
      "sources": []
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "For andalusite in general, the International Gem Society warns that liquid or mineral inclusions could shatter if the stone is heated or vibrated.",
+     "short": "For andalusite in general, the International Gem Society warns that inclusions could shatter if the stone is heated.",
+     "sources": [
+      "https://www.gemsociety.org/article/andalusite-jewelry-and-gemstone-information/"
+     ]
     },
     "chemicals": {
      "rating": "unknown",
@@ -6809,22 +6850,28 @@
      "sources": []
     },
     "toxicity": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For andalusite in general, the International Gem Society toxicity table lists no known toxicity risk.",
+     "short": "For andalusite in general, the International Gem Society lists no known toxicity risk.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-toxicity-table/"
+     ]
     },
     "scratches_storage": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "For andalusite in general, the International Gem Society says it resists scratching but has distinct cleavage and is brittle, so ring stones need protective settings. It also notes chiastolite is softer than other andalusite varieties.",
+     "short": "For andalusite in general, the International Gem Society says it has distinct cleavage and is brittle.",
+     "sources": [
+      "https://www.gemsociety.org/article/andalusite-jewelry-and-gemstone-information/"
+     ]
     },
     "cleaning": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "For andalusite in general, the International Gem Society advises having a gemologist check rare stones before any mechanical cleaning, and to use a soft brush, mild detergent and warm water instead.",
+     "short": "For andalusite in general, the International Gem Society advises a soft brush, mild detergent and warm water rather than mechanical cleaning.",
+     "sources": [
+      "https://www.gemsociety.org/article/andalusite-jewelry-and-gemstone-information/"
+     ]
     },
     "soak": {
      "rating": "unknown",
@@ -8138,10 +8185,13 @@
      "sources": []
     },
     "salt": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "For agate in general, Geology.com says agate is a porous material that readily accepts dye, and the International Gem Society says its porous structure lets it absorb dyes easily. A porous stone can take in liquid, so keep any salt water contact brief.",
+     "short": "Agate is porous and absorbs liquids, so keep salt water contact brief.",
+     "sources": [
+      "https://geology.com/gemstones/agate/",
+      "https://www.gemsociety.org/article/agate-gem-information/"
+     ]
     },
     "toxicity": {
      "rating": "ok",
@@ -8166,10 +8216,13 @@
      "sources": []
     },
     "soak": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "For agate in general, Geology.com says agate is a porous material that readily accepts dye, and the International Gem Society says its porous structure lets it absorb dyes easily. A porous stone can take in liquid, so keep any soak brief.",
+     "short": "Agate is porous and absorbs liquids, so keep soaking brief.",
+     "sources": [
+      "https://geology.com/gemstones/agate/",
+      "https://www.gemsociety.org/article/agate-gem-information/"
+     ]
     }
    }
   },
@@ -8189,10 +8242,12 @@
      ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "GIA says heat from intense light can cause fine fracture lines called crazing in opal.",
+     "short": "Heat from intense light can cause crazing in opal.",
+     "sources": [
+      "https://www.gia.edu/opal-care-cleaning"
+     ]
     },
     "heat": {
      "rating": "brief_only",
@@ -8203,7 +8258,7 @@
      ]
     },
     "chemicals": {
-     "rating": "brief_only",
+     "rating": "avoid",
      "reason": "Opal is soluble in hot salt water, bases and hydrofluoric acid, per Wikipedia (family level). No advice for dendritic opal specifically.",
      "short": "Opal is soluble in hot salt water, bases and hydrofluoric acid, per Wikipedia (family level).",
      "sources": [
@@ -10394,10 +10449,12 @@
      "sources": []
     },
     "toxicity": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "The International Gem Society toxicity table lists quartz with silicosis as the hazard, which comes from breathing dust when stones are cut. Wearing and handling a finished piece is not the concern.",
+     "short": "The only listed hazard is dust from cutting, not handling.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-toxicity-table/"
+     ]
     },
     "scratches_storage": {
      "rating": "unknown",
@@ -10891,10 +10948,13 @@
      "sources": []
     },
     "salt": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "For agate in general, Geology.com says agate is a porous material that readily accepts dye, and the International Gem Society says its porous structure lets it absorb dyes easily. A porous stone can take in liquid, so keep any salt water contact brief.",
+     "short": "Agate is porous and absorbs liquids, so keep salt water contact brief.",
+     "sources": [
+      "https://geology.com/gemstones/agate/",
+      "https://www.gemsociety.org/article/agate-gem-information/"
+     ]
     },
     "toxicity": {
      "rating": "ok",
@@ -10919,10 +10979,13 @@
      "sources": []
     },
     "soak": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "For agate in general, Geology.com says agate is a porous material that readily accepts dye, and the International Gem Society says its porous structure lets it absorb dyes easily. A porous stone can take in liquid, so keep any soak brief.",
+     "short": "Agate is porous and absorbs liquids, so keep soaking brief.",
+     "sources": [
+      "https://geology.com/gemstones/agate/",
+      "https://www.gemsociety.org/article/agate-gem-information/"
+     ]
     }
    }
   },
@@ -11091,10 +11154,12 @@
    "aliases": [],
    "care": {
     "water": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For beryl in general, the International Gem Society says included stones like most beryls should be cleaned with mild detergent and warm water.",
+     "short": "The International Gem Society recommends mild detergent and warm water for beryl.",
+     "sources": [
+      "https://www.gemsociety.org/article/beryl-jewelry-gemstone-information/"
+     ]
     },
     "sun_light": {
      "rating": "unknown",
@@ -11148,10 +11213,12 @@
      ]
     },
     "soak": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "For beryl in general, the International Gem Society recommends mild detergent and warm water. Our sources cover washing, not a long soak, so keep it brief.",
+     "short": "Our sources cover washing, not a long soak, so keep it brief.",
+     "sources": [
+      "https://www.gemsociety.org/article/beryl-jewelry-gemstone-information/"
+     ]
     }
    }
   },
@@ -11198,10 +11265,12 @@
      "sources": []
     },
     "toxicity": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For calcite in general, the International Gem Society toxicity table lists no known toxicity risk. It notes calcite is soluble in acids.",
+     "short": "For calcite in general, the International Gem Society lists no known toxicity risk.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-toxicity-table/"
+     ]
     },
     "scratches_storage": {
      "rating": "avoid",
@@ -11941,10 +12010,12 @@
      ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "For tourmaline in general, the International Gem Society says irradiated stones may fade with heat or prolonged exposure to bright light. Untreated stones are not covered.",
+     "short": "For tourmaline in general, the International Gem Society says irradiated stones may fade in prolonged bright light.",
+     "sources": [
+      "https://www.gemsociety.org/article/tourmaline-jewelry-and-gemstone-information/"
+     ]
     },
     "heat": {
      "rating": "brief_only",
@@ -12207,10 +12278,12 @@
      "sources": []
     },
     "toxicity": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For sodalite in general, the International Gem Society toxicity table lists no known toxicity risk. It notes sodalite is soluble in acids.",
+     "short": "For sodalite in general, the International Gem Society lists no known toxicity risk.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-toxicity-table/"
+     ]
     },
     "scratches_storage": {
      "rating": "brief_only",
@@ -12915,10 +12988,12 @@
      ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "GIA says heat from intense light can cause fine fracture lines called crazing in opal.",
+     "short": "Heat from intense light can cause crazing in opal.",
+     "sources": [
+      "https://www.gia.edu/opal-care-cleaning"
+     ]
     },
     "heat": {
      "rating": "brief_only",
@@ -12930,7 +13005,7 @@
      ]
     },
     "chemicals": {
-     "rating": "brief_only",
+     "rating": "avoid",
      "reason": "The wiki lists opal as soluble in bases and hydrofluoric acid, among others. No cleaning-chemical advice is given for hyalite.",
      "short": "The wiki lists opal as soluble in bases and hydrofluoric acid, among others.",
      "sources": [
@@ -13376,10 +13451,13 @@
      ]
     },
     "salt": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "For agate in general, Geology.com says agate is a porous material that readily accepts dye, and the International Gem Society says its porous structure lets it absorb dyes easily. A porous stone can take in liquid, so keep any salt water contact brief.",
+     "short": "Agate is porous and absorbs liquids, so keep salt water contact brief.",
+     "sources": [
+      "https://geology.com/gemstones/agate/",
+      "https://www.gemsociety.org/article/agate-gem-information/"
+     ]
     },
     "toxicity": {
      "rating": "ok",
@@ -13404,10 +13482,13 @@
      "sources": []
     },
     "soak": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "For agate in general, Geology.com says agate is a porous material that readily accepts dye, and the International Gem Society says its porous structure lets it absorb dyes easily. A porous stone can take in liquid, so keep any soak brief.",
+     "short": "Agate is porous and absorbs liquids, so keep soaking brief.",
+     "sources": [
+      "https://geology.com/gemstones/agate/",
+      "https://www.gemsociety.org/article/agate-gem-information/"
+     ]
     }
    }
   },
@@ -13827,10 +13908,12 @@
      ]
     },
     "salt": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "For turquoise in general, geology.com says it is often porous and absorbs liquids such as perspiration, body oil and cleaning products. Salt water can soak in the same way, so keep contact short.",
+     "short": "For turquoise in general, geology.com says it is often porous and absorbs liquids.",
+     "sources": [
+      "https://geology.com/minerals/turquoise.shtml"
+     ]
     },
     "toxicity": {
      "rating": "brief_only",
@@ -14244,10 +14327,13 @@
      "sources": []
     },
     "salt": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "For agate in general, Geology.com says agate is a porous material that readily accepts dye, and the International Gem Society says its porous structure lets it absorb dyes easily. A porous stone can take in liquid, so keep any salt water contact brief.",
+     "short": "Agate is porous and absorbs liquids, so keep salt water contact brief.",
+     "sources": [
+      "https://geology.com/gemstones/agate/",
+      "https://www.gemsociety.org/article/agate-gem-information/"
+     ]
     },
     "toxicity": {
      "rating": "ok",
@@ -14274,10 +14360,13 @@
      ]
     },
     "soak": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "For agate in general, Geology.com says agate is a porous material that readily accepts dye, and the International Gem Society says its porous structure lets it absorb dyes easily. A porous stone can take in liquid, so keep any soak brief.",
+     "short": "Agate is porous and absorbs liquids, so keep soaking brief.",
+     "sources": [
+      "https://geology.com/gemstones/agate/",
+      "https://www.gemsociety.org/article/agate-gem-information/"
+     ]
     }
    }
   },
@@ -14599,10 +14688,12 @@
    ],
    "care": {
     "water": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For jade in general, the International Gem Society recommends warm water, detergent and a soft brush.",
+     "short": "The International Gem Society recommends warm water, detergent and a soft brush for jade.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-care-guide/"
+     ]
     },
     "sun_light": {
      "rating": "avoid",
@@ -14639,22 +14730,28 @@
      "sources": []
     },
     "scratches_storage": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For jade in general, the International Gem Society says both jadeite and nephrite are tough with little to worry about.",
+     "short": "The International Gem Society says jade is tough with little to worry about.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-care-guide/"
+     ]
     },
     "cleaning": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For jade in general, the International Gem Society recommends warm water, detergent and a soft brush, and says jadeite and nephrite may withstand mechanical cleaning.",
+     "short": "The International Gem Society says jade may withstand mechanical cleaning.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-care-guide/"
+     ]
     },
     "soak": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "For jade in general, the International Gem Society recommends warm water, detergent and a soft brush. Our sources cover washing, not a long soak, so keep it brief.",
+     "short": "Our sources cover washing, not a long soak, so keep it brief.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-care-guide/"
+     ]
     }
    }
   },
@@ -14846,10 +14943,12 @@
      "sources": []
     },
     "toxicity": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "The International Gem Society toxicity table lists quartz with silicosis as the hazard, which comes from breathing dust when stones are cut. Wearing and handling a finished piece is not the concern.",
+     "short": "The only listed hazard is dust from cutting, not handling.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-toxicity-table/"
+     ]
     },
     "scratches_storage": {
      "rating": "unknown",
@@ -15154,10 +15253,13 @@
      ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "London blue is a trade name for colorless topaz that has been irradiated and heated, and GIA says the blue color produced this way is stable to light.",
+     "short": "GIA says the blue color of irradiated and heated topaz is stable to light.",
+     "sources": [
+      "https://www.gia.edu/UK-EN/gems-gemology/spring-1985-topaz-color-nassau",
+      "https://geology.com/minerals/topaz.shtml"
+     ]
     },
     "heat": {
      "rating": "avoid",
@@ -15754,10 +15856,12 @@
      "sources": []
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "For chalcedony in general, the International Gem Society says almost any chalcedony can be turned red by heating in an oven, so heat can change its color.",
+     "short": "Heat can change the color of chalcedony.",
+     "sources": [
+      "https://www.gemsociety.org/article/chalcedony-jewelry-and-gemstone-information/"
+     ]
     },
     "chemicals": {
      "rating": "unknown",
@@ -17417,10 +17521,12 @@
      "sources": []
     },
     "toxicity": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For agate in general, the International Gem Society toxicity table rates the risk low, with silicosis as the hazard. That concerns dust from cutting, not handling a finished stone.",
+     "short": "For agate in general, the International Gem Society rates toxicity low, with silicosis from cutting dust.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-toxicity-table/"
+     ]
     },
     "scratches_storage": {
      "rating": "unknown",
@@ -17693,10 +17799,12 @@
      "sources": []
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "Same as bornite. The International Gem Society lists bornite as soluble in acids, so keep acids away.",
+     "short": "Same as bornite. The International Gem Society lists bornite as soluble in acids, so keep acids away.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-care-guide/"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -17705,17 +17813,19 @@
      "sources": []
     },
     "toxicity": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "Same as bornite. The International Gem Society rates bornite High risk (hazard copper, soluble in acids), mainly for dust and ingestion. No bornite-specific statement on wearing or handling an intact stone. The International Gem Society says most minerals are safe to handle normally.",
+     "short": "Same as bornite. The International Gem Society rates bornite High risk (hazard copper, soluble in acids), mainly for dust and…",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-care-guide/"
+     ]
     },
     "scratches_storage": {
-     "rating": "unknown",
-     "reason": "Sources give hardness 3 but no scratch or storage advice.",
-     "short": "Sources give hardness 3 but no scratch or storage advice.",
+     "rating": "avoid",
+     "reason": "Same as bornite. Too soft and brittle for anything but a collector curiosity.",
+     "short": "Same as bornite. Too soft and brittle for anything but a collector curiosity.",
      "sources": [
-      "https://geology.com/minerals/bornite.shtml"
+      "https://www.gemsociety.org/article/bornite-jewelry-gemstone-information/"
      ]
     },
     "cleaning": {
@@ -19136,10 +19246,12 @@
      "sources": []
     },
     "toxicity": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "The International Gem Society toxicity table lists quartz with silicosis as the hazard, which comes from breathing dust when stones are cut. Wearing and handling a finished piece is not the concern.",
+     "short": "The only listed hazard is dust from cutting, not handling.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-toxicity-table/"
+     ]
     },
     "scratches_storage": {
      "rating": "ok",
@@ -19394,10 +19506,12 @@
      ]
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "Gentle heating lightens dark stones and higher heat risks removing all color.",
+     "short": "Gentle heating lightens dark stones and higher heat risks removing all color.",
+     "sources": [
+      "https://www.gemsociety.org/article/fluorite-jewelry-gemstone-information/"
+     ]
     },
     "chemicals": {
      "rating": "brief_only",
@@ -19408,10 +19522,12 @@
      ]
     },
     "salt": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "The International Gem Society says fluorites are slightly soluble in water and should never be submerged, and a salt bath means submerging it.",
+     "short": "Fluorite should never be submerged, so skip salt baths.",
+     "sources": [
+      "https://www.gemsociety.org/article/fluorite-jewelry-gemstone-information/"
+     ]
     },
     "toxicity": {
      "rating": "brief_only",
@@ -19422,9 +19538,9 @@
      ]
     },
     "scratches_storage": {
-     "rating": "ok",
-     "reason": "Store fluorite separately from harder gemstones to prevent contact scratches.",
-     "short": "Store fluorite separately from harder gemstones to prevent contact scratches.",
+     "rating": "avoid",
+     "reason": "Soft with perfect cleavage. Store apart from harder gems.",
+     "short": "Soft with perfect cleavage.",
      "sources": [
       "https://www.gemsociety.org/article/fluorite-jewelry-gemstone-information/"
      ]
@@ -20568,10 +20684,12 @@
      ]
     },
     "cleaning": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "The International Gem Society says realgar must not come into contact with water or steam, which can release toxic fumes. It is also very soft, with a hardness of only 1.5 to 2.",
+     "short": "The International Gem Society says realgar must not touch water or steam, which can release toxic fumes.",
+     "sources": [
+      "https://www.gemsociety.org/article/realgar-jewelry-and-gemstone-information/"
+     ]
     },
     "soak": {
      "rating": "avoid",
@@ -20613,10 +20731,12 @@
      "sources": []
     },
     "salt": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "For agate in general, the International Gem Society says chalcedony is porous and absorbs dyes easily, and dyeing is common. Salt water can soak into a porous stone, so keep contact short.",
+     "short": "For agate in general, the International Gem Society says its porous structure absorbs dyes easily.",
+     "sources": [
+      "https://www.gemsociety.org/article/agate-gem-information/"
+     ]
     },
     "toxicity": {
      "rating": "ok",
@@ -20641,10 +20761,12 @@
      "sources": []
     },
     "soak": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "For agate in general, the International Gem Society says chalcedony is porous and absorbs dyes easily, and dyeing is common. Long soaks may affect dyed stones, so keep them short.",
+     "short": "For agate in general, the International Gem Society says its porous structure absorbs dyes easily.",
+     "sources": [
+      "https://www.gemsociety.org/article/agate-gem-information/"
+     ]
     }
    }
   },
@@ -23803,10 +23925,12 @@
      "sources": []
     },
     "toxicity": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "The International Gem Society toxicity table lists quartz with silicosis as the hazard, which comes from breathing dust when stones are cut. Wearing and handling a finished piece is not the concern.",
+     "short": "The only listed hazard is dust from cutting, not handling.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-toxicity-table/"
+     ]
     },
     "scratches_storage": {
      "rating": "ok",
@@ -23918,10 +24042,12 @@
    ],
    "care": {
     "water": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For ruby in general, the International Gem Society care guide recommends warm water, detergent and a soft brush. It says nothing about soaking.",
+     "short": "For ruby in general, the International Gem Society recommends warm water, detergent and a soft brush.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-care-guide/"
+     ]
     },
     "sun_light": {
      "rating": "unknown",
@@ -23958,10 +24084,12 @@
      ]
     },
     "scratches_storage": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For ruby in general, the International Gem Society says its hardness of 9 and lack of cleavage make it an excellent everyday jewelry stone. Heavily included or fractured stones need more care.",
+     "short": "For ruby in general, the International Gem Society says its hardness of 9 and lack of cleavage suit everyday wear.",
+     "sources": [
+      "https://www.gemsociety.org/article/ruby-jewelry-and-gemstone-information/"
+     ]
     },
     "cleaning": {
      "rating": "brief_only",
@@ -24321,10 +24449,12 @@
      "sources": []
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "The International Gem Society says heating may lighten some dark sugilite, so heat can change its color.",
+     "short": "Heat may lighten dark sugilite.",
+     "sources": [
+      "https://www.gemsociety.org/article/sugilite-jewelry-and-gemstone-information/"
+     ]
     },
     "chemicals": {
      "rating": "unknown",
@@ -26140,10 +26270,12 @@
    ],
    "care": {
     "water": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For tourmaline in general, the International Gem Society care guide recommends warm water, detergent and a soft brush. It says nothing about soaking.",
+     "short": "For tourmaline in general, the International Gem Society recommends warm water, detergent and a soft brush.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-care-guide/"
+     ]
     },
     "sun_light": {
      "rating": "ok",
@@ -26667,10 +26799,12 @@
    ],
    "care": {
     "water": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For topaz in general, the International Gem Society care guide recommends warm water, detergent and a soft brush. It says nothing about soaking.",
+     "short": "For topaz in general, the International Gem Society recommends warm water, detergent and a soft brush.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-care-guide/"
+     ]
     },
     "sun_light": {
      "rating": "unknown",
@@ -27213,10 +27347,12 @@
      "sources": []
     },
     "toxicity": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For calcite in general, the International Gem Society toxicity table lists no known toxicity hazard.",
+     "short": "The International Gem Society lists no known toxicity for calcite.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-toxicity-table/"
+     ]
     },
     "scratches_storage": {
      "rating": "unknown",
@@ -27244,10 +27380,12 @@
    "aliases": [],
    "care": {
     "water": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "For jade in general, the International Gem Society care guide recommends warm water, detergent and a soft brush. It says nothing about soaking.",
+     "short": "For jade in general, the International Gem Society recommends warm water, detergent and a soft brush.",
+     "sources": [
+      "https://www.gemsociety.org/article/gemstone-care-guide/"
+     ]
     },
     "sun_light": {
      "rating": "brief_only",
