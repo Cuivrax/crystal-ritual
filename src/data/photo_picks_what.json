@@ -798,5 +798,21 @@
   "alt_text": "Massive red eudialyte with white feldspar",
   "caption": "Massive eudialyte with white feldspar",
   "file": "stones__eudialyte/what.jpg"
+ },
+ "stones__cuprite": {
+  "source": "Canva stock photo (Canva Content License, used inside a Canva design)",
+  "page_url": "https://www.canva.com/photos/MAETp8Og-2E/",
+  "image_url": "canva design DAHeXoaAetY page 3",
+  "license": "Canva Content License",
+  "creator": "Canva contributor",
+  "credit": "Photo via Canva",
+  "canva_id": "MAETp8Og-2E",
+  "canva_title": "Piece of Raw Cuprite Stone on White Background",
+  "visual": "Blocky raw cuprite, grey metallic with red glints, on white",
+  "brightness": "Bright and sharp",
+  "confidence": "high",
+  "alt_text": "Piece of raw cuprite with grey metallic surface and red glints",
+  "caption": "A piece of raw cuprite",
+  "file": "stones__cuprite/what.jpg"
  }
 }

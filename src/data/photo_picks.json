@@ -859,5 +859,53 @@
   "alt_text": "Black prismatic arfvedsonite crystals with white orthoclase feldspar",
   "caption": "Arfvedsonite crystals with orthoclase",
   "file": "stones__arfvedsonite/hero.jpg"
+ },
+ "stones__green-jasper": {
+  "source": "Canva stock photo (Canva Content License, used inside a Canva design)",
+  "page_url": "https://www.canva.com/photos/MAETF4_6igY/",
+  "image_url": "canva design DAHeXoaAetY page 1",
+  "license": "Canva Content License",
+  "creator": "Canva contributor",
+  "credit": "Photo via Canva",
+  "canva_id": "MAETF4_6igY",
+  "canva_title": "Green Jasper Stone Isolated on White Background",
+  "visual": "Polished flat green jasper with faint lighter veins on white",
+  "brightness": "Bright and sharp",
+  "confidence": "medium",
+  "alt_text": "Polished green jasper with faint pale veins",
+  "caption": "Polished green jasper",
+  "file": "stones__green-jasper/hero.jpg"
+ },
+ "stones__cuprite": {
+  "source": "Canva stock photo (Canva Content License, used inside a Canva design)",
+  "page_url": "https://www.canva.com/photos/MADBo5JdCP8/",
+  "image_url": "canva design DAHeXoaAetY page 2",
+  "license": "Canva Content License",
+  "creator": "Canva contributor",
+  "credit": "Photo via Canva",
+  "canva_id": "MADBo5JdCP8",
+  "canva_title": "Red Cuprite Mineral Stone Isolated on White",
+  "visual": "Rough cuprite with dark red and steel grey metallic faces on white",
+  "brightness": "Bright and sharp",
+  "confidence": "high",
+  "alt_text": "Rough cuprite showing dark red and metallic grey faces",
+  "caption": "Raw cuprite with its dark red, metallic luster",
+  "file": "stones__cuprite/hero.jpg"
+ },
+ "stones__fire-quartz": {
+  "source": "Canva stock photo (Canva Content License, used inside a Canva design)",
+  "page_url": "https://www.canva.com/photos/MAE16B_yLdI/",
+  "image_url": "canva design DAHeXoaAetY page 4",
+  "license": "Canva Content License",
+  "creator": "Canva contributor",
+  "credit": "Photo via Canva",
+  "canva_id": "MAE16B_yLdI",
+  "canva_title": "red quartz mineral specimen stone rock geology gem crystal",
+  "visual": "Cluster of small quartz crystals colored brick red by hematite, warm blurred background",
+  "brightness": "Bright and sharp",
+  "confidence": "medium",
+  "alt_text": "Cluster of quartz crystals colored red by hematite",
+  "caption": "Quartz crystals colored red by hematite, the material sold as fire quartz",
+  "file": "stones__fire-quartz/hero.jpg"
  }
 }
