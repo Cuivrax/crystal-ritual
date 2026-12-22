@@ -996,7 +996,7 @@ body.theme-night { background: var(--night); color: var(--moon); }
 .atlas-cutout-box { aspect-ratio: 4 / 3; }
 .tile-mark { color: var(--tile-ink); opacity: 0.7; }
 .cutout { flex: none; display: flex; align-items: center; justify-content: center; }
-.cutout img { display: block; width: auto; height: auto; max-width: 128px; max-height: 112px; object-fit: contain; filter: saturate(1.5) contrast(1.12) brightness(1.08) drop-shadow(1.5px 0 0 #fff) drop-shadow(-1.5px 0 0 #fff) drop-shadow(0 1.5px 0 #fff) drop-shadow(0 -1.5px 0 #fff) drop-shadow(0 8px 10px rgba(43, 37, 55, 0.25)); }
+.cutout img { display: block; width: auto; height: auto; max-width: 128px; max-height: 112px; object-fit: contain; filter: saturate(1.12) contrast(1.05) brightness(1.03) drop-shadow(1.5px 0 0 #fff) drop-shadow(-1.5px 0 0 #fff) drop-shadow(0 1.5px 0 #fff) drop-shadow(0 -1.5px 0 #fff) drop-shadow(0 8px 10px rgba(43, 37, 55, 0.25)); }
 .atlas-cutout-box .cutout img { max-width: 160px; max-height: 150px; }
 /* A checked photo of a stone whose page is not published yet fills the band. */
 .atlas-tile:has(.photo-mini) { padding: 0; }
@@ -1081,7 +1081,7 @@ ul.stone-chips, .prose ul.stone-chips { list-style: none; margin: 0; padding: 0;
 .stone-chip a { color: var(--ink); }
 .stone-cut, .stone-cut img { width: 34px !important; height: 34px !important; }
 .stone-chip.is-big .stone-cut, .stone-chip.is-big .stone-cut img { width: 44px !important; height: 44px !important; }
-.stone-cut img { object-fit: contain; filter: saturate(1.5) contrast(1.12) brightness(1.08) drop-shadow(0 3px 4px rgba(43, 37, 55, 0.2)); }
+.stone-cut img { object-fit: contain; filter: saturate(1.12) contrast(1.05) brightness(1.03) drop-shadow(0 3px 4px rgba(43, 37, 55, 0.2)); }
 .stone-dot { flex: none; width: 18px; height: 18px; margin: 8px; border-radius: 50%; box-shadow: inset 0 0 0 1px rgba(43, 37, 55, 0.14); }
 .stone-dot.is-empty { background: var(--line-2); }
 .stone-alt { margin-left: 4px; padding: 1px 8px; border-radius: 10px; background: var(--soft); font-size: 0.75rem; font-weight: 600; color: var(--muted); }
@@ -1255,3 +1255,14 @@ a.in-30-item:hover { color: var(--ink); filter: brightness(0.97); }
   .table-wrap.fits table { min-width: 0; table-layout: fixed; font-size: 0.875rem; }
   .table-wrap.fits th, .table-wrap.fits td { padding: 10px; overflow-wrap: break-word; hyphens: auto; }
 }
+
+/* Crystal grid plan, seven real stones on a round plate. */
+.grid-plan { margin: 20px 0 28px; max-width: 420px; }
+.grid-plate { position: relative; aspect-ratio: 1; border-radius: 50%; border: 1px solid var(--line); background: radial-gradient(circle at 50% 45%, #fff 0, var(--soft) 92%); }
+.grid-plate::before { content: ''; position: absolute; inset: 14%; border-radius: 50%; border: 1px dashed #C9BEDB; }
+.grid-plate .gs { position: absolute; width: 19%; aspect-ratio: 1; transform: translate(-50%, -50%); display: flex; align-items: center; justify-content: center; }
+.grid-plate .gs.is-center { left: 50%; top: 50%; width: 27%; }
+.grid-plate .cutout, .grid-plate .cutout img { display: block; width: 100%; height: 100%; }
+.grid-plate .cutout img { object-fit: contain; max-width: none; max-height: none; }
+.grid-plate b { position: absolute; bottom: -14px; left: 50%; transform: translateX(-50%); font-size: 0.75rem; font-weight: 700; color: var(--muted); }
+.grid-plan figcaption { margin-top: 10px; font-size: 0.875rem; color: var(--muted); }

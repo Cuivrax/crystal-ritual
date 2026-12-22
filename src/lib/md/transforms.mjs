@@ -24,6 +24,20 @@ export function toolKeyFor(comment) {
   return null;
 }
 
+/** "<!-- GRID <center stone> <ring stone>. Caption. -->" draws a seven stone layout with the real cut-outs. */
+function gridFigure(value, ctx) {
+  const m = /^<!--\s*GRID\s+([a-z-]+)\s+([a-z-]+)\.\s*([\s\S]*?)\s*-->$/.exec(value);
+  const cut = ctx.helpers?.stoneCutout;
+  if (!m || !cut || !cut(m[1]) || !cut(m[2])) return null;
+  const ring = [12, 2, 4, 6, 8, 10].map((h) => {
+    const a = (h / 12) * 2 * Math.PI;
+    const pos = `left:${(50 + 36 * Math.sin(a)).toFixed(1)}%;top:${(50 - 36 * Math.cos(a)).toFixed(1)}%`;
+    return `<span class="gs" style="${pos}">${cut(m[2])}<b>${h}</b></span>`;
+  }).join('');
+  const caption = m[3].replace(/[<>]/g, '');
+  return `<figure class="grid-plan"><div class="grid-plate" aria-hidden="true"><span class="gs is-center">${cut(m[1])}</span>${ring}</div><figcaption>${caption}</figcaption></figure>`;
+}
+
 /**
  * Removes every HTML comment. Photo notes become figures when their file exists
  * (ctx.photoHtml, keyed by role), the hero photo is kept aside in ctx.hero.
@@ -47,6 +61,8 @@ export function processComments(tree, ctx) {
       if (figure && !inline) return [{ ...raw(figure), photoRole: photo.role }];
       return [];
     }
+    const grid = gridFigure(value, ctx);
+    if (grid && !inline) return [raw(grid)];
     const key = toolKeyFor(value);
     if (key && !inline) {
       ctx.slots.push(key);

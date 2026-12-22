@@ -58,11 +58,7 @@ sources:
 
 Raw crystals are stones left unpolished, as natural points, clusters or rough chunks, while tumbled stones are the same materials rolled in a barrel with grit and water for days and weeks until they come out smooth, rounded and shiny. Tumbling changes the shape and the surface, not the mineral, so hardness, care and safety stay the same. Pick tumbled for a pocket or a bowl you handle, and raw for a shelf where crystal faces and texture can show.
 
-<!-- PHOTO HERO, a pair side by side, the same stone raw and tumbled. Both Commons files have visual_check ok, visual_use secondary.
-LEFT, raw. Wikimedia Commons, "File Citrine-from-brasil-rough-cristals.jpg", by Paweł Maliszczak. Page https://commons.wikimedia.org/wiki/File:Citrine-from-brasil-rough-cristals.jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Citrine-from-brasil-rough-cristals.jpg/1280px-Citrine-from-brasil-rough-cristals.jpg (tracking parameters removed). License CC BY-SA 4.0. Credit line "Photo Paweł Maliszczak [hardleo.com], CC BY-SA 4.0, via Wikimedia Commons". Visual note "raw small yellow crystals on black background". Alt text "Small rough yellow quartz crystals sold as citrine, on a black background".
-RIGHT, tumbled. Wikimedia Commons, "File Tumble-polished citrine 1.jpg", by W.carter. Page https://commons.wikimedia.org/wiki/File:Tumble-polished_citrine_1.jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Tumble-polished_citrine_1.jpg/1280px-Tumble-polished_citrine_1.jpg (tracking parameters removed). License CC BY-SA 4.0. Credit line "Photo W.carter, CC BY-SA 4.0, via Wikimedia Commons". Visual note "tumbled stone, yellow-brown with inclusions, white background". Alt text "A tumble-polished yellow-brown citrine resting on an upside-down drinking glass".
-Neutral caption "Left, rough crystals sold as citrine. Right, a tumble-polished citrine." Say nothing about natural or heated color, neither file has a lab report.
-Better single photo to check first, "File Quarz - Aventurin.jpg" by Ra'ike, a raw piece, a tumble-polished stone and a cabochon of aventurine in one frame, CC BY-SA 3.0, page https://commons.wikimedia.org/wiki/File:Quarz_-_Aventurin.jpg . Its visual_check is empty, so it is not used until checked. -->
+<!-- PHOTO HERO. Wikimedia Commons, "File Quarz - Aventurin.jpg", by Ra'ike. Page https://commons.wikimedia.org/wiki/File:Quarz_-_Aventurin.jpg . License CC BY-SA 3.0. visual_check ok. -->
 
 ## Raw vs Tumbled at a Glance
 
@@ -78,6 +74,8 @@ Better single photo to check first, "File Quarz - Aventurin.jpg" by Ra'ike, a ra
 
 ## What Tumbling Does to a Stone
 
+<!-- PHOTO 1. Page https://commons.wikimedia.org/wiki/File:Citrine-from-brasil-rough-cristals.jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Citrine-from-brasil-rough-cristals.jpg/1280px-Citrine-from-brasil-rough-cristals.jpg . License CC BY-SA 4.0. Credit line "Photo Paweł Maliszczak [hardleo.com], CC BY-SA 4.0, via Wikimedia Commons". visual_check ok. Caption "Raw, small rough crystals sold as citrine." Alt text "Small rough yellow quartz crystals sold as citrine, on a black background". -->
+
 **Mineral Fact.** Tumbled stones are small, rounded, brightly polished pieces of rocks and minerals, also known as polished stones, tumbled gems or baroque gems. A rotary tumbler turns a barrel holding the stones, abrasive grit and water for days and weeks at a time. In the first step the grit gets caught between the rocks and wears off sharp points and edges. Two more steps with finer silicon carbide smooth the surfaces, and a final polish such as micron-size aluminum oxide leaves the bright, lustrous finish. The first stages take about a week each and the whole process about a month, although the actual work is only a couple of hours.
 
 Not every stone suits the barrel. The most popular tumbling materials have a Mohs hardness between 5 and 8, are durable and take a good polish, and quartz, agate and jasper are favorites. Agate is the most popular rough for producing tumbled stones. Every stone in a barrel needs the same hardness, because harder stones will scratch softer ones.
@@ -85,6 +83,8 @@ Not every stone suits the barrel. The most popular tumbling materials have a Moh
 Polish also shows what was there all along, good and bad. It can reveal grain and pattern, as in tumbled petrified wood, and it shows flaws. Aventurine with coarse mica flakes comes out pitted, because the mica tends to pluck out during polishing. A few small pits on a tumbled aventurine are normal, not damage.
 
 ### Tumbling Copies What Rivers Do
+
+<!-- PHOTO 2. Page https://commons.wikimedia.org/wiki/File:Tumble-polished_citrine_1.jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Tumble-polished_citrine_1.jpg/1280px-Tumble-polished_citrine_1.jpg . License CC BY-SA 4.0. Credit line "Photo W.carter, CC BY-SA 4.0, via Wikimedia Commons". visual_check ok. Caption "Tumbled, a polished citrine with its points gone." Alt text "A tumble-polished yellow-brown citrine". -->
 
 Nature runs the same process. Miners recover many spinels from stream gravels, where, in the International Gem Society's words, "the rough-and-tumble action of the stream smoothed these gem crystals into rounded shapes and removed much of the included and fractured parts."
 

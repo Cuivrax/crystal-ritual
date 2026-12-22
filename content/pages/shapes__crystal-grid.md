@@ -84,6 +84,8 @@ Both were jewels worn on the body. A tabletop grid laid out around a personal go
 
 This layout takes about five minutes. One stone goes in the center and six go around it, like hours on a clock face.
 
+<!-- GRID clear-quartz amethyst. The 7-stone layout from above, one stone in the center and six at the 12, 2, 4, 6, 8 and 10 o'clock spots, about 2 inches out. -->
+
 1. **Pick one goal and write it on a small card.** Make it concrete. "Send the portfolio to three studios by Friday" gives the grid a job. "Success" does not.
 2. **Choose a spot you pass every day.** Keep it out of direct sun if you use amethyst or citrine. Some of their color can fade with prolonged exposure to intense light, and the [Care Checker](/tools/crystal-care-checker/) rates both Brief Only for sun. Keep candles away too, since it rates both Avoid for heat.
 3. **Lay down a base.** A plate, a tray, a cloth or a sheet of paper. You do not need a special board.
@@ -134,9 +136,13 @@ Every stone in these layouts is rated OK for handling and OK for a rinse in our 
 
 ### The Envelope Money Grid
 
+<!-- GRID citrine clear-quartz. Citrine in the center, six clear quartz around it. -->
+
 **Try This.** Set the grid on top of the envelope where your receipts go. A tumbled [citrine](/stones/citrine/), a Classic money stone in modern guides, sits in the center with six small clear quartz points around it. On Sunday evening, pick up the citrine, open your banking app and look at the week. Heated or natural, citrine works the same as a cue, and our [crystals for money](/crystals-for/money/) page builds this into a weekly budget ritual. Keep it away from the stove and from candles, since citrine is rated Avoid for heat.
 
 ### The Kindness Grid on a Dresser
+
+<!-- GRID rose-quartz rose-quartz. One larger rose quartz in the center, six small ones around it. -->
 
 **Try This.** Put a [rose quartz](/stones/rose-quartz/), a Classic love stone in modern guides, on a card with the names of three people you have meant to call or write to, and ring it with six small tumbled rose quartz. Each evening, take one name and send one message. Common rose quartz is rated OK for sun, though the rare transparent pink crystals fade in heat or light. For a big week at work, try red jasper, a Classic confidence stone, at the center with six citrine.
 

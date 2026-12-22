@@ -125,7 +125,7 @@ export async function renderPage(page, site) {
     if (p.pair) { pair.push({ side: p.pair, label: p.label, html: p.meta ? await figureHtml(p, p.meta, { variant: 'card' }) : null }); continue; }
     if (!p.meta || !p.role) continue;
     if (p.hero) {
-      if (!heroHtml) heroHtml = await figureHtml(p, p.meta, { variant: 'hero', eager: true });
+      if (!heroHtml) heroHtml = await figureHtml(p, p.meta, { variant: page.type === 'stone' || page.type === 'home' ? 'hero' : 'wide', eager: true });
       photoHtml.set('hero', heroHtml);
     } else if (!photoHtml.has(p.role)) {
       photoHtml.set(p.role, await figureHtml(p, p.meta, { variant: 'inline' }));

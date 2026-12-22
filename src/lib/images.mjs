@@ -87,6 +87,7 @@ const creditMarker = (photo) => {
 export async function figureHtml(photo, meta, { variant = 'inline', eager = false } = {}) {
   const opts = {
     hero: { widths: [420, 840], sizes: '(min-width: 900px) 420px, 92vw', ratio: [4, 5] },
+    wide: { widths: [420, 840], sizes: '(min-width: 900px) 420px, 92vw', ratio: [4, 3] },
     inline: { widths: [400, 800], sizes: '(min-width: 900px) 380px, 92vw' },
     card: { widths: [320, 640], sizes: '(min-width: 900px) 300px, 92vw', ratio: [4, 3], avif: false },
     rank: { widths: [150, 300], sizes: '150px', ratio: [1, 1], avif: false },
@@ -104,5 +105,5 @@ export async function figureHtml(photo, meta, { variant = 'inline', eager = fals
     said = alt ? `${alt.charAt(0).toUpperCase()}${alt.slice(1)}.` : '';
   }
   const cap = said ? `<figcaption>${variant === 'aside' ? `<span class="photo-said">${esc(said)}</span>` : esc(said)}</figcaption>` : '';
-  return `<figure class="photo photo-${variant}"${mark}>${pic}${cap}</figure>`;
+  return `<figure class="photo photo-${variant === 'wide' ? 'hero' : variant}"${mark}>${pic}${cap}</figure>`;
 }
