@@ -187,7 +187,7 @@ Yes for a wash, and a short rinse is fine. Our [Care Checker](/tools/crystal-car
 
 ## Price Guide
 
-No reliable US price figures are published for yellow jasper on its own, so this guide gives none. The International Gem Society explains that jaspers are very common, so most of the value in a piece comes from three things.
+No reliable US price figures are published for yellow jasper on its own. The International Gem Society explains that jaspers are very common, so most of the value in a piece comes from three things.
 
 - **Color.** How saturated the yellow is.
 - **Pattern.** How attractive the mottling, rings or breccia are.

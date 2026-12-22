@@ -75,7 +75,7 @@ The crystals most linked to money are green aventurine, pyrite and citrine, foll
 | Citrine | Classic | Golden yellow, nicknamed the merchant's stone | Mostly heated amethyst, intense light can fade it |
 | Ammolite | Classic | A rainbow fossil sold as a prosperity stone | Thin and delicate, never in water you drink |
 | Epidote | Classic | Green, and read as growth | Sensitive to heat and acids |
-| Moss agate | Classic | Called the gardener's stone in modern lore | No care data yet |
+| Moss agate | Classic | Called the gardener's stone in modern lore | Porous, often dyed |
 | Jade, green & blue | Classic | Chinese emblems of riches and long life | Ask about dye and resin |
 
 Green jade and blue jade rank separately in our data. They share one card here, since both are jade. Before any stone meets water, salt or a sunny window, look it up in the [Care Checker](/tools/crystal-care-checker/).
@@ -119,7 +119,7 @@ For a money bowl, a wallet or a cash drawer, pick hard stones that do not mind c
 
 Leave ammolite, whose thin layers can separate with a jolt, and epidote, which has perfect cleavage, out of a bowl of loose coins. Pyrite tarnishes, so a dry spot is the cautious choice, and citrine is best kept out of a sunny window.
 
-**Safety.** Coins and small tumbled stones are choking hazards for babies, young children and pets, so keep the bowl out of reach. Pyrite and ammolite never go in water you drink. If a pet chews on pyrite, keep it away from the stone and ask your vet, since our care data has no toxicity rating for pyrite yet.
+**Safety.** Coins and small tumbled stones are choking hazards for babies, young children and pets, so keep the bowl out of reach. Pyrite and ammolite never go in water you drink. If a pet chews on pyrite, keep it away from the stone and ask your vet, since pyrite is an iron sulfide and not something to swallow.
 
 ## The Money Stones, One by One
 
@@ -129,7 +129,7 @@ Leave ammolite, whose thin layers can separate with a jolt, and epidote, which h
 
 ### Pyrite
 
-**Mineral Fact.** Pyrite is a brass-yellow iron sulfide with a bright metallic luster and the most common sulfide mineral. Its name comes from the Greek for fire, because it throws sparks when struck. **Tradition.** Kunz notes that some North American Indians used pyrite crystals as amulets, and that ancient Mexicans polished it into mirrors (*The Curious Lore of Precious Stones*, 1913, page 99). **Modern Association.** Classic for money, called the stone of abundance by one seller, with a cube on the desk or in a business space. **Care.** It is very brittle and heat sensitive. Our Care Checker has no water rating for pyrite yet, but it tarnishes easily and oxidizes when exposed to air and moisture, so a cube that darkens over time is not unusual. A dry shelf and a dry cloth are the cautious choice. More on [pyrite](/stones/pyrite/).
+**Mineral Fact.** Pyrite is a brass-yellow iron sulfide with a bright metallic luster and the most common sulfide mineral. Its name comes from the Greek for fire, because it throws sparks when struck. **Tradition.** Kunz notes that some North American Indians used pyrite crystals as amulets, and that ancient Mexicans polished it into mirrors (*The Curious Lore of Precious Stones*, 1913, page 99). **Modern Association.** Classic for money, called the stone of abundance by one seller, with a cube on the desk or in a business space. **Care.** It is very brittle and heat sensitive. It tarnishes easily and oxidizes when exposed to air and moisture, so a cube that darkens over time is not unusual. A dry shelf and a dry cloth are the cautious choice. More on [pyrite](/stones/pyrite/).
 
 ### Citrine
 
@@ -147,7 +147,7 @@ Leave ammolite, whose thin layers can separate with a jolt, and epidote, which h
 
 ### Moss Agate
 
-**Mineral Fact.** Moss agate is chalcedony, a fine-grained form of quartz, with mineral oxide inclusions in plant-like patterns. The "moss" only gives the impression of vegetation, and India, Scotland and the northwestern United States are among its sources. **Modern Association.** Classic for money, a stone said to draw new business and gradual expansion, with the gardener's-stone lore above behind it. **Care.** Our care data has no water, sun or salt rating for moss agate yet, so a soft dry cloth is the cautious choice until the [Care Checker](/tools/crystal-care-checker/) has one. Agate in general is porous and often dyed, so ask the seller whether the color is natural. More on [moss agate](/stones/moss-agate/).
+**Mineral Fact.** Moss agate is chalcedony, a fine-grained form of quartz, with mineral oxide inclusions in plant-like patterns. The "moss" only gives the impression of vegetation, and India, Scotland and the northwestern United States are among its sources. **Modern Association.** Classic for money, a stone said to draw new business and gradual expansion, with the gardener's-stone lore above behind it. **Care.** A soft dry cloth is the gentle way to clean it. Agate in general is porous and often dyed, so ask the seller whether the color is natural. More on [moss agate](/stones/moss-agate/).
 
 ### Jade, Green & Blue
 

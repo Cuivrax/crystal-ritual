@@ -217,7 +217,7 @@ Check your exact piece in the [Care Checker](/tools/crystal-care-checker/).
 
 Rising prices are exactly why imitations spread, as Hyršl noted in 2015. Czech supply has been depleted, and the best rough specimens often go to collectors for more than they would fetch as jewelry. Most genuine faceted stones are small, so a large faceted stone at a bargain price is the red flag.
 
-What moves the price is mostly size and quality, because large faceted stones and big rough pieces are rare. Part of the premium also comes from belief, since many people pay extra for its reputed healing properties. We give no price figures here, since the only current listing we found gave no size or weight.
+What moves the price is mostly size and quality, because large faceted stones and big rough pieces are rare. Part of the premium also comes from belief, since many people pay extra for its reputed healing properties. 
 
 What the fakes cost buyers is the price of a real stone paid for glass. Much of the moldavite sold online is undisclosed man-made glass, so anyone spending serious money on it should be knowledgeable and careful. A high price is no guarantee either, since the two huge fakes Hyršl saw were in a high-end jewelry shop. The checks above matter more than the tag.
 

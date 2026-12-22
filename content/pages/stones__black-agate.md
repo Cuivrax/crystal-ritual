@@ -170,7 +170,7 @@ The [Label Decoder](/tools/crystal-label-decoder/) turns the words on a tag into
 
 ### Can Black Agate Go in Water or Sun?
 
-Water, yes. Sun, no. Guides often suggest sunlight or salt water for cleansing, but our care data says Keep Out of Sun and has no salt rating, so the care data wins. Moonlight or sound are the gentle swaps. Check your piece in the [Care Checker](/tools/crystal-care-checker/), and see [crystals that fade in the sun](/care/crystals-that-fade-in-the-sun/).
+Water, yes. Sun, no. Guides often suggest sunlight or salt water for cleansing, but long sun can fade it and no gem reference clears salt. Moonlight or sound are the gentle swaps. Check your piece in the [Care Checker](/tools/crystal-care-checker/), and see [crystals that fade in the sun](/care/crystals-that-fade-in-the-sun/).
 
 ### How to Clean a Black Agate Bracelet
 

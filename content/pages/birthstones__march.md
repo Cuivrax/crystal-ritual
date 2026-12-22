@@ -50,8 +50,6 @@ The March birthstones are aquamarine and bloodstone, the two stones the American
 
 <!-- PHOTO TO FIND, hero, aquamarine. No aquamarine row in images_candidates.csv, and the aquamarine rows in images_commons_candidates.csv all have visual_check empty. Candidates to check first, "File AquamarineYalePeabodyYampolLoan.jpg" (CC0, Yale Peabody Museum label "Beryl variety aquamarine"), https://commons.wikimedia.org/wiki/File:AquamarineYalePeabodyYampolLoan.jpg , and "File Aquamarine (GeoDIL number - 1864).jpg" (CC0, Shannon Heinle), https://commons.wikimedia.org/wiki/File:Aquamarine_(GeoDIL_number_-_1864).jpg . Skip the rows that show an aquarium, tights or office buildings. Log file, license and credit after the visual check. -->
 
-<!-- PHOTO TO FIND, photo 2, bloodstone. No bloodstone row in images_candidates.csv, and the bloodstone rows in images_commons_candidates.csv all have visual_check empty. Candidates to check first, "File Heliotrope (GeoDIL number - 709).jpg" (CC0, Shannon Heinle), https://commons.wikimedia.org/wiki/File:Heliotrope_(GeoDIL_number_-_709).jpg , and "File Bloodstone 1 (49035782298).jpg" (CC BY 2.0, James St. John, credit required), https://commons.wikimedia.org/wiki/File:Bloodstone_1_(49035782298).jpg . Skip the Armeria flower rows and the Bloodstone Hill landscapes. -->
-
 ## March Birthstones at a Glance
 
 | | Aquamarine | Bloodstone |
@@ -88,7 +86,7 @@ The 1912 story gets told three ways. The International Gem Society's birthstone 
 
 So "traditional" usually means bloodstone, but which stone counts as the modern one depends on who you ask. Our table above keeps each version with its source.
 
-Aquamarine is the newcomer. On the old lists Kunz gathered, it was the October stone (page 315). The 1952 revision of the US list, by the Jewelry Industry Council of America, added stones to June, October, November and December. Today the AGS chart names aquamarine first. We found no reference source that dates when US lists began putting aquamarine ahead of bloodstone.
+Aquamarine is the newcomer. On the old lists Kunz gathered, it was the October stone (page 315). The 1952 revision of the US list, by the Jewelry Industry Council of America, added stones to June, October, November and December. Today the AGS chart names aquamarine first.
 
 ### Why Does March Have Two Birthstones?
 
@@ -116,6 +114,8 @@ Most gem aquamarine grows in cavities in granite pegmatites as a body of magma f
 - **Marriage.** **Tradition.** An old German translation of Thomas de Cantimpré says beryl "reawakens the love of married people" (pages 59 to 60). March's birthstone was also thought to enhance the happiness of marriages, and it is the gem of the 19th anniversary.
 
 ## Bloodstone, the Traditional March Birthstone
+
+<!-- PHOTO 2. Canva stock photo. Page https://www.canva.com/photos/MAEKwvdZyO4/ . Image https://www.canva.com/photos/MAEKwvdZyO4/ . License Canva Content License. Credit line "Photo via Canva". Visual check 2026-12-22, Polished bloodstone with small red spots. Alt text "Polished bloodstone with small red spots". -->
 
 **The Stone.** [Bloodstone](/stones/bloodstone/) is a dark green variety of chalcedony, a cryptocrystalline quartz, adorned with a spatter of bright red. Tiny inclusions of chlorite, amphibole and pyroxene are thought to give the green, and the red spots are iron oxide, most likely hematite. It forms at shallow depths and low temperatures, from silica-rich groundwater in fractures and cavities. European authors, and works of the 18th century and earlier, sometimes call it heliotrope.
 
@@ -185,23 +185,23 @@ Three questions for any seller. What is the mineral name? Has it been heated or 
 
 ## How to Care for March Birthstones
 
-These ratings come from the same data as our [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data with the reason and the source.
+Look up any other stone in our [Care Checker](/tools/crystal-care-checker/).
 
 | | Aquamarine | Bloodstone |
 |---|---|---|
 | Washing | OK. Soft brush, mild detergent, warm water | Unknown beyond a normal clean (see Cleaning) |
 | Soaking | Brief only | Unknown |
-| Sun and UV | Unknown | Unknown |
-| Heat | Unknown | Unknown |
+| Sun and UV | OK | Unknown |
+| Heat | Keep Away From Heat | Unknown |
 | Chemicals | Unknown | Unknown |
 | Salt | Unknown | Unknown |
 | Cleaning | Brief only. Ask a gemologist before ultrasonic or steam | OK. Handles mechanical cleaning, mild detergent and warm water preferred |
 | Knocks and scratches | OK. Resists scratching, but brittle | OK. No cleavage, tough |
 | Toxicity | Unknown | Unknown |
 
-GIA's March page says ultrasonic and steam cleaning are usually safe for aquamarine without fractures or liquid inclusions, but the IGS warns that inclusions can react badly, so our data keeps machines at Brief only. Bloodstone is best kept away from harsh chemicals and very hot temperatures, dried with a soft cloth and stored in soft fabric, cautions our care data does not cover yet.
+GIA's March page says ultrasonic and steam cleaning are usually safe for aquamarine without fractures or liquid inclusions, but the IGS warns that inclusions can react badly, so our Care Checker keeps machines at Brief only. Bloodstone is best kept away from harsh chemicals and very hot temperatures, dried with a soft cloth and stored in soft fabric.
 
-**Where the beliefs and the care data disagree.** Some crystal guides leave aquamarine in water for hours, in the rain, in salt water or in the sun, and some cleanse bloodstone in running water or morning sun. Our data allows a wash for aquamarine but keeps soaks brief, and it has no rating yet for salt, sun or any water for bloodstone. So skip the long soak, the salt bowl and the sunny sill. Moonlight or sound keeps both stones dry, as long as you bring them in before the morning sun.
+**Where the beliefs and the Care Checker disagree.** Some crystal guides leave aquamarine in water for hours, in the rain, in salt water or in the sun, and some cleanse bloodstone in running water or morning sun. Our Care Checker allows a wash for aquamarine but keeps soaks brief. Bloodstone gets a damp cloth. So skip the long soak, the salt bowl and the sunny sill. Moonlight or sound keeps both stones dry, as long as you bring them in before the morning sun.
 
 ## Sources
 

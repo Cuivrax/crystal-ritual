@@ -43,10 +43,6 @@ The May birthstone is emerald, the green variety of the mineral beryl and the on
 
 <!-- PHOTO HERO, emerald. Smithsonian NMNH, "Beryl (var. emerald)", Madagascar. Image https://collections.nmnh.si.edu/media/?irn=13069321 . Record http://n2t.net/ark:/65665/362e580f4-1aa4-4d29-a365-532f072ee4c9 . License CC0 (Smithsonian Open Access), https://www.si.edu/openaccess . Credit line "Smithsonian National Museum of Natural History, CC0". images_candidates.csv, visual_check ok, visual_use secondary ("dark green oval faceted emerald on gray with reflection"). Picked as hero because the checked hero candidate (Muzo, Colombia, record 387862164-40ea-4906-8d4a-2d4b1aeb38f8) is already the hero of zodiac__taurus.md. Swap back if the photo pass prefers the Muzo stone. Not used on any other page. Alt text "Dark green oval faceted emerald from Madagascar, Smithsonian collection". -->
 
-<!-- PHOTO 2, beside "Emerald, the Modern May Birthstone". Smithsonian NMNH, "Gachala Emerald", Gachala, Cundinamarca, Colombia. Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m309064b3ee9a444fa99462ac7e4da41be . Record http://n2t.net/ark:/65665/3d19e73ae-cfa7-4211-b293-faf2901717b4 . License CC0 (Smithsonian Open Access). Credit line "Smithsonian National Museum of Natural History, CC0". visual_check ok, visual_use secondary ("rough green emerald crystal on black, museum photo"). Not used on any other page. Alt text "Rough green emerald crystal, the Gachala Emerald from Colombia, Smithsonian collection". -->
-
-<!-- PHOTO 3, beside "Agate, the Traditional May Birthstone". Smithsonian NMNH, "Quartz (var. agate)", Peguot Lakes (near), Crow Wing Co., Minnesota. Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m397583f963e0d43c1975000f438fb4747 . Record http://n2t.net/ark:/65665/30fb4b15d-9114-432b-899a-6db9e5647c14 . License CC0 (Smithsonian Open Access). Credit line "Smithsonian National Museum of Natural History, CC0". visual_check ok, visual_use secondary ("museum polished banded agate, gray-brown, on stand"). Not used on any other page. Alt text "Polished gray and brown banded agate from Minnesota on a stand, Smithsonian collection". -->
-
 <!-- PHOTO TO FIND, chrysoprase. No chrysoprase row in images_candidates.csv, and every chrysoprase row in images_commons_candidates.csv has visual_check empty. Candidates to check first, "File Chrysoprase stone with white background.jpg" (CC0, Bordercolliez), https://commons.wikimedia.org/wiki/File:Chrysoprase_stone_with_white_background.jpg , and "File Chrysoprase (GeoDIL number - 2262).jpg" (CC0, Shannon Heinle), https://commons.wikimedia.org/wiki/File:Chrysoprase_(GeoDIL_number_-_2262).jpg . The Flickr photo by James St. John (32132827260) is already the hero of stones__chrysoprase.md. -->
 
 ## May Birthstones at a Glance
@@ -88,6 +84,8 @@ In his calendar of the months, Kunz gave May the emerald, the hawthorn and a ver
 
 ## Emerald, the Modern May Birthstone
 
+<!-- PHOTO 2, beside "Emerald, the Modern May Birthstone". Smithsonian NMNH, "Gachala Emerald", Gachala, Cundinamarca, Colombia. Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m309064b3ee9a444fa99462ac7e4da41be . Record http://n2t.net/ark:/65665/3d19e73ae-cfa7-4211-b293-faf2901717b4 . License CC0 (Smithsonian Open Access). Credit line "Smithsonian National Museum of Natural History, CC0". visual_check ok, visual_use secondary ("rough green emerald crystal on black, museum photo"). Not used on any other page. Alt text "Rough green emerald crystal, the Gachala Emerald from Colombia, Smithsonian collection". -->
+
 **The Stone.** [Emerald](/stones/emerald/) is the bluish green to green variety of beryl, the mineral of aquamarine. Chromium, vanadium or both make it green, and iron pushes it toward blue. It rates 7.5 to 8 on the [Mohs scale](/identify/mohs-hardness-scale-for-crystals/), which ranks scratch resistance from 1 (talc) to 10 (diamond). Most emeralds now come from Colombia, Zambia, Brazil, Ethiopia and Zimbabwe, and Tiffany & Co. and later owners mined them in western North Carolina from 1894 to the 1990s.
 
 Where green ends is debated. Labs and dealers call a stone [green beryl](/stones/green-beryl/) when it is too light for emerald, but they disagree on what too light means, and the name moves the price.
@@ -110,6 +108,8 @@ Fillers improve the look but often do nothing for strength. Labs grade the filli
 - **13th century.** **Tradition.** Albertus Magnus told of King Bela IV of Hungary, whose emerald ring broke in three when he embraced his wife, the stone being thought hostile to passion (page 78).
 
 ## Agate, the Traditional May Birthstone
+
+<!-- PHOTO 3, beside "Agate, the Traditional May Birthstone". Smithsonian NMNH, "Quartz (var. agate)", Peguot Lakes (near), Crow Wing Co., Minnesota. Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m397583f963e0d43c1975000f438fb4747 . Record http://n2t.net/ark:/65665/30fb4b15d-9114-432b-899a-6db9e5647c14 . License CC0 (Smithsonian Open Access). Credit line "Smithsonian National Museum of Natural History, CC0". visual_check ok, visual_use secondary ("museum polished banded agate, gray-brown, on stand"). Not used on any other page. Alt text "Polished gray and brown banded agate from Minnesota on a stand, Smithsonian collection". -->
 
 **The Stone.** [Agate](/stones/agate/) is banded chalcedony, a microcrystalline quartz that grows layer by layer in cavities of igneous rock. It rates 6.5 to 7 and takes a fine polish. Dyeing is ancient and common, so the brightest colors are usually dyed.
 
@@ -175,16 +175,16 @@ Agate's issue is undisclosed dye. Chrysoprase's is dyed green chalcedony sold un
 
 ## How to Care for May Birthstones
 
-These ratings come from the same data as our [Care Checker](/tools/crystal-care-checker/).
+Look up any other stone in our [Care Checker](/tools/crystal-care-checker/).
 
 | | Emerald | Agate | Chrysoprase |
 |---|---|---|---|
-| Washing | Brief Only. Only when needed | Not Enough Data | OK. Mild detergent |
+| Washing | Brief Only. Only when needed | OK | OK. Mild detergent |
 | Soaking | Brief Only | Not Enough Data | Brief Only |
-| Sun | Not Enough Data | Not Enough Data | Keep Out of Sun. It can fade |
-| Heat | Keep Away From Heat. Steam strips fillers | Not Enough Data | Keep Away From Heat |
+| Sun | Brief Only | Not Enough Data | Keep Out of Sun. It can fade |
+| Heat | Keep Away From Heat. Steam strips fillers | Brief Only | Keep Away From Heat |
 | Chemicals and salt | Not Enough Data | Not Enough Data | Not Enough Data |
-| Cleaning | Brief Only. No ultrasonic or steam | Not Enough Data | OK. Soft brush |
+| Cleaning | Brief Only. No ultrasonic or steam | OK | OK. Soft brush |
 | Knocks | Brief Only. Fragile | OK | OK |
 | Toxicity | Brief Only. Beryllium dust from cutting, not from wearing | OK | OK |
 
@@ -211,7 +211,7 @@ Give each piece its own soft pouch, away from a sunny window. Diamonds and sapph
 
 If milky spots appear in the cracks, do not fix them at home. Dealers commonly re-treat emeralds, so ask a jeweler who works with them and get any re-treatment in writing. Any emerald can be refilled after its lab report, so an old report may not match the stone.
 
-**Where the beliefs and the care data disagree.** Some crystal guides cleanse emerald under running water or in the sun. Our data keeps water Brief Only, has no sun rating and keeps chrysoprase out of the sun, so use moonlight or sound and bring the stones in before morning.
+**Where the beliefs and the Care Checker disagree.** Some crystal guides cleanse emerald under running water or in the sun. Emerald takes a brief wash only, light can break down the oils in its fractures, and chrysoprase can fade in the sun. Use moonlight or sound and bring the stones in before morning.
 
 ## Sources
 

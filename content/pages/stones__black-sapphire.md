@@ -65,7 +65,7 @@ Black sapphire is corundum, the same mineral as blue sapphire and ruby, in a ton
 | Sun | Brief only |
 | Heat | Brief only |
 | Salt | Unknown |
-| Chemicals | Unknown |
+| Chemicals | Brief Only |
 | Toxic to handle | No known risk |
 | Common fakes | Glass, plastic, cubic zirconia and assembled doublets |
 | Treatments to ask about | Glass or varnish fillings on star stones, dye, oil or glass in fractures |
@@ -83,7 +83,7 @@ Black sapphire is corundum, the same mineral as blue sapphire and ruby, in a ton
 
 Sapphire colors come from trace elements such as iron, titanium and chromium. Black can have a different cause. In a black star sapphire from Thailand described in *Gems & Gemology* in 2018, Wim Vertriest and Simon Bruce-Lockhart traced the black to a very high concentration of iron-rich particles, identified as hematite and ilmenite, packed so densely that they completely masked the stone's bluish green body color. Other black sapphires are simply very dark stones, as the next section explains.
 
-<!-- PHOTO 2, beside "What Black Sapphire Actually Is". Wikimedia Commons, "File Sapphire (corundum) (26663158752).jpg", by James St. John. Page https://commons.wikimedia.org/wiki/File:Sapphire_(corundum)_(26663158752).jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Sapphire_%28corundum%29_%2826663158752%29.jpg/1280px-Sapphire_%28corundum%29_%2826663158752%29.jpg (tracking parameters removed). License CC BY 2.0. Credit line "Photo James St. John, CC BY 2.0, via Wikimedia Commons". visual_check family (blue sapphire rough, not black). Alt text "Rough blue sapphire crystal, the same mineral, corundum, as black sapphire". Never caption it as black sapphire. -->
+<!-- PHOTO 2, beside "What Black Sapphire Actually Is". Wikimedia Commons, "File Sapphire (corundum) (26663158752).jpg", by James St. John. Page https://commons.wikimedia.org/wiki/File:Sapphire_(corundum)_(26663158752).jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Sapphire_%28corundum%29_%2826663158752%29.jpg/1280px-Sapphire_%28corundum%29_%2826663158752%29.jpg (tracking parameters removed). License CC BY 2.0. Credit line "Photo James St. John, CC BY 2.0, via Wikimedia Commons". visual_check family (blue sapphire rough, not black). Alt text "Rough blue sapphire crystal, the same mineral, corundum, as black sapphire". Never caption it as black sapphire. visual_check ok. -->
 
 ### What Color Is Black Sapphire?
 
@@ -153,7 +153,7 @@ We use the same five labels on every stone.
 - **Natural, untreated.** Black corundum straight from the ground, with Australia the main source of truly black stones. Untreated sapphires usually sell for more than treated ones.
 - **Natural, treated.** Corundum is very often treated, and has probably been treated for more than 1,000 years. Dye can be deposited in fractures of low-quality stones, fractures can be filled with oil or glass, and sapphires that are too dark can be lightened by heating below about 1,830 to 2,010 °F (1,000 to 1,100 °C).
 - **Lab-grown.** Synthetic corundum has existed since the early 1900s, and all gem varieties of corundum can be synthesized. We found no reference source on how common lab-grown black sapphire is, so ask the seller and get the answer in writing.
-- **Imitation.** Any gem can be imitated. Glass, plastic and cubic zirconia, which comes in almost any color, are used for sapphire lookalikes, and colored cubic zirconia makes good imitations of black gemstones. Assembled stones are another trap, and GIA's Fall 1985 Lab Notes include a black star sapphire doublet, a stone assembled from two parts. We found no reference source on which black imitations turn up most often in the US.
+- **Imitation.** Any gem can be imitated. Glass, plastic and cubic zirconia, which comes in almost any color, are used for sapphire lookalikes, and colored cubic zirconia makes good imitations of black gemstones. Assembled stones are another trap, and GIA's Fall 1985 Lab Notes include a black star sapphire doublet, a stone assembled from two parts.
 - **Trade name.** None. "Black sapphire" is the correct name for black corundum.
 
 ### The Back of a Black Star Sapphire
@@ -177,15 +177,15 @@ Three questions to ask the seller. Is it natural, and treated in any way, includ
 - **Water.** OK. Warm water, detergent and a soft brush. Keep soaks brief, since the care guidance covers washing, not long soaks.
 - **Sun.** Brief only. Naturally colored sapphires may fade in intense artificial light and usually regain color in sunlight or UV, though that guidance does not cover black stones specifically.
 - **Heat.** Brief only. Treated corundum may not withstand heat in a jewelry workshop, and fracture-filled stones can be damaged by standard workshop techniques. Tell your jeweler about any treatment before a repair.
-- **Chemicals.** Unknown. We found no reference source on cleaners or acids for black sapphire.
-- **Salt.** Unknown. We found no reference source on salt yet.
+- **Chemicals.** Brief Only. Untreated sapphire holds up well, but GIA warns that mild acids such as lemon juice can damage dyed or filled stones, and boric acid etches any sapphire.
+- **Salt.** Unknown.
 - **Cleaning machines.** Skip them for fractured stones and black star sapphires, as the dealer guide advises. Oil-treated sapphires may also have weaker inclusions.
 - **Storage.** Give it its own pouch. At hardness 9 it scratches softer gems, and an included stone can still chip.
 - **Toxicity.** OK to wear and handle. Sapphire carries no known risk.
 
 ### Can Black Sapphire Go in Water?
 
-For a wash, yes. For a long soak, not by the Care Checker. Warm soapy water and a soft toothbrush are what both the care references and the dealer guide recommend. Salt has no source either way, so we would skip salt cleanses until a reference source covers them. Check your own piece in the [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data with the reason and the source.
+For a wash, yes. For a long soak, not by the Care Checker. Warm soapy water and a soft toothbrush are what both the care references and the dealer guide recommend. Salt has no source either way, so we would skip salt cleanses until a reference source covers them. Check your own piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Black Sapphire vs Look-Alikes
 

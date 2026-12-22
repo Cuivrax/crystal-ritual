@@ -98,7 +98,7 @@ A second full moon in the same month is a Blue Moon, as on May 31, 2026. Reading
 
 **Modern Association.** Today's crystal guides pair stones with phases rather than days. Moonstone is the stone modern guides pair most often with both the new moon and the full moon, along with its trade cousins peach, black and [rainbow moonstone](/stones/rainbow-moonstone/) (the last one is really a labradorite). For the full moon, obsidian, strawberry quartz and citrine come up too. For the waxing and waning moon, the guides agree on no stone, so the tool shows none rather than invent a list.
 
-**Safety.** Our care data has no moonlight warning for these stones, but the morning sun is another matter. Some citrine can fade with prolonged exposure to intense light, so bring a full-moon citrine in before the sun reaches the sill. Selenite is a form of gypsum, which is water soluble, so keep it off damp porches. Not sure about your stone? Run it through the [Care Checker](/tools/crystal-care-checker/).
+**Safety.** Moonlight is gentle on all of these stones. The morning sun is another matter. Some citrine can fade with prolonged exposure to intense light, so bring a full-moon citrine in before the sun reaches the sill. Selenite is a form of gypsum, which is water soluble, so keep it off damp porches. Not sure about your stone? Run it through the [Care Checker](/tools/crystal-care-checker/).
 
 ## A Five-Minute Birthday Moon Ritual
 

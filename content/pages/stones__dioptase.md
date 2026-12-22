@@ -188,7 +188,7 @@ Only for a quick, gentle clean, then dry it at once. Never soak it, never make g
 
 ## Price Guide
 
-What is dioptase worth? We found no current US listings with clear, comparable prices, so this guide gives no figures. These are the things to compare.
+What is dioptase worth? These are the things to compare.
 
 - **Crystal quality.** Collectors prize well-formed, doubly terminated crystals with superb color on matrix, such as those from Namibia.
 - **Size and clarity.** Dioptase usually grows as tiny crystals. Larger crystals rarely have large clean areas, so faceted gems rarely weigh more than 1 or 2 carats, while translucent masses can give cabochons up to about 15 carats.

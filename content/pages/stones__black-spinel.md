@@ -60,9 +60,9 @@ Black spinel is natural spinel so rich in iron that it looks black. It is hard, 
 | Color cause | Ferrous iron (Fe²⁺) |
 | Main sources | Sri Lanka, plus the traditional spinel countries Myanmar and Afghanistan |
 | Water | OK |
-| Sun | Unknown |
-| Heat | Unknown |
-| Chemicals | Unknown |
+| Sun | OK |
+| Heat | Keep Away From Heat |
+| Chemicals | OK |
 | Salt | Unknown |
 | Toxic to handle | No known toxicity risk |
 | Fragility | OK. Hard, no cleavage, resists scratches and blows |
@@ -168,9 +168,9 @@ Three questions for the seller. Is this natural or lab-grown spinel? Is it treat
 **Mineral Fact.** At 8 on the Mohs scale with no cleavage, spinel is, in the International Gem Society's words, hard and durable, and should give you little trouble.
 
 - **Water.** OK. GIA says warm, soapy water is always safe.
-- **Sun.** Unknown.
-- **Heat.** Unknown.
-- **Chemicals.** Unknown. Stay with mild soap and water.
+- **Sun.** OK. GIA says spinel is stable when exposed to light.
+- **Heat.** Keep Away From Heat. GIA says high heat can fade some spinel colors.
+- **Chemicals.** OK. GIA says spinel is stable when exposed to chemicals. Stay with mild soap and water.
 - **Salt.** Unknown.
 - **Cleaning.** OK. Warm water, detergent and a soft brush. The International Gem Society also lists mechanical cleaning as fine for spinel, but GIA says fracture-filled stones should get only warm, soapy water.
 - **Storage.** OK. It resists scratches well. Store it apart from softer stones, which it can scratch.
@@ -190,7 +190,7 @@ Yes for washing. Our [Care Checker](/tools/crystal-care-checker/) rates water OK
 
 ## Price Guide
 
-No reliable US price figures are published for black spinel, so this guide gives none. These are the points gem references make.
+No reliable US price figures are published for black spinel. These are the points gem references make.
 
 - **Spinel in general.** The International Gem Society says spinels usually cost considerably less than alexandrite, ruby and sapphire.
 - **Color.** GIA ranks vivid reds and cobalt blues as the most valued spinel colors, and black is not among them.

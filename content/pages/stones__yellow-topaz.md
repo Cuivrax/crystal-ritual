@@ -58,7 +58,7 @@ Yellow topaz is the golden yellow to orange form of topaz, a hard aluminum silic
 | Water | OK |
 | Sun | Brief only |
 | Heat | Avoid |
-| Chemicals | Unknown |
+| Chemicals | OK |
 | Salt | Unknown |
 | Toxicity | OK, no known toxicity risk |
 | Common fakes | Citrine or smoky quartz sold as "topaz." Irradiated or heated topaz is treated, not fake |
@@ -169,7 +169,7 @@ Refractive index and specific gravity tests that separate topaz from citrine are
 - **Water.** OK. Warm water, a mild detergent and a soft brush.
 - **Sun.** Brief only. Irradiation-darkened topaz can fade in sunlight, says the International Gem Society. Some guides add that imperial topaz can fade after long sun.
 - **Heat.** Avoid. Heat and vibration can split topaz along its cleavage.
-- **Chemicals.** Unknown. Skip household cleaners.
+- **Chemicals.** OK. GIA says chemicals affect topaz only very slightly. Skip household cleaners.
 - **Salt.** Unknown. Skip salt baths.
 - **Cleaning.** OK by hand. No ultrasonic or steam cleaners.
 - **Storage.** Brief only. Store it apart from other gems and choose a protective setting such as a bezel that guards the corners.
@@ -188,7 +188,7 @@ A wash in warm, soapy water is fine, and our [Care Checker](/tools/crystal-care-
 
 ## Price Guide
 
-What is yellow topaz worth? The International Gem Society says topaz prices depend on color, with deeper and warmer colors valued most. It puts top imperial topaz over 3 carats at up to $5,000 per carat and white topaz at a few dollars to $25 per carat. It gives no figure for plain yellow topaz, and we found no current US listings with clear, comparable prices for it, so this guide gives none. These are the things to compare.
+What is yellow topaz worth? The International Gem Society says topaz prices depend on color, with deeper and warmer colors valued most. It puts top imperial topaz over 3 carats at up to $5,000 per carat and white topaz at a few dollars to $25 per carat. It gives no figure for plain yellow topaz. These are the things to compare.
 
 - **Hue.** Red overtones raise the value most. Golden or yellow topaz is more abundant and less valuable than imperial.
 - **Saturation.** A rich, warm color beats a pale one, since pale yellow is one of topaz's most common natural colors.

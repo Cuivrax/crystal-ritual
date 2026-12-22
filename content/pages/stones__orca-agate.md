@@ -106,7 +106,7 @@ One site calls orca agate a March birthstone. It is not on the modern US list, w
 
 **Try This.** For a friend at the turn of the year, give a two-toned orca agate with a card that retells the St. Sylvester stone, light for the year behind, dark for the year ahead. Add what it is (banded agate) and whether the seller called the color natural.
 
-**Safety.** Small tumbled stones are not toys. Keep them away from small children and pets. One guide calls orca agate safe for direct-method gem elixirs, but our data clears no stone for water you drink, and an agate may be dyed, so keep it out of drinks.
+**Safety.** Small tumbled stones are not toys. Keep them away from small children and pets. One guide calls orca agate safe for direct-method gem elixirs, but our Care Checker clears no stone for water you drink, and an agate may be dyed, so keep it out of drinks.
 
 **What Research Says.** A 2006 meta-analysis by Peter Gollwitzer and Paschal Sheeran found that people who wrote if-then plans, "if situation X happens, then I will do Y," were more likely to act on a goal than people who only intended to ([doi.org/10.1016/S0065-2601(06)38002-1](https://doi.org/10.1016/S0065-2601%2806%2938002-1)). It pooled published studies, so publication bias is possible, the goals were mostly everyday ones, and none involved stones. A plan helps with something you already want to do.
 
@@ -117,8 +117,9 @@ One site calls orca agate a March birthstone. It is not on the modern US list, w
 - **Natural, untreated.** Possible. Black, white and gray all occur naturally in agate.
 - **Natural, treated.** Possible too. Agate is porous, dyeing is an ancient and still common practice, and many richly colored banded agates for sale are dyed. Dyeing is usually stable, and it should be disclosed. Our [black agate](/stones/black-agate/) page explains how gray agate is turned black.
 - **Lab-grown.** None documented for orca agate. One dealer describes "lab-created agate" made with high heat and dye in a chamber, so ask exactly what a "lab" label means.
-- **Imitation.** None documented for orca agate.
 - **Trade name.** Orca agate is one. The honest name is black, white and gray banded agate.
+
+No gem reference we read reports an imitation version.
 
 ### How to Check Orca Agate at Home
 
@@ -132,9 +133,9 @@ Three questions for the seller. Is this agate, and where was it mined? Is the co
 
 ## How to Care for Orca Agate
 
-**Mineral Fact.** Agate is durable and tough enough for most jewelry, with a Mohs hardness of 7. The care ratings below are for orca agate in our care data.
+**Mineral Fact.** Agate is durable and tough enough for most jewelry, with a Mohs hardness of 7. No gem reference covers orca agate by name, so the notes below stay careful.
 
-- **Water.** Not Enough Data. One shop rates it safe to rinse, while another warns that its layers can be affected by water or salt. With no rating in our data, a damp cloth is the cautious choice.
+- **Water.** Not Enough Data. One shop rates it safe to rinse, while another warns that its layers can be affected by water or salt. A damp cloth is the cautious choice.
 - **Sun.** Not Enough Data. One guide warns that direct sunlight can fade its colors, so keep it off the sunny windowsill.
 - **Heat.** Keep Away From Heat. Dyed agate should not be exposed to heat.
 - **Chemicals.** No Chemicals. Dyed agate should not meet harsh cleaners.
@@ -173,7 +174,7 @@ Agate is valued modestly, and the skill and artistry of the finished piece count
 - Peter M. Gollwitzer and Paschal Sheeran, "Implementation Intentions and Goal Achievement," *Advances in Experimental Social Psychology* 38, 69 to 119 (2006), [doi.org/10.1016/S0065-2601(06)38002-1](https://doi.org/10.1016/S0065-2601%2806%2938002-1)
 - 988 Suicide & Crisis Lifeline, [988lifeline.org](https://988lifeline.org/)
 - American Gem Society, [Birthstones](https://www.americangemsociety.org/birthstones/), and the IMA List of Minerals, July 2026 edition, from the official site of the [IMA Commission on New Minerals, Nomenclature and Classification](https://cnmnc.units.it/)
-- Care ratings from the Crystal & Ritual care data, built November 18, 2026
+- Care ratings from the Crystal & Ritual care data, updated December 22, 2026
 - Modern associations and seller claims as described in popular crystal books and guides, rated on our five-facet scale, see [How We Rate](/sources/)
 
 Last reviewed November 2026.

@@ -154,9 +154,10 @@ We use the same five labels on every stone. The main risk is a different rock so
 
 - **Natural, untreated.** Most of what you will see. Green zoisite and the other zoisites apart from tanzanite are naturally colored and usually not enhanced.
 - **Natural, treated.** Fracture filling, cavity filling, dyeing and heating are known for ruby in general. We found no reference source describing dyed, filled or stabilized ruby zoisite itself.
-- **Lab-grown.** We found no reference source on a lab-made or assembled version of ruby zoisite.
-- **Imitation.** Ruby in fuchsite is the classic one. Shows and online auctions present it as "ruby in zoisite" more often than under its own name. GIA has also seen a dyed rock. A 2017 lab note describes a bracelet of translucent beads that "closely resembled ruby-in-zoisite" but turned out to be quartzite dyed green and purple, the first such case it had seen. We found no reference source on glass, resin or painted stones sold under the name.
+- **Imitation.** Ruby in fuchsite is the classic one. Shows and online auctions present it as "ruby in zoisite" more often than under its own name. GIA has also seen a dyed rock. A 2017 lab note describes a bracelet of translucent beads that "closely resembled ruby-in-zoisite" but turned out to be quartzite dyed green and purple, the first such case it had seen.
 - **Trade names.** Anyolite, ruby in zoisite and Tanganyika artstone all mean the same rock, and none is a fake. A tag that only says "ruby" on a green-and-red piece is incomplete.
+
+No gem reference we read reports a lab-grown version.
 
 Three checks you can do at home, with their limits.
 
@@ -181,7 +182,7 @@ Ask the seller which green mineral holds the ruby, whether anything was dyed, fi
 
 ### Can Ruby Zoisite Go in Water?
 
-A wash, yes. A long soak, no. One guide soaks it in spring water for a few hours, while another says to skip soaking, salt and elixirs. Our Care Checker rates soaks Brief only, since the advice covers washing and nothing longer, and our care data wins over the guides. Salt stays Unknown, so skip it.
+A wash, yes. A long soak, no. One guide soaks it in spring water for a few hours, while another says to skip soaking, salt and elixirs. Keep any soak short, since the care advice covers washing and nothing longer. Salt stays Unknown, so skip it.
 
 Keep every stone out of drinking water, and read our guide to [moon water without ruining your stones](/rituals/moon-water/) before a full moon ritual. Check your piece in the [Care Checker](/tools/crystal-care-checker/), which shows each rating with its reason and source.
 

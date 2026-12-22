@@ -2,7 +2,7 @@
 import { renderDocument } from './md/pipeline.mjs';
 import { makeSourcePolicy } from './sources.mjs';
 import { parsePhotoComments, photoFolder, findPhotoFile } from './photos.mjs';
-import { PHOTO_FILES, PHOTO_PATHS, figureHtml } from './images.mjs';
+import { PHOTO_FILES, PHOTO_PATHS, figureHtml, cutoutHtml, CUTOUTS } from './images.mjs';
 import { INTENTIONS } from './ui.mjs';
 import tiers from '../data/source_tiers.json';
 import picks from '../data/photo_picks.json';
@@ -53,6 +53,28 @@ export function photosOf(page) {
   return list;
 }
 
+let cutCache = null;
+
+/** The cut-outs as HTML, by stone slug, once per build. They stand in where a stone has no page photo yet. */
+export async function stoneCutouts() {
+  if (cutCache) return cutCache;
+  cutCache = new Map();
+  for (const slug of CUTOUTS.keys()) cutCache.set(slug, await cutoutHtml(slug, { box: 160 }));
+  return cutCache;
+}
+const cutTile = (html, variant) => (html ? `<div class="cut-tile is-${variant}">${html}</div>` : null);
+
+/** Side photos of a compare page, src/assets/photos/<page id>/pair-<stone>.jpg with its entry in photo_picks.json. */
+export function pickedPair(page) {
+  return String(page.slug || '').split('-vs-').map((slug, i) => {
+    const key = `${page.id}/pair-${slug}`;
+    const path = `/src/assets/photos/${key}.jpg`;
+    const pick = picks[key];
+    if (!pick || !PHOTO_PATHS.has(path)) return null;
+    return { role: `pair-${i ? 'right' : 'left'}`, pair: i ? 'right' : 'left', label: slug, usable: true, assetFile: path, meta: PHOTO_FILES.get(path), credit: pick.credit, page: pick.page_url || null, license: pick.license || null, alt: pick.alt_text || '' };
+  }).filter(Boolean);
+}
+
 let thumbCache = null;
 
 /** Small versions of each built stone page's hero photo, for cards elsewhere on the site. */
@@ -91,8 +113,10 @@ export function comparesFor(site, slug) {
 }
 
 export async function renderPage(page, site) {
-  const photos = photosOf(page);
+  const ownPair = page.type === 'compare' ? pickedPair(page) : [];
+  const photos = ownPair.length === 2 ? [...ownPair, ...photosOf(page).filter((p) => !p.pair)] : photosOf(page);
   const thumbs = await stoneThumbs(site);
+  const cuts = await stoneCutouts();
   const photoHtml = new Map();
   const photoCardHtml = new Map();
   let heroHtml = null;
@@ -125,7 +149,8 @@ export async function renderPage(page, site) {
     imaList: stoneExtras.imaList,
     data: { intents, stones: stonesIndex.stones },
     helpers: {
-      stoneThumb: (slug, variant = 'card') => thumbs.get(slug)?.[variant] || null,
+      stoneThumb: (slug, variant = 'card') => thumbs.get(slug)?.[variant] || cutTile(cuts.get(slug), variant),
+      stoneCutout: (slug) => cuts.get(slug) || null,
       knownFor: (slug) => knownFor(slug),
       comparesFor: (slug) => comparesFor(site, slug),
     },

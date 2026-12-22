@@ -56,6 +56,7 @@ export const FOOTER_NAV = [
     { label: 'Editorial Policy', href: '/editorial-policy/' },
     { label: 'How We Use AI', href: '/editorial-policy/#how-we-use-ai' },
     { label: 'Sources & Methods', href: '/sources/' },
+    { label: 'Photo Credits', href: '/sources/photo-credits/' },
     { label: 'Contact', href: '/contact/' },
   ] },
 ];

@@ -60,8 +60,6 @@ Leo has no single official birthstone, because birthstones belong to months and 
 
 <!-- PHOTO HERO. Wikimedia Commons, "File Pyrite Logroño MNHN Minéralogie.jpg", by Marie-Lan Taÿ Pamart. Page https://commons.wikimedia.org/wiki/File:Pyrite_Logro%C3%B1o_MNHN_Min%C3%A9ralogie.jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Pyrite_Logro%C3%B1o_MNHN_Min%C3%A9ralogie.jpg/1280px-Pyrite_Logro%C3%B1o_MNHN_Min%C3%A9ralogie.jpg (tracking parameters removed). License CC BY 4.0. Credit line "Photo Marie-Lan Taÿ Pamart, CC BY 4.0, via Wikimedia Commons". Source images_commons_candidates.csv, visual_check ok, visual_use hero ("raw large brassy cube on grey matrix"). Alt text "Large brassy pyrite cube on gray rock from Logroño, Spain". -->
 
-<!-- PHOTO 2, beside "Ruby for July Leos". Smithsonian NMNH, "Ruby", Tajikistan. Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3d98c930b07e841c4ba8c8ae4771eaf2a . Record http://n2t.net/ark:/65665/380634e25-8fb7-4ece-aafa-4a13c463f139 . License CC0 (Smithsonian Open Access), https://www.si.edu/openaccess . Credit line "Smithsonian National Museum of Natural History, CC0". Source images_candidates.csv, visual_check ok, visual_use hero ("faceted gem, red oval ruby on gray"). Alt text "Faceted red oval ruby from Tajikistan, Smithsonian collection". No sardonyx or onyx candidate has visual_check ok yet. -->
-
 ## Leo Stones at a Glance
 
 | | |
@@ -125,6 +123,8 @@ If one color belongs to Leo, it is gold, and the habit is old. **Tradition.** In
 
 ### Ruby for July Leos
 
+<!-- PHOTO 2, beside "Ruby for July Leos". Smithsonian NMNH, "Ruby", Tajikistan. Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3d98c930b07e841c4ba8c8ae4771eaf2a . Record http://n2t.net/ark:/65665/380634e25-8fb7-4ece-aafa-4a13c463f139 . License CC0 (Smithsonian Open Access), https://www.si.edu/openaccess . Credit line "Smithsonian National Museum of Natural History, CC0". Source images_candidates.csv, visual_check ok, visual_use hero ("faceted gem, red oval ruby on gray"). Alt text "Faceted red oval ruby from Tajikistan, Smithsonian collection". No sardonyx or onyx candidate has visual_check ok yet. -->
+
 **Rarely Linked.** Modern Leo lists hardly mention [ruby](/stones/ruby/), July's only birthstone and the hardest stone here, red corundum at 9 on the Mohs scale. Heat treatment is the norm, so assume a ruby is heated unless the seller says otherwise. Many famous historic "rubies," the Black Prince's Ruby among them, turned out to be red [spinel](/stones/spinel/), the newest August birthstone.
 
 ## Where the Leo Links Come From
@@ -160,7 +160,7 @@ The golden modern picks may echo two old habits, the color symbolism that tied g
 
 ## Caring for Leo Stones
 
-These ratings come from our care data, the same data as the [Care Checker](/tools/crystal-care-checker/), which shows the reason and the source for each one.
+The [Care Checker](/tools/crystal-care-checker/) gives the reason and the source behind each rating.
 
 | Stone | Water | Sun | Heat | Worth Knowing |
 |---|---|---|---|---|
@@ -171,8 +171,8 @@ These ratings come from our care data, the same data as the [Care Checker](/tool
 | Amber | Brief Only | Not Enough Data | Keep Away From Heat | Scratches easily. Solvents and alcohol can partly dissolve its surface |
 | Onyx | OK | Not Enough Data | Keep Away From Heat | Heat can erase its bands, per dealers |
 | Peridot | OK | Not Enough Data | Keep Away From Heat | Somewhat sensitive to acids, even those in sweat |
-| Ruby | Not Enough Data | Not Enough Data | Not Enough Data | No care data yet. Mohs 9 |
-| Spinel | Not Enough Data | Not Enough Data | Not Enough Data | Scratch resistant, no cleavage |
+| Ruby | OK | OK | OK | Mohs 9 and very tough. Keep acids off dyed or filled stones |
+| Spinel | OK | OK | Keep Away From Heat | Scratch resistant, no cleavage |
 
 Pyrite, citrine, amber, onyx and peridot are all marked Keep Away From Heat, so in Leo season keep them off a car dashboard and a sunny sill. Heat-treated citrine may fade, and abrupt temperature changes can fracture it. Amber is so soft that rings need protective settings, and a damp cloth is all the cleaning it needs.
 

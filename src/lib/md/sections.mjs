@@ -225,7 +225,14 @@ function careTile(f) {
   ]);
 }
 
-function factGroups(rows) {
+// Quick Facts keeps what is known. An open test is told once, in the care section.
+const isOpenTest = (f) => {
+  const s = f.cell.children.find((n) => !isBlank(n));
+  return isEl(s, 'span') && hasClass(s, 'cell-open') && f.text.replace(/^No Data[\s.,]*/, '').length < 60;
+};
+
+function factGroups(all) {
+  const rows = all.filter((f) => !isOpenTest(f));
   const groups = [['identity', 'Identity', null], ...FACT_GROUPS].map(([key, title]) => ({ key, title, rows: [] }));
   for (const f of rows) {
     const g = FACT_GROUPS.find(([, , rx]) => rx.test(f.low));
@@ -595,6 +602,29 @@ function rankedCards(section, ctx) {
   section.layout = 'ranked';
 }
 
+// ------------------------------------------------------------ a stone's picture beside its own section (months, signs)
+function stoneAside(section, ctx) {
+  const pic = ctx.helpers?.stoneCutout;
+  if (!pic) return;
+  const hasPhoto = (nodes) => nodes.some((n) => n.type === 'raw' && /<figure|<picture/.test(n.value));
+  const known = ctx.data?.stones || {};
+  const slugOf = (title) => {
+    const t = String(title).replace(/^\d+\.\s*/, '').split(/,|\bfor\b|\bthe\b|&/i)[0].trim();
+    const s = slugify(t);
+    return known[s] ? s : null;
+  };
+  const slug = slugOf(section.title);
+  const html = slug && pic(slug);
+  if (html && hasPhoto(section.nodes)) return;
+  if (html) { section.nodes.unshift(raw(`<div class="stone-beside">${html}</div>`)); return; }
+  const { groups } = h3Groups(section.nodes);
+  for (const g of groups) {
+    const s = slugOf(textOf(g.h3));
+    const h = s && pic(s);
+    if (h && !hasPhoto(g.nodes)) section.nodes.splice(section.nodes.indexOf(g.h3) + 1, 0, raw(`<div class="stone-beside is-small">${h}</div>`));
+  }
+}
+
 // ------------------------------------------------------------ timeline fold (stone, phone)
 function foldTimeline(section) {
   const i = section.nodes.findIndex((n) => isEl(n, 'ol') && hasClass(n, 'timeline'));
@@ -631,6 +661,7 @@ export function transformSection(section, ctx) {
     if (section.kind === 'onebyone') rankedCards(section, ctx);
     if (section.kind === 'ritual') { ritualCards(section); section.band = 'band-soft'; }
     if (section.kind === 'story') section.band = 'band-soft';
+    if (type !== 'situation' && !['onebyone', 'ritual', 'story'].includes(section.kind)) stoneAside(section, ctx);
     return;
   }
   if (ctx.page.night) {

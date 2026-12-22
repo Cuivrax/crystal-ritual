@@ -97,9 +97,10 @@ The "why" is mostly the look. An earthy, rock-like stone reads as steady. Some p
 
 - **Natural, untreated.** Sellers present it as a natural stone.
 - **Natural, treated.** Not documented for this stone. In jasper in general, dyeing is common according to the International Gem Society and occasional according to Minerals.net, and heating, which changes the color, is common and cannot be detected.
-- **Lab-grown.** None documented.
 - **Imitation.** None documented. The open question is the label itself.
 - **Trade name.** "Maligano jasper" is a place name used as a trade name. It tells you where the seller says the stone came from, not what mineral it is.
+
+No gem reference we read reports a lab-grown version.
 
 ### Three Checks at Home, With Their Limits
 
@@ -111,7 +112,7 @@ Four questions for the seller. Where exactly was it mined? Has it been dyed, hea
 
 ## How to Care for Maligano Jasper
 
-**Mineral Fact.** Jasper in general rates 7 on the Mohs scale and is hardy enough for all jewelry uses. Its makeup and treatments are unknown, so our care data has Not Enough Data for it, and the steps below are the cautious choice, not a rating.
+**Mineral Fact.** Jasper in general rates 7 on the Mohs scale and is hardy enough for all jewelry uses. Its makeup and treatments are not documented, so the steps below are the cautious choice.
 
 - **Water.** Not Enough Data. A quick rinse, never a soak.
 - **Sun.** Not Enough Data. Keep it off sunny windowsills in case of dye.
@@ -127,7 +128,7 @@ Four questions for the seller. Where exactly was it mined? Has it been dyed, hea
 2. **Rinse briefly.** If it is grimy, hold it under lukewarm running water for a few seconds and wipe with a soft cloth. No soap on a piece you suspect is dyed.
 3. **Dry it at once.** Pat it with a towel, then leave it on the towel for an hour so water drains out of cracks and pockets.
 
-Check your other stones in the [Care Checker](/tools/crystal-care-checker/), which shows Not Enough Data, with the reason, when no source covers a stone.
+Check your other stones in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Maligano Jasper vs Look-Alikes
 
@@ -137,7 +138,7 @@ Check your other stones in the [Care Checker](/tools/crystal-care-checker/), whi
 
 ## Price Guide
 
-Jaspers in general are very common, so most of the value lies in the strength of the color, the beauty of the pattern and the skill of the cutting, and a few rarer types command premium prices. Pay for a crisp pattern and good polish, and ask where the stone was mined before paying extra for the name. We found no current US listing for maligano jasper with a clear price and size, so this guide gives no figures.
+Jaspers in general are very common, so most of the value lies in the strength of the color, the beauty of the pattern and the skill of the cutting, and a few rarer types command premium prices. Pay for a crisp pattern and good polish, and ask where the stone was mined before paying extra for the name. 
 
 **Next Step.** Want the whole family? Start with [jasper](/stones/jasper/) and compare the usual picks in [crystals for grounding](/crystals-for/grounding/).
 

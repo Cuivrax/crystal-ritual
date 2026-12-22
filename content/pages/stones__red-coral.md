@@ -188,7 +188,7 @@ Only for a quick wipe or a brief rinse, then dry it at once. Our [Care Checker](
 
 ## Price Guide
 
-What is red coral worth? We found no current US listings with clear, comparable prices, so this guide gives no figures. These are the things gem references say to compare.
+What is red coral worth? These are the things gem references say to compare.
 
 - **Color.** Red, especially the dark "ox blood" red, has historically been the most expensive. Trade grades from Rosso to Arciscuro name the darkest reds.
 - **Evenness.** Gem-quality coral has uniform color, says GIA.

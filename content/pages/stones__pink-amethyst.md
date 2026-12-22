@@ -183,7 +183,7 @@ Natural or lab-grown, and treated or not, are questions for a gem laboratory. Th
 
 ### How to Clean a Pink Amethyst Geode or Cluster
 
-1. **Dust it dry.** Use a soft, clean makeup brush to sweep between the crystal points. Most of the time this is all it needs, and if the geode holds other minerals, stop here, since our care data covers only the quartz.
+1. **Dust it dry.** Use a soft, clean makeup brush to sweep between the crystal points. Most of the time this is all it needs, and if the geode holds other minerals, stop here.
 2. **Wash only if it is grimy.** Warm water, one drop of mild detergent and a soft toothbrush, for a minute or two. No soaking.
 3. **Rinse and dry.** Rinse in warm water and pat dry with a soft cloth, then let it finish drying on a towel, crystals up.
 4. **Put it back in the shade.** Choose a shelf that direct sun never reaches.
@@ -194,7 +194,7 @@ It can. Some amethyst fades with prolonged exposure to strong light, and sellers
 
 ### Can Pink Amethyst Go in Salt Water?
 
-No, not by our data. One shop suggests a 24-hour saltwater bath or a bed of Himalayan salt. Salt is Not Enough Data and soaking is Brief Only, and our care data wins over the guides. Sound keeps the stone dry, and so does moonlight on an indoor sill if you bring it in before the morning sun. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
+No, not by the gem references. One shop suggests a 24-hour saltwater bath or a bed of Himalayan salt. Skip the salt and keep any soak short, whatever the guides say. Sound keeps the stone dry, and so does moonlight on an indoor sill if you bring it in before the morning sun. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Pink Amethyst vs Look-Alikes
 

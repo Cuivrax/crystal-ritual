@@ -134,7 +134,7 @@ Chakra sets pair one stone with each of seven colors, from red at the base of th
 
 ### Agate
 
-**Mineral Fact.** Banded chalcedony, a form of quartz, rating 6.5 to 7. It is the most popular rough for tumbled stones, generally inexpensive, durable and tough enough for most jewelry. The honest note is color. Most spectacularly colored agates on the market are dyed, a stable and old practice that a seller should still disclose. Our care data has no water rating for agate yet. **Modern Association.** Classic for protection and Widely Linked to grounding. More on [agate](/stones/agate/).
+**Mineral Fact.** Banded chalcedony, a form of quartz, rating 6.5 to 7. It is the most popular rough for tumbled stones, generally inexpensive, durable and tough enough for most jewelry. The honest note is color. Most spectacularly colored agates on the market are dyed, a stable and old practice that a seller should still disclose. Warm, soapy water is fine for a quick wash. **Modern Association.** Classic for protection and Widely Linked to grounding. More on [agate](/stones/agate/).
 
 ### Red Jasper
 
@@ -142,7 +142,7 @@ Chakra sets pair one stone with each of seven colors, from red at the base of th
 
 ### Tiger's Eye
 
-**Mineral Fact.** Quartz grown around fibers of crocidolite, stained golden brown by iron. It rates 6.5 to 7 and is not hazardous to wear or handle. It was once rare and expensive until a large find in Griqualand West, South Africa, brought prices down and made it an affordable stone. Our care data still has gaps for water and sun, so check the Care Checker before washing it. **Modern Association.** Golden tiger's eye is Classic for focus and confidence, tiger's eye in general is Widely Linked to both, and it is the natural pocket stone of the set. More on [tiger's eye](/stones/tigers-eye/).
+**Mineral Fact.** Quartz grown around fibers of crocidolite, stained golden brown by iron. It rates 6.5 to 7 and is not hazardous to wear or handle. It was once rare and expensive until a large find in Griqualand West, South Africa, brought prices down and made it an affordable stone. A soft, dry cloth is the gentle way to clean it. **Modern Association.** Golden tiger's eye is Classic for focus and confidence, tiger's eye in general is Widely Linked to both, and it is the natural pocket stone of the set. More on [tiger's eye](/stones/tigers-eye/).
 
 ### Green Aventurine
 
@@ -184,19 +184,19 @@ A seller who cannot answer the second question is telling you something useful t
 
 ### Quick Care for the Starter Set
 
-These ratings come from the same data as our [Care Checker](/tools/crystal-care-checker/). OK means it is cleared for that use, Brief only means a short exposure, and Unknown means there is no rating yet.
+Look up any other stone in our [Care Checker](/tools/crystal-care-checker/). OK means it is cleared for that use, Brief only means a short exposure, and Unknown means no gem reference gives a clear answer.
 
 | Stone | Quick Rinse | Long Soak | Sunny Windowsill | Salt |
 |---|---|---|---|---|
 | Clear quartz | OK | Brief only | Unknown | Unknown |
 | Amethyst | OK | Brief only | Brief only | Unknown |
 | Rose quartz | OK | Brief only | OK | Unknown |
-| Agate | Unknown | Unknown | Unknown | Unknown |
+| Agate | OK | Brief only | Unknown | Brief only |
 | Red jasper | OK | Brief only | OK | Unknown |
 | Tiger's eye | Unknown | Unknown | Unknown | Unknown |
 | Green aventurine | OK | Brief only | Unknown | Unknown |
 
-Salt is unrated for all seven, so leave the salt bowl out of your cleansing routine for now. Moonlight, the method modern guides suggest most often, involves no water, salt or heat, as long as you bring the stones in before the sun reaches them. Store the stones in a soft pouch or a lined box so the harder ones do not scratch the softer ones. For everything else, see [which crystals can go in water](/care/crystals-that-cant-go-in-water/).
+No gem reference clears salt for this set, so leave the salt bowl out of your cleansing routine. Moonlight, the method modern guides suggest most often, involves no water, salt or heat, as long as you bring the stones in before the sun reaches them. Store the stones in a soft pouch or a lined box so the harder ones do not scratch the softer ones. For everything else, see [which crystals can go in water](/care/crystals-that-cant-go-in-water/).
 
 > **When a Stone Is Not Enough.** Crystal healing for beginners is a popular search, so here is the plain version. No stone treats, cures or prevents any illness, physical or mental, and no study we know of shows otherwise. Enjoy your stones as objects, reminders and rituals. If something about your body or your mood worries you, talk to a doctor or a therapist, and never delay or replace care because of a stone.
 

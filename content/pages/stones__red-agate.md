@@ -59,7 +59,7 @@ Red agate is agate, a banded form of chalcedony quartz, whose red bands come fro
 | Water | Not Enough Data. A gentle wash is the cautious choice |
 | Sun | Not Enough Data |
 | Heat | Not Enough Data |
-| Salt | Not Enough Data |
+| Salt | Brief Only |
 | Toxic to handle | No. Cutting dust is a silica hazard |
 | Look-alikes | Carnelian, red jasper, dyed agate |
 | Price range | Usually modest, see the Price Guide |
@@ -161,19 +161,19 @@ The [Label Decoder](/tools/crystal-label-decoder/) turns the words on a tag into
 
 ## How to Care for Red Agate
 
-**Mineral Fact.** Red agate is a hard, durable quartz. Our care data rates water, sun, heat, chemicals and salt Not Enough Data for agate, so the cautious choices below borrow from chalcedony advice.
+**Mineral Fact.** Red agate is a hard, durable quartz. The advice below follows chalcedony, the quartz family agate belongs to.
 
 - **Water.** Not Enough Data. For chalcedony in general, the International Gem Society says mild detergent, warm water and a soft brush are a good choice, so a quick wash is fine and long soaks can wait.
 - **Sun.** Not Enough Data. Dyed stones can fade with long exposure to strong sunlight, so keep dyed pieces off the windowsill.
 - **Heat.** Not Enough Data. Heat is exactly how agate colors are changed, so keep red agate away from a hot stove and a jeweler's torch.
 - **Chemicals.** Not Enough Data. Solvents can lift dye, so apart from the one-spot swab test, keep perfume, cleaners and nail polish remover off dyed pieces.
-- **Salt.** Not Enough Data, so skip it.
+- **Salt.** Brief Only. For agate in general, the International Gem Society says chalcedony is porous and absorbs dyes easily, and dyeing is common. Salt water can soak into a porous stone, so keep contact short.
 - **Scratches and storage.** OK. Store it in its own pouch so it does not rub against other stones.
 - **Toxicity.** OK to wear and handle. Agate's toxicity is rated low, and its silicosis hazard concerns cutting dust only.
 
 ### Can Red Agate Go in Water or Sun?
 
-A quick wash, yes. Guides suggest charging red agate in morning sunlight, and one shop warns that salt water can damage its surface over time. Our data does not clear sun or salt yet, so the gentle choices win, moonlight, sound or simply holding it. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
+A quick wash, yes. Guides suggest charging red agate in morning sunlight, and one shop warns that salt water can damage its surface over time. The gentle choices win, moonlight, sound or simply holding it. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ### How to Clean a Red Agate Ring
 

@@ -158,10 +158,11 @@ Some guides go further and list blood pressure, rheumatism, gout, period pain, b
 We use the same five labels on every stone. Gem references say little about labradorite fakes.
 
 - **Natural, untreated.** Most labradorite you will see. Labradorite that shows labradorescence has no known treatments, and no enhancements are reported to alter the color or clarity of the milky "rainbow moonstone" type.
-- **Natural, treated.** Transparent feldspars may be heated or diffusion treated, and lattice diffusion is listed as a typical treatment for labradorite. We found no reference source on coated or dyed labradorite sold in the US.
-- **Lab-grown.** We found no reference source describing lab-grown labradorite.
+- **Natural, treated.** Transparent feldspars may be heated or diffusion treated, and lattice diffusion is listed as a typical treatment for labradorite.
 - **Imitation.** The same goes for glass or other materials sold as labradorite.
 - **Trade names.** Spectrolite is fine labradorite, rainbow moonstone is milky labradorite, much Oregon Sunstone is labradorite, and "blue granite" is anorthosite rich in labradorite. None of these is a fake.
+
+No gem reference we read reports a lab-grown version.
 
 Three checks you can do at home, with their limits.
 
@@ -175,13 +176,13 @@ Three questions to ask the seller. Is the color natural, with no coating? Where 
 
 **Mineral Fact.** At 6 to 6.5 on the Mohs scale, labradorite scratches more easily than agate and jasper, and its two directions of perfect cleavage make it prone to breaking on impact. It is a poor choice for jewelry that takes knocks, and in the International Gem Society's words, the cleavage "is always worth minding."
 
-- **Water, sun, heat, chemicals and salt.** Unknown. We found no reference source that covers them for labradorite yet.
+- **Water, sun, heat, chemicals and salt.** Unknown.
 - **Knocks and storage.** Avoid knocks. That makes pendants and earrings a safer choice than rings, and since it scratches more easily than agate, store it apart from quartz-family stones.
 - **Toxicity.** OK to wear and handle, with no known toxicity.
 
 ### Can Labradorite Go in Water or Salt?
 
-Our data cannot clear it yet. Guides split. One cleans it with lukewarm water and mild soap, others say to skip long soaks and salt, and one warns that salt water can wear a stone this soft. Our Care Checker rates water and salt as Unknown because no reference source we use covers labradorite yet, and our care data wins over the guides. So skip soaks and salt until one does, and treat long sun the same way. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
+No gem reference gives a clear answer. Guides split. One cleans it with lukewarm water and mild soap, others say to skip long soaks and salt, and one warns that salt water can wear a stone this soft. No gem reference we use covers water or salt for labradorite. So skip soaks and salt until one does, and treat long sun the same way. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Labradorite vs Look-Alikes
 

@@ -101,7 +101,7 @@ India is by far the most important commercial producer of aventurine, and Brazil
 
 The "why" is color. Blue sits on the throat chakra, tied to speaking, and the third eye, tied to intuition, and guides give it water and air as elements. One seller says blue aventurine is less glittery than other colors, "and so its energy is a little more serious and responsible." Guides suggest it for job interviews, public speaking, teachers, counselors and anyone starting a new job, school or home.
 
-Some sites go further and promise help for the thyroid, stuttering, migraines, chronic pain, the heart, hyperactive children or quitting addictive habits, and one French guide suggests drinking it as an elixir. None of these health claims is established in medicine, and our care data has no toxicity rating to clear it for drinking water.
+Some sites go further and promise help for the thyroid, stuttering, migraines, chronic pain, the heart, hyperactive children or quitting addictive habits, and one French guide suggests drinking it as an elixir. None of these health claims is established in medicine, and a stone never belongs in water you drink.
 
 ## How to Use Blue Aventurine in Everyday Life
 
@@ -145,7 +145,7 @@ You need a desk lamp, a 10x loupe and two minutes.
 2. **Judge the glitter.** Strong, even, metallic sparkle through the whole piece points to goldstone glass.
 3. **Judge the blue.** Be cautious with outrageous colors. Electric or perfectly even blue is a sign of dyed quartz.
 4. **Look at the cracks with the loupe.** Dye tends to gather along fine cracks, where it shows as darker blue lines.
-5. **Skip the acetone swab.** It can expose some dyes, but our care data says No Chemicals for aventurine, and a solvent can mark a dyed piece. Ask the seller instead.
+5. **Skip the acetone swab.** It can expose some dyes, but our Care Checker says No Chemicals for aventurine, and a solvent can mark a dyed piece. Ask the seller instead.
 
 ### What to Ask the Seller
 

@@ -138,10 +138,10 @@ Four checks you can do at home, with their limits.
 
 1. **Do the white and black test.** In daylight, set the piece on white paper, then on black cloth. Real blue amber looks yellow to orange on white and turns blue or greenish blue on black. A piece that is blue on white is not showing fluorescence, so ask about dye, a coating, plastic or glass. The limit is that some real Dominican amber shows too little glow to turn blue at all.
 2. **Use a 365 nm UV flashlight in a dark room.** Dominican and Mexican blue amber glow blue, Burmese sometimes violetish blue, and short-wave ultraviolet gives a much weaker response. A glow shows fluorescence, not amber, so pair it with the next check.
-3. **Float it in salt water.** Dissolve as much salt as will go into hot water, which gives a liquid of about 1.13 specific gravity, and let it cool. Drop in a loose stone, not one on a cord or in metal. Amber floats, while most plastics sink. Some plastics with a density as low as 1.05, or with air bubbles inside, float too. Take it out as soon as you see whether it floats, then rinse it in plain water and dry it at once, since salt has no care rating yet.
+3. **Float it in salt water.** Dissolve as much salt as will go into hot water, which gives a liquid of about 1.13 specific gravity, and let it cool. Drop in a loose stone, not one on a cord or in metal. Amber floats, while most plastics sink. Some plastics with a density as low as 1.05, or with air bubbles inside, float too. Take it out as soon as you see whether it floats, then rinse it in plain water and dry it at once.
 4. **Rub it on wool.** Real amber picks up a static charge strong enough to lift tiny bits of ash or paper (Kunz 1915, page 54). It is a safe test, but a clue rather than proof.
 
-Skip the hot needle and the acetone drop. The hot point test damages the piece, and our care data marks amber No Chemicals.
+Skip the hot needle and the acetone drop. The hot point test damages the piece, and amber should stay away from chemicals.
 
 What no home check can do is prove origin. One lab test needs slices thinner than 0.5 mm, impossible on jewelry, so researchers proposed fluorescence mapping, which leaves the stone intact.
 
@@ -153,7 +153,7 @@ Ask the seller four things. Is it amber or copal? Where was it mined? Has it bee
 
 - **Water.** Brief Only. A damp cloth, or a quick wipe with warm water and mild detergent.
 - **Soaking.** Brief Only, which in practice means do not soak. Never use ultrasonic, steam or any other mechanical cleaner.
-- **Sun.** Not Enough Data. We found no reference source on whether sunlight weakens the blue. Natural amber often darkens with age toward red-brown.
+- **Sun.** Not Enough Data. Natural amber often darkens with age toward red-brown.
 - **Heat.** Keep Away From Heat. Amber burns, and heat is also used to darken it.
 - **Chemicals.** No Chemicals. Solvents and alcohol can partly dissolve the surface and cause permanent damage, so put on perfume and hand sanitizer before your jewelry.
 - **Salt.** Not Enough Data.
@@ -172,7 +172,7 @@ Ask the seller four things. Is it amber or copal? Where was it mined? Has it bee
 2. Keep it away from radiators, sunny dashboards and hot lamps.
 3. Take amber rings off for chores, the gym and anything that could scratch them.
 
-**Where the beliefs and the care data disagree.** One guide suggests charging amber in sunlight for a few hours, then warns that long sun may affect its color. Sun has no rating yet, so the window minute above is plenty. Check your piece in the [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data with the reason and the source.
+**Where the beliefs and the Care Checker disagree.** One guide suggests charging amber in sunlight for a few hours, then warns that long sun may affect its color. Sun has no rating yet, so the window minute above is plenty. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Blue Amber vs Look-Alikes
 
@@ -195,7 +195,7 @@ Amber is sold by weight in grams, and one gram is about 5 carats. Clearly visibl
 - US Food and Drug Administration, [Safely Soothing Teething Pain in Infants and Children](https://www.fda.gov/consumers/consumer-updates/safely-soothing-teething-pain-infants-and-children)
 - News-Medical, [FDA Warns Against Use of Jewelry to Relieve Teething Pain in Children](https://www.news-medical.net/news/20181221/FDA-warns-against-use-of-jewelry-to-relieve-teething-pain-in-children.aspx), a report on the FDA warning of December 2018
 - 988 Suicide & Crisis Lifeline, [988lifeline.org](https://988lifeline.org/)
-- Care ratings from the Crystal & Ritual care data, built November 18, 2026
+- Care ratings from the Crystal & Ritual care data, updated December 22, 2026
 - Modern associations as described in popular crystal books and guides, rated on our five-facet scale, see [How We Rate](/sources/)
 
 Last reviewed November 2026.

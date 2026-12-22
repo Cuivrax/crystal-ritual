@@ -157,7 +157,7 @@ You cannot fully confirm jade at home. Only trained observers with significant e
 
 - **Natural, untreated.** Type A is jadeite that is natural or polished with wax only.
 - **Natural, treated.** Heat, wax, dye, bleach, acid and polymer injection have all been used on jadeite and nephrite. The Type A, B and C system below covers jadeite.
-- **Lab-grown.** General Electric grew jadeite in the lab as an experiment, and a 1987 study reported no plans for commercial production. GE has not released synthetic jadeite commercially to date, and nephrite has not yet been synthesized. We found no reference source describing lab-grown jade sold in the US.
+- **Lab-grown.** General Electric grew jadeite in the lab as an experiment, and a 1987 study reported no plans for commercial production. GE has not released synthetic jadeite commercially to date, and nephrite has not yet been synthesized.
 - **Imitation.** Glass, soapstone and serpentine are sold as jade, as is green-dyed calcite.
 - **Trade name.** Dozens of "jade" names belong to other minerals (see the table below).
 
@@ -212,7 +212,7 @@ Three questions to ask the seller.
 - **Toxicity. Unknown.** The Care Checker has no confirmed rating for jade dust or ingestion yet, so no elixirs.
 - **Storage.** Keep it apart from harder stones such as quartz, which rates 7.
 
-Here the care data overrules some crystal guides. One German guide suggests jade water heated with herbs as a tea, and a US shop soaks jade in water under sun or moonlight for a face toner. Heat and sun are what treated jadeite tolerates worst, and our data clears jade for neither drinking nor long soaks. Check your piece in the [Care Checker](/tools/crystal-care-checker/) and see [which crystals can go in water](/care/crystals-that-cant-go-in-water/).
+Here the care data overrules some crystal guides. One German guide suggests jade water heated with herbs as a tea, and a US shop soaks jade in water under sun or moonlight for a face toner. Heat and sun are what treated jadeite tolerates worst, and our Care Checker clears jade for neither drinking nor long soaks. Check your piece in the [Care Checker](/tools/crystal-care-checker/) and see [which crystals can go in water](/care/crystals-that-cant-go-in-water/).
 
 ## Jade vs Look-Alikes
 

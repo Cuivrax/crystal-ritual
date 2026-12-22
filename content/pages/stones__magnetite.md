@@ -67,7 +67,7 @@ Magnetite is a black iron oxide mineral, Fe₃O₄, and the most strongly magnet
 | Sun | Unknown |
 | Heat | Unknown |
 | Salt | Unknown |
-| Toxic to handle | Unknown in our care data |
+| Toxic to handle | Unknown |
 | Common fakes | Hematine ("magnetic hematite"), a man-made material |
 | Price range | No current figure. Well-formed crystals draw collectors (see Price Guide) |
 | Birthstone | None on the modern list |
@@ -95,7 +95,7 @@ Magnetite crystals are usually octahedral, like two four-sided pyramids joined a
 
 Classic octahedra come from the Binn valley in Switzerland, Chester in Vermont and Cerro Huanaquino in Bolivia.
 
-<!-- PHOTO 2, beside "Magnetite Crystals" or "Is Magnetite Magnetic?". Smithsonian NMNH, "Magnetite". Record http://n2t.net/ark:/65665/38a97a4d5-cffb-4da6-8735-0522b74fd747 . Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3edec6dcd16c04d528dea37f622abc7fb . License CC0. Credit line "Smithsonian National Museum of Natural History, CC0". Verdict ok, note "Single black metallic-looking chunk on white, small but correct". Alt text "A single black metallic chunk of magnetite on a white background". -->
+<!-- PHOTO 2, beside "Magnetite Crystals" or "Is Magnetite Magnetic?". Smithsonian NMNH, "Magnetite". Record http://n2t.net/ark:/65665/38a97a4d5-cffb-4da6-8735-0522b74fd747 . Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3edec6dcd16c04d528dea37f622abc7fb . License CC0. Credit line "Smithsonian National Museum of Natural History, CC0". Verdict ok, note "Single black metallic-looking chunk on white, small but correct". Alt text "A single black metallic chunk of magnetite on a white background". visual_check ok. -->
 
 ### Is Magnetite Magnetic?
 
@@ -128,7 +128,7 @@ It also works for a living. Most iron ore mined today is taconite, a banded rock
 
 **Modern Association.** In modern crystal guides, the link that comes up most is [grounding](/crystals-for/grounding/), feeling steady and present. Attraction comes next, of love, luck, money or customers, a direct echo of the stone that pulls iron. Balance and direction follow, and several guides put it on the root chakra. Mars shows up as its planet, as in Kunz.
 
-Attraction has its own folk practice. Guides describe keepers who "feed" a lodestone with iron filings, sold as magnetic sand, sometimes with a drop of oil, whisky or Agua Florida, and keep it in a red flannel bag. Our care data says moisture can rust magnetite, so if you keep this custom, use the dry filings and skip the liquid.
+Attraction has its own folk practice. Guides describe keepers who "feed" a lodestone with iron filings, sold as magnetic sand, sometimes with a drop of oil, whisky or Agua Florida, and keep it in a red flannel bag. Our Care Checker says moisture can rust magnetite, so if you keep this custom, use the dry filings and skip the liquid.
 
 Some sites go much further, promising relief from pain, cramps, fractures, anemia or iron deficiency, and one French page calls its effect on breathing "proven." Nothing in the mineral or medical sources behind this page supports those claims.
 
@@ -166,7 +166,7 @@ We use the same five labels on every stone.
 
 - **Natural, untreated.** Crystals, massive pieces and lodestone. Some dealers sprinkle metal filings on a lodestone to show off its pull. That is staging, not a fake.
 - **Natural, treated.** We found no reference source describing treatments on magnetite sold as specimens, beads or tumbled stones. Removing rust with a rust remover is cleaning, not treatment.
-- **Lab-grown.** Magnetite can be made in the lab, and the Handbook of Mineralogy takes its reference X-ray data from synthetic material. We found no reference source on lab-made magnetite sold as crystals or beads.
+- **Lab-grown.** Magnetite can be made in the lab, and the Handbook of Mineralogy takes its reference X-ray data from synthetic material.
 - **Imitation.** Shiny magnetic beads may be hematine, sold as "magnetic hematite." It contains no hematite at all and leaves a red streak.
 - **Trade names.** Lodestone is a real variety. Taconite is a banded iron ore rock that contains magnetite.
 
@@ -178,7 +178,7 @@ Three checks, with their limits.
 
 ### What Is Magnetite Jade?
 
-"Magnetite jade" is a seller's name, not a mineral name on the IMA List of Minerals. At least one crystal seller uses it as another name for [black jade](/stones/black-jade/), which it describes as jadeite containing iron oxide and magnetite. We found no reference source that defines the term. Jade is nephrite or jadeite, and magnetite is an iron oxide, a different mineral. A magnet tells you whether magnetite is present, not whether a piece is jade. If a listing uses the name, ask the seller which mineral you are paying for, and see our [jade page](/stones/jade/).
+"Magnetite jade" is a seller's name, not a mineral name on the IMA List of Minerals. At least one crystal seller uses it as another name for [black jade](/stones/black-jade/), which it describes as jadeite containing iron oxide and magnetite. Jade is nephrite or jadeite, and magnetite is an iron oxide, a different mineral. A magnet tells you whether magnetite is present, not whether a piece is jade. If a listing uses the name, ask the seller which mineral you are paying for, and see our [jade page](/stones/jade/).
 
 ## How to Care for Magnetite
 
@@ -187,13 +187,13 @@ Three checks, with their limits.
 - **Water.** Brief only. Magnetite may grow a yellow-brown rust coating if washed or kept somewhere damp, so dry a washed piece right away.
 - **Soaking.** Brief only, for the same reason. No overnight baths and no water elixirs.
 - **Rust.** Rust can be removed by soaking in a rust remover such as Iron Out, a tip from a mineral reference rather than a care guide. Chemicals rate Brief only.
-- **Sun.** Unknown. We found no reference source on light and magnetite.
+- **Sun.** Unknown.
 - **Heat.** Unknown. Mineral references give the temperature at which magnetite loses its magnetism, not a safe limit for a stone.
-- **Salt.** Unknown. One guide warns that salt damages it. Our data cannot confirm that, so simply skip salt.
-- **Toxicity.** Unknown in our care data. Keep it out of anything you drink.
+- **Salt.** Unknown. One guide warns that salt damages it. No gem reference confirms that, so simply skip salt.
+- **Toxicity.** Unknown. Keep it out of anything you drink.
 - **Storage.** Brief only. A lodestone collects iron particles on its surface. Our habit is a box of its own, away from steel tools and loose filings.
 
-Some guides suggest charging magnetite in bright sun. With no sun rating in our data, we would not. Check your piece in the [Care Checker](/tools/crystal-care-checker/), with the reason and source behind each rating.
+Some guides suggest charging magnetite in bright sun. We would not. Check your piece in the [Care Checker](/tools/crystal-care-checker/), with the reason and source behind each rating.
 
 ## Magnetite vs Look-Alikes
 

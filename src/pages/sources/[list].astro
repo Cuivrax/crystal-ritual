@@ -1,0 +1,33 @@
+---
+// /sources/photo-credits/, the credits of the small cut-out stones used on cards across the site.
+// Their licenses (CC BY, CC BY-SA) ask for the author, the license, a link and a word on the changes.
+// Not indexed, not in the sitemap.
+import Base from '../../layouts/Base.astro';
+import { getSite } from '../../lib/site.mjs';
+import { needsAttribution } from '../../lib/credits.mjs';
+import { stonesIndex } from '../../lib/render.mjs';
+import cutouts from '../../data/cutouts.json';
+export async function getStaticPaths() {
+  const site = await getSite();
+  return site.isBuilt('/sources/') ? [{ params: { list: 'photo-credits' } }] : [];
+}
+const licenseUrl = (l) => {
+  const m = /^CC (BY(?:-SA)?) (\d\.\d)/i.exec(l);
+  return m ? `https://creativecommons.org/licenses/${m[1].toLowerCase()}/${m[2]}/` : null;
+};
+const name = (slug) => stonesIndex.stones[slug]?.name || slug.replace(/-/g, ' ').replace(/\b[a-z]/g, (c) => c.toUpperCase());
+const rows = Object.entries(cutouts).filter(([, c]) => c.author && needsAttribution(c)).map(([slug, c]) => ({ name: name(slug), ...c, url: licenseUrl(c.license) })).sort((a, b) => a.name.localeCompare(b.name));
+const free = Object.entries(cutouts).filter(([, c]) => c.author && !needsAttribution(c)).map(([slug, c]) => ({ name: name(slug), ...c })).sort((a, b) => a.name.localeCompare(b.name));
+---
+<Base title="Photo Credits | Crystal & Ritual" description="The photographers behind the small stone pictures on our cards, with the license of each photo." url="/sources/photo-credits/" noindexPage={true}>
+  <section class="wrap page-hero">
+    <h1 class="page-title">Photo Credits</h1>
+    <p class="lead">The small stones on our cards come from photographers who share their work under open licenses. Thank you to each of them. The background was removed and the picture cropped. Versions under a ShareAlike license stay under that same license. Larger photos are credited at the end of the page that shows them.</p>
+  </section>
+  <section class="section"><div class="wrap"><ul class="credit-list" role="list">
+    {rows.map((c) => <li><strong>{c.name}</strong> <a href={c.source} rel="noopener">{c.author}</a>, {c.url ? <a href={c.url} rel="noopener">{c.license}</a> : c.license}</li>)}
+  </ul></div></section>
+  {free.length > 0 && <section class="section"><div class="wrap"><h2 class="card-title">Public Domain & CC0</h2><ul class="credit-list" role="list">
+    {free.map((c) => <li><strong>{c.name}</strong> <a href={c.source} rel="noopener">{c.author}</a></li>)}
+  </ul></div></section>}
+</Base>

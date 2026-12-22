@@ -2,7 +2,7 @@
 import { FOOTER_NAV, SITE_NAME, TAGLINE, DISCLAIMER, pathOf } from '../lib/nav.mjs';
 import { getSite } from '../lib/site.mjs';
 const site = await getSite();
-const cols = FOOTER_NAV.map((c) => ({ title: c.title, items: c.items.filter((n) => site.isBuilt(pathOf(n.href))) })).filter((c) => c.items.length);
+const cols = FOOTER_NAV.map((c) => ({ title: c.title, items: c.items.filter((n) => site.isBuilt(pathOf(n.href).replace('photo-credits/', ''))) })).filter((c) => c.items.length);
 ---
 <footer class="site-footer">
   <div class="wrap">

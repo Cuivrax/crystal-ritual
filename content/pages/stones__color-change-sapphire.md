@@ -50,7 +50,7 @@ Color change sapphire is sapphire, the gem form of the mineral corundum, that lo
 | Color cause | Trace elements, especially vanadium, with chromium, iron and titanium in natural stones |
 | Natural sources | Umba Valley in Tanzania, Thailand and Colombia |
 | Lab-grown | Made since the early 20th century, often with a stronger change than natural stones |
-| Water, sun, heat, chemicals, salt | Not Enough Data in our care data. GIA calls warm, soapy water always safe |
+| Water, sun, heat, chemicals, salt | Not Enough Data. GIA calls warm, soapy water always safe |
 | Scratches and storage | OK |
 | Toxic to handle | Not Enough Data |
 | Price driver | The strength of the color change |
@@ -142,9 +142,9 @@ The [Label Decoder](/tools/crystal-label-decoder/) translates names like "alexan
 
 ## How to Care for Color Change Sapphire
 
-**Mineral Fact.** Sapphire is second only to diamond in hardness among natural gems and has no cleavage, which makes it superb for everyday wear. A heavily included or fractured stone is less stable. Our care data for sapphire covers storage only, so the rest below is GIA's published care advice for sapphire, with the cautious choice where it is silent.
+**Mineral Fact.** Sapphire is second only to diamond in hardness among natural gems and has no cleavage, which makes it superb for everyday wear. A heavily included or fractured stone is less stable. GIA's care advice for sapphire applies here.
 
-- **Water.** Not Enough Data in our care data. Warm, soapy water is always safe.
+- **Water.** Not Enough Data. Warm, soapy water is always safe.
 - **Sun and heat.** Not Enough Data. Corundum is stable under normal wear, resistant to heat, light and common chemicals.
 - **Chemicals.** Not Enough Data. Boric acid powder etches even untreated sapphire, and filled or dyed stones can be damaged by mild acids like lemon juice.
 - **Salt.** Not Enough Data. Skip it.
@@ -170,7 +170,7 @@ Once a month suits a ring worn daily. Check the [Care Checker](/tools/crystal-ca
 
 ## Price Guide
 
-The strength of the color change, judged as weak, moderate or strong, is the most important quality factor in a color change sapphire's value. The usual sapphire factors, color, clarity, cut and carat weight, come after it. Lab-grown color change corundum is produced very inexpensively, which is why the "natural or lab-grown" question comes before any other. We found no current US listing for color change sapphire with a clear price and size, so this guide gives no figures.
+The strength of the color change, judged as weak, moderate or strong, is the most important quality factor in a color change sapphire's value. The usual sapphire factors, color, clarity, cut and carat weight, come after it. Lab-grown color change corundum is produced very inexpensively, which is why the "natural or lab-grown" question comes before any other. 
 
 **Next Step.** Born in September or shopping for one? See the [September birthstone page](/birthstones/september/) and compare with [alexandrite](/stones/alexandrite/).
 

@@ -101,11 +101,11 @@ Usually it is aquamarine, which is blue to blue-green. Buyers once preferred pur
 
 ### Where It Grows & How Big It Gets
 
-Beryllium is a rare metal, so beryl forms only where enough of it gathers, mainly in granite, rhyolite and granite pegmatites, in nearby metamorphic rocks and in veins altered by hot fluids. Beryl is found worldwide. We found no reference source on which mines supply the green beryl sold in the US today.
+Beryllium is a rare metal, so beryl forms only where enough of it gathers, mainly in granite, rhyolite and granite pegmatites, in nearby metamorphic rocks and in veins altered by hot fluids. Beryl is found worldwide.
 
 Green beryl can be both clear and huge. Aquamarines and green beryls may be completely transparent and still be very large. A completely transparent crystal of 243 pounds (110 kg) was found in Brazil in 1910. The Smithsonian holds green beryls of 1,363, 914 and 578 carats from Brazil, plus smaller pale green stones from Brazil and Connecticut and a 23-carat green stone from Maine.
 
-<!-- PHOTO 2, beside "Where It Grows". Wikimedia Commons, "File BRATTEKLEIV EVJE beryl.jpg", by Ronald Werner. Page https://commons.wikimedia.org/wiki/File:BRATTEKLEIV_EVJE_beryl.jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/BRATTEKLEIV_EVJE_beryl.jpg/1280px-BRATTEKLEIV_EVJE_beryl.jpg (tracking parameters removed). License CC BY-SA 4.0. Credit line "Photo Ronald Werner, CC BY-SA 4.0, via Wikimedia Commons". Verdict ok in image_picks_new_stones.json ("rough green beryl crystal with coin for scale, paper background"). Alt text "Rough green beryl crystal from Evje, Norway, beside a coin for scale" photo pass to confirm. -->
+<!-- PHOTO 2, beside "Where It Grows". Wikimedia Commons, "File BRATTEKLEIV EVJE beryl.jpg", by Ronald Werner. Page https://commons.wikimedia.org/wiki/File:BRATTEKLEIV_EVJE_beryl.jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/BRATTEKLEIV_EVJE_beryl.jpg/1280px-BRATTEKLEIV_EVJE_beryl.jpg (tracking parameters removed). License CC BY-SA 4.0. Credit line "Photo Ronald Werner, CC BY-SA 4.0, via Wikimedia Commons". Verdict ok in image_picks_new_stones.json ("rough green beryl crystal with coin for scale, paper background"). Alt text "Rough green beryl crystal from Evje, Norway, beside a coin for scale" photo pass to confirm. visual_check ok. -->
 
 ## Where the Meaning Comes From
 
@@ -128,9 +128,9 @@ One correction is worth making. An astrology site calls beryl the designated bir
 
 Some guides go much further, with claims about eye strain, asthma, kidney stones, digestion or the liver. Mineralogy and medicine do not support any of them.
 
-### Where the Guides Contradict Our Care Data
+### Where the Guides Contradict Our Care Checker
 
-Beryl water is an old belief, not a remedy. The medieval writer Thomas de Cantimpré said that water in which a beryl had been steeped would relieve hiccups (Kunz, *The Magic of Jewels and Charms*, 1915, page 130), and one bead dealer repeats a story of beryl water drunk for kidney stones. Neither claim has medical backing, and our care data wins. Beryl is a beryllium mineral, the main beryllium ore outside the US, and while IGS lists no known toxicity risk for it, OSHA warns that breathing beryllium dust or fumes can cause chronic beryllium disease and lung cancer ([OSHA](https://osha.gov/beryllium/)). With the sources split, green beryl stays out of anything you drink. Do not put it in drinking water, and see a doctor for hiccups that will not stop or for kidney stone pain.
+Beryl water is an old belief, not a remedy. The medieval writer Thomas de Cantimpré said that water in which a beryl had been steeped would relieve hiccups (Kunz, *The Magic of Jewels and Charms*, 1915, page 130), and one bead dealer repeats a story of beryl water drunk for kidney stones. Neither claim has medical backing. Beryl is a beryllium mineral, the main beryllium ore outside the US, and while IGS lists no known toxicity risk for it, OSHA warns that breathing beryllium dust or fumes can cause chronic beryllium disease and lung cancer ([OSHA](https://osha.gov/beryllium/)). With the sources split, green beryl stays out of anything you drink. Do not put it in drinking water, and see a doctor for hiccups that will not stop or for kidney stone pain.
 
 ## How to Use Green Beryl in Everyday Life
 
@@ -187,7 +187,7 @@ Three questions for the seller. Is this green beryl or emerald, and by whose sta
 
 ### Can Green Beryl Go in Water?
 
-A quick wash, yes. A soak, our care data cannot say, and a drink, never. Check your exact piece in the [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data with the reason and the source.
+A quick wash, yes. A soak, better not, and a drink, never. Check your exact piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Green Beryl vs Look-Alikes
 

@@ -153,19 +153,19 @@ So the old Moon stones were beryl, rock crystal and pearl. The old Cancer lists 
 
 ## Caring for Cancer Stones
 
-These ratings come from our care data, the same data as the [Care Checker](/tools/crystal-care-checker/), which shows the reason and the source for each one.
+The [Care Checker](/tools/crystal-care-checker/) gives the reason and the source behind each rating.
 
 | Stone | Water | Sun | Heat | Worth Knowing |
 |---|---|---|---|---|
-| Moonstone | OK | Not Enough Data | Not Enough Data | Scratches easily and has two cleavages |
+| Moonstone | OK | OK | Keep Away From Heat | Scratches easily and has two cleavages |
 | Opal | Keep Dry | Not Enough Data | Keep Away From Heat | Chips, scratches and shatters more easily than most gems |
-| Morganite | OK | Not Enough Data | Not Enough Data | Hard and durable enough for daily wear |
+| Morganite | OK | OK | Keep Away From Heat | Hard and durable enough for daily wear |
 | Orange calcite | Brief Only | Not Enough Data | Keep Away From Heat | Very soft. Vinegar dissolves it |
 | Blue opal | Brief Only | Keep Out of Sun | Keep Away From Heat | Damp cloth only. No ultrasonic, steam or solvents |
-| Pearl | Not Enough Data | Not Enough Data | Not Enough Data | Very soft. Avoid acids, even vinegar |
-| Emerald | Brief Only | Not Enough Data | Keep Away From Heat | Steam can remove fracture fillings. Fragile despite its hardness |
+| Pearl | Brief Only | Brief Only | Keep Away From Heat | Very soft. Avoid acids, even vinegar |
+| Emerald | Brief Only | Brief Only | Keep Away From Heat | Steam can remove fracture fillings. Fragile despite its hardness |
 | Alexandrite | OK | Not Enough Data | Keep Away From Heat | Sensitive to knocks and extreme heat |
-| Ruby | Not Enough Data | Not Enough Data | Not Enough Data | No care data yet |
+| Ruby | OK | OK | OK | Mohs 9 and very tough. Keep acids off dyed or filled stones |
 
 A few notes behind the table. Opal is sensitive to moisture and to changes in temperature. Calcite slowly dissolves in slightly acidic water and fizzes in vinegar. Blue opal should stay out of long direct sunlight, heat and very dry air.
 

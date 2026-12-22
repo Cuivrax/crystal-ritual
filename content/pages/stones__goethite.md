@@ -161,9 +161,10 @@ We use the same five labels on every stone. Goethite is a common mineral, and mi
 
 - **Natural, untreated.** Almost every specimen you will see.
 - **Natural, treated.** No reference describes treated goethite specimens. Heat is not a quiet treatment here, since dehydrated goethite becomes hematite.
-- **Lab-grown.** No reference describes lab-grown goethite sold to collectors.
 - **Imitation.** None described in mineral references.
 - **Trade names.** "Limonite" is a looser name for earthy iron oxyhydroxides that are often mostly goethite. "Turgite" means iridescent goethite mixed with hematite. Goethite needles in quartz may be sold as rutilated quartz.
+
+No gem reference we read reports a lab-grown version.
 
 ### Three Checks, With Their Limits
 
@@ -187,7 +188,7 @@ Ask the seller two questions. Is this goethite, limonite or hematite, and how wa
 
 ### Can Goethite Go in Water?
 
-No reference answers it. Water, salt and soaking are all rated Unknown for goethite, and the crystal guides that do answer disagree with each other. Nothing here says it is safe or unsafe in water, so ask the seller or a mineral dealer before you test it. Check your piece in the [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data with the reason and the source.
+No reference answers it. Water, salt and soaking are all rated Unknown for goethite, and the crystal guides that do answer disagree with each other. Nothing here says it is safe or unsafe in water, so ask the seller or a mineral dealer before you test it. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Goethite vs Look-Alikes
 

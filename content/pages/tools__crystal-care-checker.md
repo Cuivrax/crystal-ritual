@@ -47,7 +47,7 @@ If a stone comes back with a warning such as Keep Dry, or Not Enough Data, a Try
 
 The word always shows next to the color, so the rating reads the same on any screen and to anyone who cannot tell the colors apart.
 
-Not Enough Data is an honest answer, not a warning. It means no source we trust has covered that stone and that kind of contact yet. Black tourmaline, for example, has no water rating in our sources, so the checker says so instead of guessing from its hardness or its chemistry.
+Not Enough Data is an honest answer, not a warning. It means no source we trust has covered that stone and that kind of contact yet. Labradorite, for example, has no water rating in our sources, so the checker says so instead of guessing from its hardness or its chemistry.
 
 ## The Safety Rules Behind Every Rating
 
@@ -91,7 +91,7 @@ Every card in the checker links the pages its rating comes from. The examples on
 
 - International Gem Society, [gypsum](https://www.gemsociety.org/article/gypsum-jewelry-and-gemstone-information/), [amethyst](https://www.gemsociety.org/article/amethyst-jewelry-and-gemstone-information/) and [fluorite](https://www.gemsociety.org/article/fluorite-jewelry-gemstone-information/) care pages, and the [Gemstone Toxicity Table](https://www.gemsociety.org/article/gemstone-toxicity-table)
 - GIA, [Amethyst Care and Cleaning](https://www.gia.edu/amethyst-care-cleaning) and [Moonstone Care and Cleaning](https://www.gia.edu/moonstone-care-cleaning)
-- Care ratings from the Crystal & Ritual care data, built November 18, 2026
+- Care ratings from the Crystal & Ritual care data, updated December 22, 2026
 
 Last reviewed November 2026.
 

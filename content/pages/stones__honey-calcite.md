@@ -185,11 +185,11 @@ When hard water is heated, in a water heater for example, it can leave solid dep
 
 ### Can Honey Calcite Go in Water?
 
-Briefly. Our Care Checker rates water as Brief only, and how honey calcite handles a long soak is not documented. Some shop guides are stricter and say to avoid water altogether. A few seconds under the tap fits our data. A bowl, a stream, the rain or moon water does not, and calcite never goes in water you drink. See [moon water without ruining your stones](/rituals/moon-water/).
+Briefly. Our Care Checker rates water as Brief only, and how honey calcite handles a long soak is not documented. Some shop guides are stricter and say to avoid water altogether. A few seconds under the tap fits the care rating. A bowl, a stream, the rain or moon water does not, and calcite never goes in water you drink. See [moon water without ruining your stones](/rituals/moon-water/).
 
 ### Can Honey Calcite Go in the Sun?
 
-Our data cannot say. One guide suggests brief morning sunlight for charging, but our care data has no light rating for honey calcite yet, so the Care Checker shows Not Enough Data. Until it does, display it away from a sunny window.
+No gem reference answers this one for honey calcite. One guide suggests brief morning sunlight for charging. The careful choice is a spot away from a sunny window.
 
 ### How to Store & Cleanse Honey Calcite
 

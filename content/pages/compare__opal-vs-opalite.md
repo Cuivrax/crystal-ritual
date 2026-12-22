@@ -52,7 +52,7 @@ Opal and opalite are different materials. Opal is a natural gem, silica with wat
 | Refractive index | 1.37 to 1.47 | 1.470 to 1.700 for glass in general |
 | The look | Precious opal flashes play-of-color. Common opal has none | Milky glass that can look blue on its surface and orange with light behind it |
 | Telltale signs under a loupe | Lab-grown opal can show a scaly, chicken-wire pattern | Round bubbles and swirl marks |
-| Water | Our care data rates it Avoid | Mild soap and warm water suit most non-treated, non-backed glass |
+| Water | Our Care Checker rates it Avoid | Mild soap and warm water suit most non-treated, non-backed glass |
 | Birthstone | October | None |
 | Value | Play-of-color, its intensity and pattern set the value. Common opal can sell at reasonable prices, while the best opals rival expensive diamonds per carat | Low, sold by the piece rather than by the carat |
 | Old lore | Prized in Rome, feared after 1829, back in fashion under Queen Victoria | None of its own, though glass opals are older than you might think |
@@ -116,9 +116,9 @@ The Federal Trade Commission gives guidance on how imitation and synthetic mater
 
 ## Caring for Opal & Opalite
 
-**Opal.** Our care data marks opal Keep Dry, No Soaking, Keep Away From Heat and No Chemicals. Opal is sensitive to moisture and temperature changes, hydrophane opal absorbs water and chemicals, and opal shatters more easily than other popular gems. Skip opal ring stones unless the setting protects the stone, the stone is a triplet or the ring is for occasional wear. Kunz noted that most opals slowly lose their water over the years (1913, page 146).
+**Opal.** Our Care Checker marks opal Keep Dry, No Soaking, Keep Away From Heat and No Chemicals. Opal is sensitive to moisture and temperature changes, hydrophane opal absorbs water and chemicals, and opal shatters more easily than other popular gems. Skip opal ring stones unless the setting protects the stone, the stone is a triplet or the ring is for occasional wear. Kunz noted that most opals slowly lose their water over the years (1913, page 146).
 
-**Opalite.** For glass, mild soap and warm water should be safe for most non-treated and non-backed pieces. Household dust is harder than most glass gems, so wipe opalite with a lint-free cloth instead of rubbing grit across it. Opalite is not in our care data yet.
+**Opalite.** For glass, mild soap and warm water should be safe for most non-treated and non-backed pieces. Household dust is harder than most glass gems, so wipe opalite with a lint-free cloth instead of rubbing grit across it. Opalite is glass, so treat it like a good drinking glass.
 
 Neither one belongs in water you drink. Look up any opal before a cleansing ritual in the [Care Checker](/tools/crystal-care-checker/).
 

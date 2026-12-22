@@ -153,9 +153,9 @@ Rarer links include Cancer and Capricorn as signs and Venus as a planet. Some gu
 We use the same five labels on every stone.
 
 - **Natural, untreated.** Peruvian common opal reaches the market as beads, cabochons and tumbled stones. When a geologist doubted the color of a green Peruvian bead, GIA identified it as natural opal.
-- **Natural, treated.** Opal in general can be impregnated with oil, wax or plastic, or sugar and smoke treated, and enhancements should be disclosed. In 2017 GIA also reported white hydrophane opal, likely from Ethiopia, dyed vivid pink and blue and reportedly sold to a designer as a new find from Mexico, with the dye gathered around pits and scratches on the surface. Those stones showed play-of-color, so they were not pastel common opal. We found no reference source on treated Peruvian pink opal.
-- **Lab-grown.** Lab-grown opals exist and are real opal, made in a wide range of colors and patterns. We found no reference source on a lab-grown version of pastel pink common opal.
-- **Imitation.** Opal imitations are usually plastic or glass, and opalescent glass is one of the most common. We found no reference source on imitations made to pass as pink common opal.
+- **Natural, treated.** Opal in general can be impregnated with oil, wax or plastic, or sugar and smoke treated, and enhancements should be disclosed. In 2017 GIA also reported white hydrophane opal, likely from Ethiopia, dyed vivid pink and blue and reportedly sold to a designer as a new find from Mexico, with the dye gathered around pits and scratches on the surface. Those stones showed play-of-color, so they were not pastel common opal.
+- **Lab-grown.** Lab-grown opals exist and are real opal, made in a wide range of colors and patterns.
+- **Imitation.** Opal imitations are usually plastic or glass, and opalescent glass is one of the most common.
 - **Trade names.** "Peruvian opal" honestly covers Peru's pink, blue and green common opal, and shops also say "Andean opal." "Opalite" usually means a glass or plastic simulant. See [opal vs opalite](/compare/opal-vs-opalite/).
 
 Three checks you can do at home, with their limits.
@@ -168,7 +168,7 @@ Three questions for the seller. Is this natural opal, and was it treated? Where 
 
 ## How to Care for Pink Opal
 
-**Mineral Fact.** Opal is softer and more easily chipped than most popular gems, and it suits earrings, pendants and brooches better than rings. Our care data for pink opal is mostly written for opal in general.
+**Mineral Fact.** Opal is softer and more easily chipped than most popular gems, and it suits earrings, pendants and brooches better than rings. Our Care Checker for pink opal is mostly written for opal in general.
 
 - **Water.** Brief only. Opal is sensitive to moisture.
 - **Sun.** Brief only. Heat from intense light can cause fine fracture lines called crazing.
@@ -181,15 +181,15 @@ Three questions for the seller. Is this natural opal, and was it treated? Where 
 
 ### Should You Store Pink Opal in Water?
 
-No. Some shops advise storing pink opal in water or damp cotton, or soaking it for 3 hours to cleanse it. Our care data rates water and soaking as Brief only, because opal is sensitive to moisture. The worry behind the advice is real for some opal, since Kunz noted that opals slowly lose their water and some Mexican opals lost their color within a few years (1913, page 146). We found no reference source describing any benefit from water storage for pink opal, so keep it dry, cool and steady.
+No. Some shops advise storing pink opal in water or damp cotton, or soaking it for 3 hours to cleanse it. Our Care Checker rates water and soaking as Brief only, because opal is sensitive to moisture. The worry behind the advice is real for some opal, since Kunz noted that opals slowly lose their water and some Mexican opals lost their color within a few years (1913, page 146). We found no reference source describing any benefit from water storage for pink opal, so keep it dry, cool and steady.
 
 ### Does Pink Opal Fade in the Sun?
 
-We found no reference source on whether natural pink opal fades. Intense light can heat opal enough to craze it, so the Care Checker rates sun as Brief only. One seller warns that long direct sun may fade pink opal. If yours paled on a sunny sill, light and heat are the first suspects. Dyed pink opal does exist, and in GIA's 2017 tests the pink dye in treated hydrophane opal faded to very light pink in hydrogen peroxide, though GIA reported no sunlight test.
+Intense light can heat opal enough to craze it, so the Care Checker rates sun as Brief only. One seller warns that long direct sun may fade pink opal. If yours paled on a sunny sill, light and heat are the first suspects. Dyed pink opal does exist, and in GIA's 2017 tests the pink dye in treated hydrophane opal faded to very light pink in hydrogen peroxide, though GIA reported no sunlight test.
 
 ### Cleansing Pink Opal
 
-Shop guides suggest moonlight, sound and smoke for cleansing. None of those touches the stone. Skip the salt and the spring water soak. Check your piece in the [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data with the reason and the source.
+Shop guides suggest moonlight, sound and smoke for cleansing. None of those touches the stone. Skip the salt and the spring water soak. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Pink Opal vs Look-Alikes
 

@@ -121,9 +121,10 @@ Some pages go further and promise detox, less inflammation or growth in children
 
 - **Natural, untreated.** Possible, but with no published description there is no standard to check against.
 - **Natural, treated.** Not documented for this material. Ask whether it was dyed, waxed or stabilized.
-- **Lab-grown.** None documented.
 - **Imitation.** None documented. With no standard material, a mislabeled stone is the likelier problem.
 - **Trade names.** Caribbean calcite, Caribbean blue calcite and Caribbean Calcite Mining Crystal are all selling names.
+
+No gem reference we read reports a lab-grown version.
 
 ### Three Checks at Home, With Their Limits
 
@@ -158,7 +159,7 @@ Three questions for the seller. Which minerals is it made of? Where was it mined
 
 ### Can Caribbean Calcite Go in Water?
 
-Not by our care data. The Care Checker shows Not Enough Data for water, and sellers pull both ways, from a few minutes under running water to one who writes that water should be avoided entirely. Keep it dry, the cautious choice. For cleansing, which is a belief and not a mineral process, choose dry methods such as smoke, a singing bowl or moonlight indoors. More in [how to cleanse crystals without damaging them](/care/how-to-cleanse-crystals/) and [crystals that can't go in water](/care/crystals-that-cant-go-in-water/), and check your piece in the [Care Checker](/tools/crystal-care-checker/).
+Not by the gem references. Sellers pull both ways, from a few minutes under running water to one who writes that water should be avoided entirely. Keep it dry, the cautious choice. For cleansing, which is a belief and not a mineral process, choose dry methods such as smoke, a singing bowl or moonlight indoors. More in [how to cleanse crystals without damaging them](/care/how-to-cleanse-crystals/) and [crystals that can't go in water](/care/crystals-that-cant-go-in-water/), and check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Price Guide
 

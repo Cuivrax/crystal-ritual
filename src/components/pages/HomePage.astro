@@ -4,13 +4,14 @@ import Base from '../../layouts/Base.astro';
 import MoonMini from '../tools/MoonMini.astro';
 import { homeModel } from '../../lib/home.mjs';
 import { articles, categoryOf } from '../../lib/site.mjs';
-import { stoneThumbs, stonesIndex } from '../../lib/render.mjs';
+import { stoneThumbs, stoneCutouts, stonesIndex } from '../../lib/render.mjs';
 import { icon, facetSvg, FACET_LABELS, esc, facetsFromLabel } from '../../lib/ui.mjs';
 import { ogImageFrom, citationsFor } from '../../lib/page-meta.mjs';
 const { page, doc, site } = Astro.props;
 const builtStones = JSON.stringify(site.pages.filter((p) => p.type === 'stone').map((p) => p.slug));
 const m = homeModel(doc);
 const thumbs = await stoneThumbs(site);
+const cuts = await stoneCutouts();
 const notes = articles(site).slice(0, 5);
 const atlasBuilt = site.isBuilt('/stones/');
 const ctas = m.heroCtas;
@@ -71,7 +72,7 @@ const pad = (n) => String(n).padStart(2, '0');
             <div class="featured-grid">
               {m.find.featured.map((f) => {
                 const slug = f.path ? f.path.split('/').filter(Boolean).pop() : null;
-                const thumb = slug ? thumbs.get(slug)?.circle : null;
+                const thumb = slug ? thumbs.get(slug)?.circle || (cuts.get(slug) ? `<span class="cut-tile is-circle">${cuts.get(slug)}</span>` : null) : null;
                 const inner = `${thumb ? thumb : `<span class="circle-icon" aria-hidden="true">${icon('gem', { size: 28 })}</span>`}<span><span class="featured-name">${esc(f.name)}</span>${f.facets ? `<span class="featured-rating">${facetSvg(f.facets, { width: 68, label: false })}${esc(FACET_LABELS[f.facets])}</span>` : ''}</span>`;
                 return f.built ? <a class="featured-item" href={f.path} set:html={inner} /> : <div class="featured-item" set:html={inner} />;
               })}

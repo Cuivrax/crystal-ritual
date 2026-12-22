@@ -131,7 +131,7 @@ Black stones fill today's protection lists, from obsidian and black agate to bla
 
 **Classic.** [Carnelian](/stones/carnelian/) is orange to red chalcedony colored by iron. Beyond the Egyptian buckle of Isis, Kunz traces its popularity as a talisman in the Islamic world to the silver ring set with a carnelian seal that the Prophet wore on the little finger of his right hand (1913, pages 63 to 64). Modern guides lean toward courage more than protection, so it suits a ring or bracelet for a day that needs nerve.
 
-**Care.** Assume any carnelian has been heated to deepen its red. A dealer guide says dyed chalcedony should skip harsh chemicals, acetone and ultrasonic cleaners, and carnelian is often treated. Our care data has no rating yet for water, sun or salt.
+**Care.** Assume any carnelian has been heated to deepen its red. A dealer guide says dyed chalcedony should skip harsh chemicals, acetone and ultrasonic cleaners, and carnelian is often treated. A damp cloth is the gentle way to clean it.
 
 ### 4. Obsidian
 
@@ -147,7 +147,7 @@ Black is its common natural color. Blue, green or red "obsidian" can be man-made
 
 Wondering why yours went dull? Pyrite often tarnishes to a dull brass color.
 
-**Care.** It is very brittle and heat sensitive. Our care data has no rating yet for water, salt or cleaning, so look it up in the Care Checker before you wash it.
+**Care.** It is very brittle and heat sensitive. Keep it dry and wipe it with a soft cloth, since moisture tarnishes it.
 
 ### 6. Sugilite
 
@@ -169,7 +169,7 @@ Much cheap "sugilite" is powdered sugilite pressed into a mold with resin, often
 
 **Try This.** Give one to a friend setting out on a long trip, with a note about the pilgrims.
 
-**Care.** Our care data does not cover chiastolite yet.
+**Care.** A soft, dry cloth is the gentle way to clean it.
 
 ## Is Black Tourmaline the Best Crystal for Protection?
 
@@ -179,9 +179,9 @@ Black tourmaline is the stone many crystal shops now sell first for protection, 
 
 **The Story.** **Tradition.** Victorian jewelers often used it in mourning jewelry. **Modern Association.** Shops often suggest a piece by the Wi-Fi router to absorb electromagnetic radiation, yet the same German shop admits "there is no scientific evidence that stones influence electromagnetic fields."
 
-**Care.** Tourmaline suits everyday jewelry. Our care data has no water, sun or salt rating for black tourmaline yet.
+**Care.** Tourmaline suits everyday jewelry. GIA recommends warm, soapy water and warns against ultrasonic and steam cleaners.
 
-**Smoky Quartz, Too.** [Smoky quartz](/stones/smoky-quartz/) also rates Classic for protection. John Dee's crystal ball in the British Museum is smoky quartz, perhaps chosen because of Scottish superstitions about the stone, Kunz suggests (1913, page 190). Heat lightens its color, and strong sunlight is often said to fade it, which is why our care data rates sun as one to avoid. Keep it off a sunny windowsill.
+**Smoky Quartz, Too.** [Smoky quartz](/stones/smoky-quartz/) also rates Classic for protection. John Dee's crystal ball in the British Museum is smoky quartz, perhaps chosen because of Scottish superstitions about the stone, Kunz suggests (1913, page 190). Heat lightens its color, and strong sunlight is often said to fade it, which is why our Care Checker rates sun as one to avoid. Keep it off a sunny windowsill.
 
 ## Grounding & Protection Crystals
 

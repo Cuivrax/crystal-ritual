@@ -185,7 +185,7 @@ Three questions to ask the seller. Which blue quartz is this, dumortierite quart
 
 **Mineral Fact.** Quartz rates 7 on the Mohs scale and is chemically inert with most substances. Coated and dyed blue quartz are more delicate than the quartz underneath.
 
-- **Water.** Unknown in our Care Checker.
+- **Water.** Unknown.
 - **Sun.** Unknown.
 - **Heat.** Brief only. Quartz is stable only below 573 °C (about 1,063 °F), so keep it away from flames and very hot surfaces.
 - **Chemicals.** OK for quartz itself. Keep household cleaners off coated and dyed pieces.
@@ -207,7 +207,7 @@ Our Care Checker rates water, salt and soaking as Unknown for blue quartz, and t
 
 ## Price Guide
 
-This guide gives no dollar figures yet. Quartz is common, and even clear rock crystal has little intrinsic value except in very large, flawless pieces, so size and clarity count. Dumortierite quartz is somewhat rare. What drives price most is which blue quartz it is, natural, dyed, coated or lab-grown, so a fair price starts with an honest name.
+Quartz is common, and even clear rock crystal has little intrinsic value except in very large, flawless pieces, so size and clarity count. Dumortierite quartz is somewhat rare. What drives price most is which blue quartz it is, natural, dyed, coated or lab-grown, so a fair price starts with an honest name.
 
 **Next Step.** Want the version with no mystery? Read about [dumortierite](/stones/dumortierite/), the mineral that colors dumortierite quartz.
 

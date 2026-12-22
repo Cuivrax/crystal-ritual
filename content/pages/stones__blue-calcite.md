@@ -150,9 +150,10 @@ We use the same five labels on every stone.
 
 - **Natural, untreated.** Calcite is common and abundant worldwide, and the material has little intrinsic value.
 - **Natural, treated.** One antique jeweler's guide, citing GIA's *Gem Reference Guide* (1988), lists dyeing, wax and plastic impregnation, and irradiation as calcite treatments. Dealers advise looking for dye concentrations. No source says how often blue calcite is treated.
-- **Lab-grown.** We found no reference source describing lab-grown blue calcite on the market.
-- **Imitation.** Chalcedony, coral and alabaster are known calcite look-alikes. We found no reference source on glass, resin or dyed stones sold as blue calcite. The reverse is documented, with dark blue beads of barite, calcite and blue dye made to imitate turquoise reported in 2022.
+- **Imitation.** Chalcedony, coral and alabaster are known calcite look-alikes. The reverse is documented, with dark blue beads of barite, calcite and blue dye made to imitate turquoise reported in 2022.
 - **Trade name.** Calcite is sometimes called alabaster, though that name belongs to gypsum.
+
+No gem reference we read reports a lab-grown version.
 
 Three checks you can do at home, with their limits.
 
@@ -170,20 +171,20 @@ Three questions for the seller. Is this calcite? Has it been dyed, waxed or fill
 - **Sun.** OK. Calcite's natural colors are stable to light.
 - **Heat.** Avoid. Calcite decrepitates, bursting apart, at higher temperatures.
 - **Chemicals.** Avoid. Weak acids such as vinegar dissolve calcite easily.
-- **Salt.** Unknown. No source covers salt yet, so skip salt until one does.
+- **Salt.** Unknown. No source covers salt yet, so skip salt for now.
 - **Cleaning.** Never ultrasonic or steam.
 - **Storage.** Wrap it and keep it apart from harder stones. A 2015 Cincinnati Museum Center paper adds that calcite should never freeze, because many crystals hold a little water. Skip the cold car in winter.
 - **Toxicity.** OK to handle. No toxicity risk is known for calcite, only that it is soluble in acids.
 
 ### Can Blue Calcite Go in Water?
 
-Briefly, yes. A quick wash in warm soapy water is usually safe for calcite, so our Care Checker rates water as Brief only. Shop guides pull both ways, from a 30 minute soak suggested by a French shop to never using water at all. Our data sits in between. Rinse, pat it dry, and skip the soak no source covers.
+Briefly, yes. A quick wash in warm soapy water is usually safe for calcite, so our Care Checker rates water as Brief only. Shop guides pull both ways, from a 30 minute soak suggested by a French shop to never using water at all. The truth sits in between. Rinse, pat it dry, and skip the soak no source covers.
 
 Keep it out of drinking water. Some gems with no known toxicity still dissolve in acids, which matters if particles reach your stomach. Set it beside the glass, as in [moon water without ruining your stones](/rituals/moon-water/).
 
 ### Does Blue Calcite Fade in the Sun?
 
-Not by our data. Calcite's natural colors are stable to light, so the Care Checker rates sun as OK. One shop guide warns that direct sun fades the blue. We found no source for that, and the care data wins. That stability covers natural colors only, though, so a dyed piece falls outside it.
+Not by the gem references. Calcite's natural colors are stable to light, so the Care Checker rates sun as OK. One shop guide warns that direct sun fades the blue. No gem reference backs that up, so skip it. That stability covers natural colors only, though, so a dyed piece falls outside it.
 
 ### How to Cleanse & Charge Blue Calcite
 

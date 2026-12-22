@@ -49,7 +49,7 @@ An orange diamond is a diamond, crystallized carbon, whose orange color comes fr
 | Simulants | Colored cubic zirconia, colored synthetic moissanite, glass |
 | Chemicals | OK |
 | Scratches | OK. Handle Gently against knocks |
-| Water, sun, heat, salt, toxicity | Not Enough Data in our care data |
+| Water, sun, heat, salt, toxicity | Not Enough Data |
 | Birthstone | April (diamond) |
 | Modern Association | Diamond is Widely Linked to confidence and money |
 
@@ -142,7 +142,7 @@ Ask for all three answers on the receipt. The [Label Decoder](/tools/crystal-lab
 
 **Mineral Fact.** Diamond is the hardest natural mineral, but it is not especially tough. It has perfect cleavage, a direction along which a crystal can split cleanly, in four directions, so a hard knock on an edge or a point can chip it. Ordinary chemicals such as scented soap and chlorine do not hurt it.
 
-Our care data has no rating yet for water, sun, heat or salt. The International Gem Society says the color of orange diamonds is stable and that they withstand any conventional cleaning, including cleaning solutions, ultrasonic machines and steam. The cautious exception is a coated or crack-filled stone, since those treatments are temporary.
+The International Gem Society says the color of orange diamonds is stable and that they withstand any conventional cleaning, including cleaning solutions, ultrasonic machines and steam. The cautious exception is a coated or crack-filled stone, since those treatments are temporary.
 
 ### How to Clean an Orange Diamond Ring
 
@@ -153,7 +153,7 @@ Our care data has no rating yet for water, sun, heat or salt. The International 
 
 - **Chemicals.** OK for the diamond itself. Mountings and other stones in the piece may need more care.
 - **Knocks and storage.** Handle Gently. Store it in its own pouch so its edges do not meet other hard stones.
-- **Toxicity.** Not Enough Data in our care data.
+- **Toxicity.** Not Enough Data.
 
 ## Orange Diamond vs Look-Alikes
 

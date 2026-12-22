@@ -147,7 +147,7 @@ Ask the seller four things. Is this jadeite, nephrite or another stone? Is it A,
 
 ## How to Care for Lavender Jade
 
-**Mineral Fact.** Our care data rates lavender jade Keep Out of Sun and Keep Away From Heat because treated jade suffers from both. The other fields read Not Enough Data, so GIA's published advice for jade in general fills the gap. Heat from a jeweler's torch can harm jade, warm acids can affect it, and jade itself is stable to light.
+**Mineral Fact.** Our Care Checker rates lavender jade Keep Out of Sun and Keep Away From Heat because treated jade suffers from both. For the rest, GIA's advice for jade in general applies. Heat from a jeweler's torch can harm jade, warm acids can affect it, and jade itself is stable to light.
 
 - **Water and soaking.** Not Enough Data. GIA calls warm, soapy water always a safe choice for jade. Wash it, do not leave it in a bowl.
 - **Sun.** Keep Out of Sun. Polymer resin in B jade can discolor in sunlight, and dye in C jade can fade.
@@ -205,7 +205,7 @@ Color is jadeite's most important value factor, then transparency, then texture.
 - Robert A. Emmons and Michael E. McCullough, "Counting Blessings Versus Burdens," *Journal of Personality and Social Psychology* 84(2), 2003, [doi.org/10.1037/0022-3514.84.2.377](https://doi.org/10.1037/0022-3514.84.2.377)
 - [988 Suicide & Crisis Lifeline](https://988lifeline.org/)
 - American Gem Society, [Birthstones](https://www.americangemsociety.org/birthstones/), and the IMA List of Minerals, July 2026 edition, from the [official IMA CNMNC site](https://cnmnc.units.it/)
-- Care ratings from the Crystal & Ritual care data, built November 18, 2026
+- Care ratings from the Crystal & Ritual care data, updated December 22, 2026
 - Modern associations as described in popular crystal books and guides, rated on our five-facet scale, see [How We Rate](/sources/)
 
 Last reviewed November 2026.

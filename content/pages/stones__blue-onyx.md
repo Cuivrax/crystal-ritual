@@ -152,7 +152,7 @@ The [Label Decoder](/tools/crystal-label-decoder/) turns the words on a tag into
 
 ## How to Care for Blue Onyx
 
-**Mineral Fact.** Chalcedony onyx is tough and resists chips, so the dye and the polish set the rules. Our care data rates only heat so far, and the notes below follow the International Gem Society's advice for onyx.
+**Mineral Fact.** Chalcedony onyx is tough and resists chips, so the dye and the polish set the rules. The notes below follow the International Gem Society's advice for onyx.
 
 - **Water.** Not Enough Data. A short wash in warm water is part of that cleaning method.
 - **Soaking.** Not Enough Data. Skip it, especially for a dyed bracelet.
@@ -176,7 +176,7 @@ If your piece is onyx marble, treat it as calcite. Never let vinegar, lemon juic
 
 ### Can Blue Onyx Go in Water or Sun?
 
-A quick wash, yes, by the method above. A long soak or a sunny windowsill, no, since our data has no soak rating yet and strong sunlight may fade dyed stones. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
+A quick wash, yes, by the method above. A long soak or a sunny windowsill, no, since strong sunlight may fade dyed stones. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Blue Onyx vs Look-Alikes
 
@@ -188,7 +188,7 @@ A quick wash, yes, by the method above. A long soak or a sunny windowsill, no, s
 
 ## Price Guide
 
-This guide gives no dollar figures yet. Onyx forms in large masses, and that abundance keeps it affordable compared with gems of similar look. In blue onyx the color is usually dye, so ask before paying extra for the shade, and price a vase or tile as onyx marble if that is what it is.
+Onyx forms in large masses, and that abundance keeps it affordable compared with gems of similar look. In blue onyx the color is usually dye, so ask before paying extra for the shade, and price a vase or tile as onyx marble if that is what it is.
 
 **Next Step.** Looking for a stone to carry on a hard day? See how blue onyx compares with the usual picks in [crystals for protection](/crystals-for/protection/).
 

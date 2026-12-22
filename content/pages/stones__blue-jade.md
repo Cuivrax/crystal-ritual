@@ -52,7 +52,7 @@ Blue jade is jade in a blue to blue-green color, and the best-documented kind is
 | Color cause | Titanium and iron together, in Japanese blue jadeite studied in 2017 |
 | Where it comes from | Guatemala, where blue is characteristic of the jadeite. Japan also produces blue jadeite |
 | Trade name | Olmec blue, for Guatemalan blue jadeite |
-| Water | Not Enough Data (warm soapy water is always safe for jade) |
+| Water | OK. Warm soapy water is always safe for jade |
 | Sun | Brief Only |
 | Heat | Brief Only |
 | Chemicals | Brief Only |
@@ -158,9 +158,9 @@ The US Federal Trade Commission's Jewelry Guides call it unfair or deceptive to 
 
 ## How to Care for Blue Jade
 
-**Mineral Fact.** Our care data rates blue jade with caution because its treatment is usually unknown, and GIA's advice for jade in general fills the gaps. Jadeite (6.5 to 7 on the Mohs scale of scratch hardness, where talc is 1 and diamond 10) and nephrite (6 to 6.5) can be scratched but resist breaking or chipping.
+**Mineral Fact.** Our Care Checker rates blue jade with caution because its treatment is usually unknown, and GIA's advice for jade in general fills the gaps. Jadeite (6.5 to 7 on the Mohs scale of scratch hardness, where talc is 1 and diamond 10) and nephrite (6 to 6.5) can be scratched but resist breaking or chipping.
 
-- **Water.** Not Enough Data. Warm, soapy water is always a safe choice for jade, so a quick wash is fine. A long soak has no rating.
+- **Water.** OK. For jade in general, the International Gem Society recommends warm water, detergent and a soft brush. Warm, soapy water is always a safe choice for jade, so a quick wash is fine. A long soak has no rating.
 - **Sun.** Brief Only. Jade itself is stable to light, but Type B resin can discolor and Type C dye can fade with sunlight.
 - **Heat.** Brief Only. Treated material should avoid heat, and heat from a jeweler's torch can harm jade.
 - **Chemicals.** Brief Only. Warm acids can affect jade, and acid treatment makes some jadeite brittle.
@@ -208,7 +208,7 @@ Blue jade runs from inexpensive dyed beads to rare blue jadeite. The biggest dri
 - Melis Yilmaz Balban and colleagues, "Brief Structured Respiration Practices Enhance Mood and Reduce Physiological Arousal," *Cell Reports Medicine* 4(1), 100895 (2023), [doi.org/10.1016/j.xcrm.2022.100895](https://doi.org/10.1016/j.xcrm.2022.100895)
 - 988 Suicide & Crisis Lifeline, [988lifeline.org](https://988lifeline.org/)
 - American Gem Society, [Birthstones](https://www.americangemsociety.org/birthstones/), and the IMA List of Minerals, July 2026 edition, from the official site of the [IMA Commission on New Minerals, Nomenclature and Classification](https://cnmnc.units.it/)
-- Care ratings from the Crystal & Ritual care data, built November 18, 2026
+- Care ratings from the Crystal & Ritual care data, updated December 22, 2026
 - Modern associations and seller claims as described in popular crystal books and guides, rated on our five-facet scale, see [How We Rate](/sources/)
 
 Last reviewed November 2026.

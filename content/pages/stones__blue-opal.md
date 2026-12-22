@@ -185,7 +185,7 @@ A wipe with a damp cloth, yes. A soak, no. Clear blue opal can turn milky with t
 
 ### Can You Charge Blue Opal in Sunlight or Moonlight?
 
-Not in sunlight, which our care data marks Keep Out of Sun. If moonlight is part of your routine, one guide's version fits the data, a night indoors on a sill that will not get hot by morning. Bring the stone in before the sun reaches it, and keep it out of any water you drink, as in our guide to [moon water without ruining your stones](/rituals/moon-water/). Check your exact piece in the [Care Checker](/tools/crystal-care-checker/).
+Not in sunlight, which our Care Checker marks Keep Out of Sun. If moonlight is part of your routine, one guide's version fits the data, a night indoors on a sill that will not get hot by morning. Bring the stone in before the sun reaches it, and keep it out of any water you drink, as in our guide to [moon water without ruining your stones](/rituals/moon-water/). Check your exact piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Blue Opal vs Look-Alikes
 
@@ -196,7 +196,7 @@ Not in sunlight, which our care data marks Keep Out of Sun. If moonlight is part
 
 ## Price Guide
 
-Peruvian blue opal is affordable, and Geology.com is surprised it is not more expensive. We found no current US shop listing for blue opal with a clear price and size, so this guide gives no figures yet. These are the things that move the price.
+Peruvian blue opal is affordable, and Geology.com is surprised it is not more expensive. These are the things that move the price.
 
 - **Color and translucency.** The quality factors for opal are color, clarity, cut and carat weight. Among Peruvian opals, gemmy, semi-translucent cabochons and faceted stones with a spectacular greenish blue to blue color sell for much higher prices than ordinary beads.
 - **Treatment.** Vendors may treat low-quality opal to improve its looks and raise its price, and every enhancement should be disclosed before a sale.

@@ -728,7 +728,7 @@ body.theme-night { background: var(--night); color: var(--moon); }
 .atlas-card .photo img { border-radius: 0; aspect-ratio: 4 / 3; object-fit: cover; }
 .atlas-card .photo figcaption { padding: 6px 20px 0; font-size: 0.75rem; }
 .atlas-card-body { padding: 18px 20px 22px; }
-.atlas-card h3 { font-size: 1.625rem; }
+.atlas-card h3 { font-size: 1.625rem; margin-top: 0; }
 .atlas-card h3 a { color: var(--ink); text-decoration: none; }
 .atlas-card p { margin: 4px 0 12px; font-size: 0.9375rem; color: var(--muted); line-height: 1.55; }
 .mini-chips { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -871,7 +871,7 @@ body.theme-night { background: var(--night); color: var(--moon); }
 .atlas-filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; padding: 18px; border-radius: 22px; background: var(--soft); }
 .atlas-filters input { width: 100%; }
 .atlas-count { margin: 14px 0 0; font-size: 0.875rem; color: var(--muted); }
-.atlas-grid { margin-top: 12px; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; align-items: start; }
+.atlas-grid { margin-top: 12px; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; align-items: stretch; }
 .atlas-letter { grid-column: 1 / -1; margin: 10px 0 -6px; font-family: var(--serif); font-size: 1.875rem; color: var(--accent); border-bottom: 1px solid var(--line); }
 .atlas-letter[hidden], .atlas-card[hidden] { display: none !important; }
 /* The Atlas holds hundreds of cards. The ones far below the screen are laid out only when the reader gets near them.
@@ -1223,7 +1223,7 @@ a.in-30-item:hover { color: var(--ink); filter: brightness(0.97); }
 .kind-real .ladder-card:nth-child(3) .ladder-title { background: var(--blue); color: var(--blue-ink); }
 .kind-real .ladder-card:nth-child(4) .ladder-title { background: var(--avoid-bg); color: var(--avoid-ink); }
 .kind-real .ladder-card:nth-child(5) .ladder-title { background: var(--lavender); color: var(--lavender-ink); }
-@media (min-width: 720px) { .kind-real .ladder-card { grid-template-columns: 200px 1fr; gap: 20px; align-items: start; } }
+@media (min-width: 720px) { .kind-real .ladder-card { grid-template-columns: 200px 1fr; gap: 20px; align-items: stretch; } }
 @media (min-width: 1000px) {
   .kind-real .prose { display: flow-root; }
   .kind-real .prose > .h-fold { float: left; width: calc(50% - 10px); max-width: none; margin: 8px 20px 0 0; padding: 22px 24px; border-radius: 20px; background: var(--white); border: 1px solid var(--line); }
@@ -1232,4 +1232,26 @@ a.in-30-item:hover { color: var(--ink); filter: brightness(0.97); }
   .kind-real .h-fold .photo-inline { float: none; width: 100%; max-width: none; margin: 14px 0 0; padding: 0; border: 0; }
   .kind-real .h-fold .photo-inline img { border-radius: 14px; max-height: 260px; object-fit: cover; width: 100%; }
   .kind-real .prose > .h-fold:only-of-type { float: none; width: auto; }
+}
+
+/* A cut-out stone where a page photo is not there yet, and beside a stone's own section on month and sign pages. */
+.cut-tile { display: flex; align-items: center; justify-content: center; overflow: hidden; background: radial-gradient(circle at 50% 42%, #fff 0, var(--tile, #efe7f4) 88%); }
+.cut-tile.is-card { aspect-ratio: 4 / 3; }
+.cut-tile.is-rank { width: 150px; height: 150px; border-radius: 18px; }
+.cut-tile.is-circle { flex: none; width: 76px; height: 76px; border-radius: 50%; }
+.cut-tile.is-circle .cutout img { max-width: 56px; max-height: 56px; }
+.stone-beside { float: right; display: flex; align-items: center; justify-content: center; width: 220px; height: 190px; margin: 4px 0 16px 28px; border-radius: 22px; background: radial-gradient(circle at 50% 42%, #fff 0, var(--tile, #efe7f4) 88%); }
+.stone-beside .cutout img { max-width: 168px; max-height: 146px; }
+.stone-beside.is-small { width: 160px; height: 140px; }
+.stone-beside.is-small .cutout img { max-width: 120px; max-height: 104px; }
+@media (max-width: 559px) { .stone-beside, .stone-beside.is-small { width: 124px; height: 116px; margin: 0 0 10px 14px; } .stone-beside .cutout img { max-width: 96px; max-height: 88px; } }
+.cell-open { color: var(--muted); font-size: 0.9375rem; }
+.care-card.is-open { background: var(--paper, var(--white)); border-style: dashed; }
+.credit-list { columns: 3 260px; column-gap: 32px; margin: 0; padding: 0; list-style: none; font-size: 0.9375rem; line-height: 1.5; }
+.credit-list li { break-inside: avoid; margin: 0 0 10px; overflow-wrap: anywhere; }
+.prose .photo-inline { clear: right; }
+.atlas-card > .photo { margin: 0; }
+@media (max-width: 599px) {
+  .table-wrap.fits table { min-width: 0; table-layout: fixed; font-size: 0.875rem; }
+  .table-wrap.fits th, .table-wrap.fits td { padding: 10px; overflow-wrap: break-word; hyphens: auto; }
 }

@@ -106,7 +106,7 @@ Want the full list? See [which crystals can go in water](/care/crystals-that-can
 
 ## Can You Cleanse Crystals With Salt?
 
-Not by our data. No stone in it is cleared for salt or salt water. Opal is often listed as soluble in hot salt water, and aragonite as dissolving slowly in salt water, so our data flags aragonite and many kinds of opal. For clear quartz, our data leaves salt unrated.
+Not by the gem references. No stone in it is cleared for salt or salt water. Opal is often listed as soluble in hot salt water, and aragonite as dissolving slowly in salt water, so our data flags aragonite and many kinds of opal. For clear quartz, our data leaves salt unrated.
 
 Crystal guides disagree with each other here too. One rose quartz guide suggests adding salt to the rinse water, while another calls salt corrosive for the same stone. Asking about a Himalayan salt bath for obsidian? Same answer.
 
@@ -124,7 +124,7 @@ That last one needs a word. Several crystal guides warn that rose quartz fades i
 
 ## Moonlight, Sound, Smoke & the Other Dry Methods
 
-These touch the stone with nothing, or almost nothing, so our care data has no rating for them. A few practical notes still apply.
+These touch the stone with nothing, or almost nothing. A few practical notes still apply.
 
 - **Moonlight.** A windowsill overnight is the classic. Bring fade-prone stones in before the morning sun reaches them, and keep water-shy ones off a dewy porch. The night of the full moon is the usual pick, and [Tonight's Moon](/moon/full-moon-calendar/) has the date. The moon has carried two reputations for a long time. Kunz notes it was sometimes thought baleful, tied to "lunacy", and at other times believed to drive off the powers of darkness (1913, pages 27 to 29).
 - **Sound.** A singing bowl, a bell or a tuning fork near the stone, the tools crystal guides name most. A few claps work too.

@@ -57,9 +57,9 @@ Red spinel is the red variety of the mineral spinel, colored by chromium, the sa
 | Main sources | Myanmar, Afghanistan (historic), Sri Lanka, Tajikistan, Vietnam, Tanzania |
 | Treatments | Rare. Natural spinels on the market are almost all untreated |
 | Water | OK |
-| Sun | Unknown |
-| Heat | Unknown |
-| Chemicals | Unknown |
+| Sun | OK |
+| Heat | Keep Away From Heat |
+| Chemicals | OK |
 | Salt | Unknown |
 | Toxic to handle | No known toxicity risk |
 | Common fakes | Lab-grown spinel sold as natural, glass, other red gems |
@@ -172,9 +172,9 @@ Our guides to [lab-grown vs natural crystals](/real-or-fake/lab-grown-vs-natural
 
 - **Water.** OK. Warm water, detergent and a soft brush.
 - **Soaking.** Brief only. The guidance covers washing, not a long soak.
-- **Sun.** Unknown.
-- **Heat.** Unknown.
-- **Chemicals.** Unknown.
+- **Sun.** OK. GIA says spinel is stable when exposed to light.
+- **Heat.** Keep Away From Heat. GIA says high heat can fade some spinel colors.
+- **Chemicals.** OK. GIA says spinel is stable when exposed to chemicals.
 - **Salt.** Unknown.
 - **Cleaning.** OK. Warm water, detergent and a soft brush, and the International Gem Society also lists mechanical cleaning as fine for spinel.
 - **Storage.** OK. It resists scratches well. Store it apart from softer stones, which it can scratch, and from diamonds and sapphires, which can scratch it.
@@ -191,7 +191,7 @@ Check any piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Price Guide
 
-What is red spinel worth? It ranges from modest to very high, and this guide gives no figures. These are the factors GIA lists.
+What is red spinel worth? It ranges from modest to very high. These are the factors GIA lists.
 
 - **Color.** The most valued spinel colors are bright red, cobalt blue and vivid pink and orange.
 - **Clarity.** Spinel with no visible inclusions is preferred, and the more prominent the inclusions, the less valuable the gem.

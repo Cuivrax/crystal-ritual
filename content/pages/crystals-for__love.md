@@ -147,7 +147,7 @@ People often ask what it means to put rose quartz under someone's pillow. In mod
 
 ### Strawberry Quartz
 
-**Mineral Fact.** According to one dealer, strawberry quartz is quartz with sparkling red iron oxide inclusions, mostly from Russia, Kazakhstan and Brazil. Some products sold under the name are man-made, usually colored glass. Ask the seller where it was mined, and see our page on [cherry quartz](/real-or-fake/cherry-quartz/) if yours looks too even. **Modern Association.** Classic for love, and one seller describes it as a nurturing stone of love, emotional healing and inner joy. **Care.** Our care data treats it as quartz, so warm soapy water is fine and ultrasonic and steam cleaners are not, the same advice as for rose quartz. More on [strawberry quartz](/stones/strawberry-quartz/).
+**Mineral Fact.** According to one dealer, strawberry quartz is quartz with sparkling red iron oxide inclusions, mostly from Russia, Kazakhstan and Brazil. Some products sold under the name are man-made, usually colored glass. Ask the seller where it was mined, and see our page on [cherry quartz](/real-or-fake/cherry-quartz/) if yours looks too even. **Modern Association.** Classic for love, and one seller describes it as a nurturing stone of love, emotional healing and inner joy. **Care.** Our Care Checker treats it as quartz, so warm soapy water is fine and ultrasonic and steam cleaners are not, the same advice as for rose quartz. More on [strawberry quartz](/stones/strawberry-quartz/).
 
 ### Sugilite
 
@@ -161,7 +161,7 @@ People often ask what it means to put rose quartz under someone's pillow. In mod
 
 ### Green Quartz
 
-**Mineral Fact.** Most green quartz sold today is prasiolite, made by heating certain amethyst to roughly 752 to 932°F (400 to 500°C). "Green amethyst" is an incorrect name, and the US Federal Trade Commission's guides call it misleading. **Modern Association.** Classic for love, as a heart chakra stone said to encourage harmony between partners. **Care.** Heat-treated prasiolite can fade in strong sunlight and some artificial light, so store it in the dark and keep it away from heat and hot cars. Our care data has no water rating for it yet. More on [green quartz](/stones/green-quartz/).
+**Mineral Fact.** Most green quartz sold today is prasiolite, made by heating certain amethyst to roughly 752 to 932°F (400 to 500°C). "Green amethyst" is an incorrect name, and the US Federal Trade Commission's guides call it misleading. **Modern Association.** Classic for love, as a heart chakra stone said to encourage harmony between partners. **Care.** Heat-treated prasiolite can fade in strong sunlight and some artificial light, so store it in the dark and keep it away from heat and hot cars. More on [green quartz](/stones/green-quartz/).
 
 ### Morganite
 
@@ -171,7 +171,7 @@ People often ask what it means to put rose quartz under someone's pillow. In mod
 
 ### Pink Opal
 
-**Mineral Fact.** Pink opal is common opal, the kind without play of color, mixed with other minerals, and its pink is thought to come from organic compounds called quinones. Pink opal from Peru is sold as Peruvian opal. **Modern Association.** Classic for love, especially for healing heartbreak and self-acceptance. **Care.** Opal in general is sensitive to moisture, heat and temperature changes, and our care data rates salt as one to avoid, so leave it out of salt cleansing. If a pink opal egg paled on a windowsill, light is the likely suspect, and heat from intense light can craze opal. More on [pink opal](/stones/pink-opal/).
+**Mineral Fact.** Pink opal is common opal, the kind without play of color, mixed with other minerals, and its pink is thought to come from organic compounds called quinones. Pink opal from Peru is sold as Peruvian opal. **Modern Association.** Classic for love, especially for healing heartbreak and self-acceptance. **Care.** Opal in general is sensitive to moisture, heat and temperature changes, and our Care Checker rates salt as one to avoid, so leave it out of salt cleansing. If a pink opal egg paled on a windowsill, light is the likely suspect, and heat from intense light can craze opal. More on [pink opal](/stones/pink-opal/).
 
 > **When a Stone Is Not Enough.** Many of these stones are given after a breakup or a loss. A stone can be a comfort to hold, but it is not care. If heartbreak or grief turns into weeks of low mood, poor sleep or trouble getting through the day, talk to a doctor or a therapist. If a relationship leaves you feeling afraid or unsafe, reach out to someone you trust or a local support service. If you are in crisis or thinking about suicide, call or text 988, or chat at [988lifeline.org](https://988lifeline.org/), any time, day or night, in the United States. In an emergency, call 911.
 

@@ -30,7 +30,7 @@ export function toolKeyFor(comment) {
  * Tool notes become slot markers <div data-slot="..."> for the layout to fill.
  */
 export function processComments(tree, ctx) {
-  const photosByRaw = new Map((ctx.photos || []).map((p) => [p.raw.trim(), p]));
+  const photosByRaw = new Map((ctx.photos || []).filter((p) => p.raw).map((p) => [p.raw.trim(), p]));
   ctx.slots = ctx.slots || [];
   walk(tree, (node, i, parent) => {
     if (node.type === 'comment') return [];
@@ -244,6 +244,9 @@ const RATING_WORD = { ok: 'ok', 'brief only': 'brief_only', avoid: 'avoid', unkn
 export function processTables(tree) {
   walk(tree, (node) => {
     if (!isEl(node, 'table')) return undefined;
+    // A header row with no words is an empty band, so it goes.
+    const head = node.children.find((n) => isEl(n, 'thead'));
+    if (head && !textOf(head).trim()) node.children.splice(node.children.indexOf(head), 1);
     // The rating pill names its test, from the column header or, in a Fact table, from the row label.
     const heads = [];
     walk(node, (n) => { if (isEl(n, 'thead')) { walk(n, (th) => { if (isEl(th, 'th')) heads.push(textOf(th).trim()); return undefined; }); return 'skip'; } return undefined; });
@@ -274,15 +277,28 @@ export function processTables(tree) {
         // The label names the test from the column header, or from the row label when the header is a stone name.
         let label = ratingLabel(r, field);
         if (r === 'avoid' && label === RATINGS.avoid.label && rowLabel) label = ratingLabel(r, rowLabel);
+        // In a table an open test is a quiet word, not a colored pill.
+        if (r === 'unknown') {
+          cell.children.splice(cell.children.indexOf(first), 0, el('span', { className: ['cell-open'] }, [txt('No Data')]), txt(first.value && !/^[,.;]/.test(first.value) ? ' ' : ''));
+          return;
+        }
         const pill = el('span', { className: ['pill', 'is-small', RATINGS[r].cls] }, [txt(label)]);
         cell.children.splice(cell.children.indexOf(first), 0, pill, txt(first.value && !/^[,.;]/.test(first.value) ? ' ' : ''));
         addClass(cell, 'has-pill');
       });
       return 'skip';
     });
-    const wrap = el('div', { className: ['table-wrap'], role: 'region', tabIndex: 0, ariaLabel: 'Table, scrolls sideways on small screens' }, [node]);
+    const firstRow = findRow(node);
+    const cols = firstRow ? firstRow.children.filter((n) => isEl(n, 'td') || isEl(n, 'th')).length : 0;
+    const wrap = el('div', { className: cols && cols <= 3 ? ['table-wrap', 'fits'] : ['table-wrap'], role: 'region', tabIndex: 0, ariaLabel: 'Table, scrolls sideways on small screens' }, [node]);
     return [wrap];
   });
+}
+
+function findRow(n) {
+  if (isEl(n, 'tr')) return n;
+  for (const c of n.children || []) { const r = findRow(c); if (r) return r; }
+  return null;
 }
 
 // ------------------------------------------------------------ lists
@@ -296,6 +312,9 @@ export const CARE_KEYS = {
   storage: ['box', 'Storage'], 'knocks and scratches': ['box', 'Knocks & Scratches'], scratches: ['box', 'Scratches'],
   toxicity: ['warn', 'Toxicity'], fragility: ['hand', 'Fragility'], wear: ['hand', 'Wear'], 'everyday wear': ['hand', 'Everyday Wear'],
 };
+
+// Tests that can simply be skipped when no reference covers them. Toxicity, storage or wear always keep their own card.
+const SKIPPABLE = new Set(['long soak', 'soak', 'soaking', 'sun', 'sunlight', 'sun and uv', 'light', 'heat', 'chemicals', 'salt', 'cleaning machines']);
 
 function itemsOf(list) {
   return meaningful(list.children).filter((c) => isEl(c, 'li'));
@@ -348,16 +367,34 @@ export function processLists(tree) {
     }
 
     if (node.tagName === 'ul' && allLead && leads.filter((l) => CARE_KEYS[l.key]).length >= 3) {
-      return [el('div', { className: ['care-grid'] }, items.map((li, k) => {
+      // Tests the references do not cover, with nothing useful to add, share one card at the end.
+      const open = [];
+      const cards = items.map((li, k) => {
         const lead = leads[k];
+        const said = textOf(li).trim().slice(leads[k].label.length).replace(/^[.\s]+/, '');
+        const stub = /^(unknown|not enough data)\b[.,]?\s*(.*)$/is.exec(said);
+        if (stub && SKIPPABLE.has(lead.key) && (stub[2].trim().length < 12 || /^(so skip it|skip it|we found no|no (?:reference )?source|no source|our (?:sources|care data))/i.test(stub[2]))) {
+          open.push((CARE_KEYS[lead.key]?.[1] || lead.label.replace(/\.$/, '')).toLowerCase());
+          return null;
+        }
         const [ic, label] = CARE_KEYS[lead.key] || ['gem', titleCase(lead.label.replace(/\.$/, ''))];
         const rest = restAfterLead(li);
         const rating = ratingFromText(textOf({ type: 'root', children: rest }));
         stripRatingWord(rest);
         const head = el('p', { className: ['care-head'] }, [raw(icon(ic)), el('span', {}, [txt(label)])]);
-        const pill = rating ? [el('p', { className: ['care-pill'] }, [raw(`<span class="pill ${RATINGS[rating].cls}">${esc(ratingLabel(rating, `${lead.key} ${label}`))}</span>`)])] : [];
+        // An open test shows its advice without a pill. The pill is for what the references do say.
+        if (rating === 'unknown' && !textOf({ type: 'root', children: rest }).replace(/^(unknown|not enough data)[.\s]*/i, '').trim()) rest.splice(0, rest.length, el('p', {}, [txt('No gem reference rates this one.')]));
+        const pill = rating && rating !== 'unknown' ? [el('p', { className: ['care-pill'] }, [raw(`<span class="pill ${RATINGS[rating].cls}">${esc(ratingLabel(rating, `${lead.key} ${label}`))}</span>`)])] : [];
         return el('div', { className: ['care-card'] }, [head, ...pill, el('div', { className: ['care-text'] }, rest)]);
-      }))];
+      }).filter(Boolean);
+      if (open.length) {
+        const names = open.length === 1 ? open[0] : `${open.slice(0, -1).join(', ')} and ${open[open.length - 1]}`;
+        cards.push(el('div', { className: ['care-card', 'is-open'] }, [
+          el('p', { className: ['care-head'] }, [raw(icon('warn')), el('span', {}, [txt('Skip To Be Safe')])]),
+          el('div', { className: ['care-text'] }, [el('p', {}, [txt(`${names.charAt(0).toUpperCase()}${names.slice(1)}. Gem references give no clear answer for this stone, so the careful choice is to avoid ${open.length === 1 ? 'it' : 'them'}.`)])]),
+        ]));
+      }
+      return [el('div', { className: ['care-grid'] }, cards)];
     }
 
     if (node.tagName === 'ul' && leads.filter(Boolean).length >= Math.max(2, Math.ceil(items.length * 0.6)) && items.some(hasBadgeAfterLead)) {
@@ -389,7 +426,7 @@ export function processLists(tree) {
         const body = itemBody(li);
         const strong = dropLeadStrong(body);
         tidyStart(body);
-        const lead = el('p', { className: ['step-lead'] }, [txt(leads[k].label.replace(/\.$/, ''))]);
+        const lead = el('p', { className: ['step-lead'] }, [txt(leads[k].label.replace(/[.,;]\s*$/, ''))]);
         const rest = body === li ? [el('p', {}, li.children.filter((c) => c !== strong))] : [el('p', {}, body.children), ...meaningful(li.children).slice(1)];
         li.children = [lead, ...rest];
       });

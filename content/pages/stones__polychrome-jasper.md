@@ -137,9 +137,10 @@ The metaphysical properties guides list, grounding, vitality, creativity and cou
 
 - **Natural, untreated.** The usual case, a natural rock cut and polished.
 - **Natural, treated.** Possible. Sources disagree on how often jasper is dyed. The International Gem Society calls dyeing and color-changing heat common for jasper in general, while Minerals.net says most jasper is untreated and only occasionally dyed.
-- **Lab-grown.** None documented.
 - **Imitation.** Fakes are scarce, though one gem dealer warns of plastic or glass knockoffs.
 - **Trade name.** Polychrome and desert jasper are trade names for the same Madagascar material, and polychrome is sometimes used for rocks from elsewhere.
+
+No gem reference we read reports a lab-grown version.
 
 ### How to Check Polychrome Jasper at Home
 
@@ -187,7 +188,7 @@ A wash, yes. A long soak, a salt bowl or a summer on the windowsill, no, since o
 
 ## Price Guide
 
-Jaspers in general are very common, so most of the value lies in the strength of the color, the beauty of the pattern and the skill of the cutting, and only a few rarer types command premium prices. This guide gives no figures. For an egg or a sphere, pay for crisp bands, an even polish and no cracks, and ask where it was mined before paying extra for the name.
+Jaspers in general are very common, so most of the value lies in the strength of the color, the beauty of the pattern and the skill of the cutting, and only a few rarer types command premium prices. For an egg or a sphere, pay for crisp bands, an even polish and no cracks, and ask where it was mined before paying extra for the name.
 
 **Next Step.** Building a calm corner at home? Compare the usual picks in [crystals for grounding](/crystals-for/grounding/).
 

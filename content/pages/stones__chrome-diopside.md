@@ -183,7 +183,7 @@ Only with care. It scratches easily and has two directions of perfect cleavage, 
 
 ## Price Guide
 
-What is chrome diopside worth? We found no current US listings with clear, comparable prices, so this guide gives no figures. Geology.com says its color lets it serve as an alternative to emerald at a significantly lower price. These are the things to compare.
+What is chrome diopside worth? Geology.com says its color lets it serve as an alternative to emerald at a significantly lower price. These are the things to compare.
 
 - **Color.** A bright, vivid green that is not too dark. Faceted diopside colors are usually dark, so a bright, attractive gem is most desirable.
 - **Size.** Stones look best under about two carats, and stones over 3 to 4 carats are quite rare.

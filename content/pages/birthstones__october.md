@@ -56,8 +56,6 @@ The October birthstones are opal and tourmaline, the two stones the American Gem
 
 <!-- PHOTO HERO, opal. Wikimedia Commons, "File Precious opal (Queensland, Australia) 5 (34556890235).jpg", by James St. John. Page https://commons.wikimedia.org/wiki/File:Precious_opal_(Queensland,_Australia)_5_(34556890235).jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Precious_opal_%28Queensland%2C_Australia%29_5_%2834556890235%29.jpg/1280px-Precious_opal_%28Queensland%2C_Australia%29_5_%2834556890235%29.jpg (tracking parameters removed). License CC BY 2.0, credit required. Credit line "Photo James St. John, CC BY 2.0, via Wikimedia Commons". Source image_picks_new_stones.json, boulder-opal, photo 7, verdict ok ("bright multicolor play of color in ironstone host rock, sharp and clean, correct boulder opal"). The opal family page uses Tony Hisgett's boulder opal, so this is a different photo. Alt text "Boulder opal with bright multicolor flashes in brown ironstone, from Queensland, Australia". -->
 
-<!-- PHOTO 2, pink tourmaline, beside "Tourmaline & Pink Tourmaline". Wikimedia Commons, "File Tourmaline var. rubellite (Brésil) 1.jpg", by Géry Parent. Page https://commons.wikimedia.org/wiki/File:Tourmaline_var._rubellite_(Br%C3%A9sil)_1.jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Tourmaline_var._rubellite_%28Br%C3%A9sil%29_1.jpg/1280px-Tourmaline_var._rubellite_%28Br%C3%A9sil%29_1.jpg (tracking parameters removed). License CC0. Credit line "Photo Géry Parent, CC0, via Wikimedia Commons". Source image_picks_new_stones.json, rubellite, photo 7, verdict ok ("pinkish striated prismatic crystal on dark background, correct species"). The lengthwise striations illustrate the crystal check under "Real or Fake Tourmaline". The Pala rubellite by Marie-Lan Taÿ Pamart is the rubellite page hero, so it was left for that page. Alt text "Pink tourmaline crystal with fine lengthwise striations, from Brazil". -->
-
 ## October Birthstones at a Glance
 
 | | Opal | Tourmaline |
@@ -114,6 +112,8 @@ Australia has been the leading source since its mines began commercial productio
 - **1829.** Walter Scott's novel *Anne of Geierstein* gave opal an unlucky name. Kunz blamed a careless reading of the book, and gem cutters and setters who sometimes broke the brittle stone, often through no fault of their own, and came to see it as unlucky (pages 143 to 144 and 152). At bottom, the bad-luck legend is a fragility story.
 
 ## Tourmaline & Pink Tourmaline, the Modern October Birthstone
+
+<!-- PHOTO 2, pink tourmaline, beside "Tourmaline & Pink Tourmaline". Wikimedia Commons, "File Tourmaline var. rubellite (Brésil) 1.jpg", by Géry Parent. Page https://commons.wikimedia.org/wiki/File:Tourmaline_var._rubellite_(Br%C3%A9sil)_1.jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Tourmaline_var._rubellite_%28Br%C3%A9sil%29_1.jpg/1280px-Tourmaline_var._rubellite_%28Br%C3%A9sil%29_1.jpg (tracking parameters removed). License CC0. Credit line "Photo Géry Parent, CC0, via Wikimedia Commons". Source image_picks_new_stones.json, rubellite, photo 7, verdict ok ("pinkish striated prismatic crystal on dark background, correct species"). The lengthwise striations illustrate the crystal check under "Real or Fake Tourmaline". The Pala rubellite by Marie-Lan Taÿ Pamart is the rubellite page hero, so it was left for that page. Alt text "Pink tourmaline crystal with fine lengthwise striations, from Brazil". -->
 
 **The Stone.** [Tourmaline](/stones/tourmaline/) is a supergroup of more than thirty boron silicate species, and most cut gems are elbaite. It comes in more colors than any other mineral group, and Kunz traced the name to turmali, the name the people of Ceylon, now Sri Lanka, gave the stone (1915, page 52). Manganese produces the reds and pinks, and some pink stones may owe their color to radiation, natural or lab-induced. Saturated dark pink to red stones are often sold as rubellite, a trade name rather than a separate mineral, as our [pink tourmaline](/stones/pink-tourmaline/) page explains. Tourmaline is also the gem of the eighth wedding anniversary.
 
@@ -190,15 +190,15 @@ On a rough crystal, look for fine lengthwise lines and a rounded triangular outl
 
 ## How to Care for October Birthstones
 
-These ratings come from the same data as our [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data.
+Look up any other stone in our [Care Checker](/tools/crystal-care-checker/).
 
 | | Opal | Pink tourmaline |
 |---|---|---|
 | Washing | Keep Dry. Sensitive to moisture | OK. Warm water, detergent, soft brush |
 | Soaking | No Soaking | Brief Only |
-| Sun and UV | Not Enough Data | Not Enough Data |
+| Sun and UV | Not Enough Data | OK |
 | Heat | Keep Away From Heat. Sensitive to temperature changes | Keep Away From Heat. Moderately sensitive |
-| Chemicals | No Chemicals. Hydrophane opal absorbs them | Not Enough Data |
+| Chemicals | No Chemicals. Hydrophane opal absorbs them | OK |
 | Salt | Not Enough Data | Not Enough Data |
 | Cleaning | Not Enough Data | OK. Warm water, detergent, soft brush |
 | Knocks and scratches | Handle Gently. Chips and shatters more easily than most gems | OK. No cleavage, only slight brittleness |
@@ -230,7 +230,7 @@ Wipe it dry after each wear, and save the damp wipe for when you see a film.
 
 Wash it in warm, soapy water with a soft brush, then dry it. Skip ultrasonic and steam cleaners, because pink tourmaline is often flawed and can be damaged by vibration. GIA calls tourmaline generally stable to light and unaffected by chemicals, but high heat can change its color and sudden temperature changes can crack it.
 
-**Where the beliefs and the care data disagree.** Several crystal guides cleanse opal under running water. Our care data marks it Keep Dry and No Soaking, so skip the tap. Moonlight on an indoor sill keeps it dry, as long as you move it before the morning sun reaches the sill. Our care data has no salt rating for either stone yet, so leave salt bowls out.
+**Where the beliefs and the Care Checker disagree.** Several crystal guides cleanse opal under running water. Opal is sensitive to moisture, so skip the tap. Moonlight on an indoor sill keeps it dry, as long as you move it before the morning sun reaches the sill. Leave salt bowls out for both.
 
 ## Small October Rituals
 

@@ -79,7 +79,7 @@ export function fullCardHtml(c) {
     c.top ? `<span class="mini-chip tone-lavender">${esc(c.top.label)}, ${esc(FACET_LABELS[c.top.facets])}</span>` : '',
   ].join('');
   const media = c.photo || `<div class="atlas-cutout-box">${c.cutout || TILE_MARK}</div>`;
-  return `${media}<div class="atlas-card-body"><h3><a class="stretched" href="${esc(c.url)}">${esc(c.name)}</a></h3><p>${esc(c.line)}</p><div class="mini-chips">${chips}</div></div>`;
+  return `${media}<div class="atlas-card-body"><h3><a class="stretched" href="${esc(c.url)}">${esc(c.name)}</a></h3><p>${esc(c.line)}</p>${chips ? `<div class="mini-chips">${chips}</div>` : ''}</div>`;
 }
 
 /** Inner HTML of the light card of a stone without a published page. */
@@ -90,7 +90,7 @@ export function miniCardHtml(c) {
   const chips = [
     careChip(c.slug),
   ].join('');
-  return `<div class="atlas-tile">${c.cutout || c.photo || TILE_MARK}</div><div class="atlas-card-body"><h3>${esc(c.name)}</h3>${dots}${c.fact ? `<p>${esc(c.fact)}</p>` : ''}<div class="mini-chips">${chips}</div></div>`;
+  return `<div class="atlas-tile">${c.cutout || c.photo || TILE_MARK}</div><div class="atlas-card-body"><h3>${esc(c.name)}</h3>${dots}${c.fact ? `<p>${esc(c.fact)}</p>` : ''}${chips ? `<div class="mini-chips">${chips}</div>` : ''}</div>`;
 }
 
 /** The card's <article>, with the stone's slug for the tests. */

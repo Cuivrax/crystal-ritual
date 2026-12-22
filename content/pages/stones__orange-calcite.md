@@ -91,11 +91,11 @@ It is the same mineral as [blue calcite](/stones/blue-calcite/), with the same s
 
 ### What Makes It Orange?
 
-Possibly iron, but the cause has not been pinned down. A UK mineral seller says its Mexican orange calcite owes its color to hematite impurities. Iron can make calcite yellowish or golden. A 2015 Cincinnati Museum Center paper goes further and calls the cause of the yellow color in calcite unknown, though thought to involve iron impurities or defects in the crystal. On one Pennsylvania specimen, the golden-orange crystals are described as limonite-stained, that is, coated by a rusty iron mineral. In general, calcite takes many colors from included minerals. We found no reference source that names the cause for orange calcite as a whole.
+Possibly iron, but the cause has not been pinned down. A UK mineral seller says its Mexican orange calcite owes its color to hematite impurities. Iron can make calcite yellowish or golden. A 2015 Cincinnati Museum Center paper goes further and calls the cause of the yellow color in calcite unknown, though thought to involve iron impurities or defects in the crystal. On one Pennsylvania specimen, the golden-orange crystals are described as limonite-stained, that is, coated by a rusty iron mineral. In general, calcite takes many colors from included minerals.
 
 ### Where It Comes From
 
-The same UK seller labels its orange calcite as rough collected in Mexico. Classic amber-orange "dogtooth spar," calcite crystals with sharp points like a canine tooth, comes from Pugh Quarry in Ohio, Elmwood in Tennessee and Cornwall in England. Orange crystals also come from York, Pennsylvania, and yellow and orange crystals, sometimes in "butterfly twins," from Malmberget in Swedish Lapland. Online crystal shops also label their rough chunks as Mexican, and one sells a bag from Canada. We found no reference source on where most tumbled stones and spheres are mined.
+The same UK seller labels its orange calcite as rough collected in Mexico. Classic amber-orange "dogtooth spar," calcite crystals with sharp points like a canine tooth, comes from Pugh Quarry in Ohio, Elmwood in Tennessee and Cornwall in England. Orange crystals also come from York, Pennsylvania, and yellow and orange crystals, sometimes in "butterfly twins," from Malmberget in Swedish Lapland. Online crystal shops also label their rough chunks as Mexican, and one sells a bag from Canada.
 
 ### Orange, Honey or Yellow Calcite?
 
@@ -133,7 +133,7 @@ Is it psychology or energy? Owners disagree, and the ritual below works the same
 
 ### A Warm Stone for the Gray Months
 
-**Try This.** Collectors call it a "sunny day" stone for winter or a flat stretch of life. Keep a palm stone on your desk from November to March, away from the sunny windowsill, since our care data does not cover light yet. When the lamp goes on in the morning, pick up the stone and write one thing you are looking forward to that day.
+**Try This.** Collectors call it a "sunny day" stone for winter or a flat stretch of life. Keep a palm stone on your desk from November to March, away from the sunny windowsill. When the lamp goes on in the morning, pick up the stone and write one thing you are looking forward to that day.
 
 ### Before a Date or a Group Meeting
 
@@ -153,9 +153,10 @@ We use the same five labels on every stone.
 
 - **Natural, untreated.** Orange is one of calcite's normal colors, and calcite is so common that it has little intrinsic value. A bright orange sphere is not a red flag in itself.
 - **Natural, treated.** Calcite can be dyed. Dealers advise looking for dye concentrations, and wax and plastic impregnation and irradiation are also recorded for calcite. Dyed orange calcite is documented. In a 2024 report, GIA's Hong Kong lab identified a 140.58 carat orange sphere imitating a Melo pearl as dyed calcite, with orange dye concentrations visible under high magnification ([*Gems & Gemology*, 2024](https://www.gia.edu/gems-gemology/fall-2024-lab-notes-two-imitation-melo-pearls)).
-- **Lab-grown.** We found no reference source describing lab-grown orange calcite on the market.
 - **Imitation.** We found no reference source on glass, resin or other stones sold as orange calcite. The documented problem runs the other way, calcite dyed to pass as something else.
 - **Trade names.** Mexican onyx is banded calcite, not quartz onyx. "Alabaster" is wrong for calcite. Calcite also travels under other stones' names, and in 2014 GIA reported dyed marble, mostly calcite, sold as jadeite.
+
+No gem reference we read reports a lab-grown version.
 
 Three checks you can do at home, with their limits.
 
@@ -175,13 +176,13 @@ Carnelian is a semi-opaque to highly translucent orange to red chalcedony, color
 
 ## How to Care for Orange Calcite
 
-**Mineral Fact.** Calcite is very soft and generally unsuitable for jewelry. Here is what our care data says.
+**Mineral Fact.** Calcite is very soft and generally unsuitable for jewelry. Here is what our Care Checker says.
 
 - **Water.** Brief only. No source gives a care rule for plain water, but slightly acidic groundwater dissolves calcite over years, which is how caves form.
 - **Sun.** Unknown. No source covers light exposure for orange calcite yet.
 - **Heat.** Avoid. A dealer guide says to avoid heat, and calcite decrepitates, bursting apart, at higher temperatures.
 - **Chemicals.** Avoid. Calcite fizzes and dissolves even in vinegar.
-- **Salt.** Unknown. No source covers salt yet, so skip salt until one does.
+- **Salt.** Unknown. No source covers salt yet, so skip salt for now.
 - **Cleaning.** Brief only. Avoid abrasives, ultrasonic cleaners and solvents.
 - **Storage.** Keep it apart from harder stones, and never let it freeze, since many calcite crystals hold small amounts of water.
 - **Toxicity.** OK to handle. No toxicity risk is known for calcite, only that it is soluble in acids.
@@ -192,7 +193,7 @@ Only briefly. Our Care Checker rates water as Brief only, because no source give
 
 ### Can Orange Calcite Go in the Sun?
 
-Our data cannot say. Some guides charge orange calcite in the morning sun, while another warns that sun can discolor calcite and says to bring it in after an hour or two. Neither cites a source, so our Care Checker rates sun as Unknown. Until a reference source covers it, keep it off the sunny windowsill.
+No gem reference gives a clear answer. Some guides charge orange calcite in the morning sun, while another warns that sun can discolor calcite and says to bring it in after an hour or two. Neither cites a source, so our Care Checker rates sun as Unknown. Until a reference source covers it, keep it off the sunny windowsill.
 
 ### How to Cleanse Orange Calcite
 

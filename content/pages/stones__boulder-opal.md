@@ -203,7 +203,7 @@ Pendants, earrings and brooches are the kindest settings. In a ring, opal needs 
 
 ## Price Guide
 
-We found no current US listings with clear, comparable prices for boulder opal, so this guide gives no figures. These are the things GIA and Gem-A say to compare for opal.
+These are the things GIA and Gem-A say to compare for opal.
 
 - **Brightness.** Bright play of color beats faint, and color visible from every angle is worth more.
 - **Hues.** Red is traditionally the most prized color, then orange, then green. Gem-A adds that generally the more colors a piece shows, the more expensive it will be.

@@ -178,7 +178,7 @@ Some sellers go much further, listing chronic fatigue, weight loss, immunity and
 
 We use the same five labels on every stone.
 
-- **Natural, untreated.** A green stone as it came from the ground, only cut and polished. We found no reference figure for how much green tourmaline sold in the US is untreated. Heating is common and usually undetectable (see the next line), so treat an "unheated" label as the seller's claim and ask for it in writing.
+- **Natural, untreated.** A green stone as it came from the ground, only cut and polished. Heating is common and usually undetectable (see the next line), so treat an "unheated" label as the seller's claim and ask for it in writing.
 - **Natural, treated.** Heating lightens blue and green stones, and it is common, stable and undetectable. Stones with many liquid inclusions cannot take the heat. Heat-treated is not fake.
 - **Lab-grown.** No commercially available lab-created tourmaline exists for gem or jewelry use, and "simulated" tourmaline online often means fake.
 - **Imitation.** Glass. In a Winter 2020 lab note, GIA described two bluish green glass pieces cut as six-sided prisms to imitate rough Paraíba-type tourmaline crystals, unmasked by trapped gas bubbles, flow structure and a refractive index far too low for tourmaline.
@@ -204,7 +204,7 @@ They are different minerals. Emerald is the bluish green to green variety of ber
 - **Soaking.** Brief only in our Care Checker. Keep it to a quick wash.
 - **Sun.** Brief only. For tourmaline in general, the International Gem Society says irradiated stones may fade in prolonged bright light.
 - **Heat.** Brief only. Tourmaline is moderately sensitive to heat. High heat can alter the color, and sudden temperature change can cause fracturing. Skip hot cars and radiator shelves.
-- **Chemicals.** Unknown.
+- **Chemicals.** OK. GIA says chemicals do not affect tourmaline.
 - **Salt.** Unknown.
 - **Cleaning machines.** Ultrasonic and steam cleaners are not recommended for tourmaline.
 - **Knocks and storage.** Brief only. Tourmalines tend to be brittle, and bi-colored crystals sometimes split where the colors meet. Store it in its own pouch and take rings off for hard work.
@@ -224,7 +224,7 @@ A wash, yes. A quick wash in warm soapy water is the standard cleaning method fo
 
 ## Price Guide
 
-This guide gives no dollar figures yet. These are the things that move the price.
+These are the things that move the price.
 
 - **Color.** Green is one of tourmaline's more affordable colors. Pure blue, red, orange, yellow and purple stones command higher prices because they are rarer, and green is not on that list. The best green tourmalines are transparent, brilliant and clean, with attractive bluish green hues, while the dark-toned stones more common in the market, which dealers call "oily" or "olive" green, sell for much less.
 - **Verdelite or chrome.** Graham's buying guide is blunt. "If you like green and you're on a budget, verdelite is the tourmaline for you." Chrome tourmaline's price per carat is significantly higher and can jump considerably after one carat, though it is still a lower-priced alternative to tsavorite or emerald.

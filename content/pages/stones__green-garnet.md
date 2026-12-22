@@ -63,12 +63,12 @@ Green garnet is a color name, not a single mineral. The green garnets sold as ge
 | Color cause | Vanadium and chromium in tsavorite, chromium in demantoid, chromium in the uvarovite formula |
 | Main sources | Tsavorite from Tanzania, Kenya and Madagascar. Demantoid from Russia, Namibia and Madagascar |
 | Water | OK |
-| Sun | Unknown |
+| Sun | OK |
 | Heat | Brief only |
-| Chemicals | Unknown |
+| Chemicals | OK |
 | Salt | Unknown |
 | Toxic to handle | No known toxicity risk |
-| Fragility | Unknown in our care data. Tsavorite usually needs no protective setting |
+| Fragility | Unknown. Tsavorite usually needs no protective setting |
 | Common fakes | Green glass and YAG, a lab-made garnet. The International Gem Society says tsavorite and demantoid have not been synthesized |
 | Price range | From modest to very high, see the Price Guide |
 | Birthstone | January (garnet) on the modern US list |
@@ -178,12 +178,12 @@ Three questions for the seller. Which garnet species is it? Is it heated? Is the
 **Mineral Fact.** At 6.5 to 7.5, green garnets are hard enough for most jewelry, and the International Gem Society says tsavorites make good engagement ring stones that usually need no protective setting. Demantoid can be as soft as 6.5, a little below most garnets.
 
 - **Water.** OK. Warm water, detergent and a soft brush.
-- **Sun.** Unknown.
+- **Sun.** OK. GIA says garnets are stable to light.
 - **Heat.** Brief only. Stones with fluid inclusions should not be exposed to extreme heat.
-- **Chemicals.** Unknown. Stay with mild soap.
+- **Chemicals.** OK. GIA says garnets are stable to chemicals, except hydrofluoric acid. Stay with mild soap.
 - **Salt.** Unknown.
 - **Cleaning.** OK. Warm water, detergent and a soft brush. Avoid ultrasonic and steam cleaners for stones with fluid inclusions, and the International Gem Society advises warm water, detergent and a soft brush for demantoid.
-- **Storage.** Unknown in our care data. A separate pouch keeps it from scratching or being scratched.
+- **Storage.** Unknown. A separate pouch keeps it from scratching or being scratched.
 - **Toxicity.** OK to handle. The International Gem Society lists no known toxicity risk for garnet.
 
 ### Can Green Garnet Go in Water?
@@ -200,7 +200,7 @@ Yes for washing. Our [Care Checker](/tools/crystal-care-checker/) rates water OK
 
 ## Price Guide
 
-No reliable, dated US price figures are published for green garnets as a group, so this guide gives none. The species matters most.
+No reliable, dated US price figures are published for green garnets as a group. The species matters most.
 
 - **Species.** The International Gem Society says demantoids command premium prices and are among the most valuable garnets, and tsavorites can command high prices. GIA calls the greens the rare and valuable part of the garnet family.
 - **Color.** Deep green, emerald-like tsavorite commands the highest prices.

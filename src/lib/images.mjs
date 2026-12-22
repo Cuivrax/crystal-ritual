@@ -92,7 +92,7 @@ export async function figureHtml(photo, meta, { variant = 'inline', eager = fals
     rank: { widths: [150, 300], sizes: '150px', ratio: [1, 1], avif: false },
     circle: { widths: [80, 160], sizes: '76px', ratio: [1, 1], avif: false },
     aside: { widths: [400, 800], sizes: '(min-width: 900px) 400px, 92vw', ratio: [4, 3] },
-    mini: { widths: [96, 192], sizes: '96px', ratio: [1, 1], avif: false },
+    mini: { widths: [320, 560], sizes: '(min-width: 560px) 282px, 92vw', ratio: [16, 9], avif: false },
   }[variant];
   const pic = await pictureHtml(meta, { alt: photo.alt || '', eager, ...opts });
   const mark = creditMarker(photo);

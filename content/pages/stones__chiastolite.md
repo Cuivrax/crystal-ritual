@@ -145,7 +145,7 @@ Some links are rare and you can skip them, like an angel named Cambiel, numerolo
 We use the same five labels on every stone.
 
 - **Natural, untreated.** Natural crystals, often cut into slices and polished to show the cross.
-- **Natural, treated.** Gem andalusite may rarely be heated to improve its color, though andalusite gems are generally not treated or enhanced. We found no reference source on resin, dye or coatings used on chiastolite slices.
+- **Natural, treated.** Gem andalusite may rarely be heated to improve its color, though andalusite gems are generally not treated or enhanced.
 - **Lab-grown.** Scientists have grown andalusite crystals for research, with no known jewelry use.
 - **Imitation.** Gemdat says simulants do not exist, because the marking is so distinctive, and we found no reference source describing painted or printed crosses sold as chiastolite.
 - **Trade name.** "Trapiche andalusite" is chiastolite under another name. It is not a fake, just a fancier label.
@@ -160,16 +160,16 @@ Sold in a kit as "rare"? Chiastolite is abundant around Boal, so a cheap piece c
 
 ## How to Care for Chiastolite
 
-Most of our care data for chiastolite comes from its parent mineral, andalusite. Sun and salt stay Unknown, and the [Care Checker](/tools/crystal-care-checker/) shows the same.
+Most care advice for chiastolite comes from its parent mineral, andalusite. Sun and salt stay Unknown, and the [Care Checker](/tools/crystal-care-checker/) shows the same.
 
 - **Water.** OK. For andalusite in general, the International Gem Society recommends washing with warm water and mild detergent.
-- **Sun.** Unknown. We found no reference source on light and chiastolite.
+- **Sun.** Unknown.
 - **Heat.** Brief only. For andalusite in general, the International Gem Society warns that inclusions could shatter if the stone is heated.
-- **Salt.** Unknown. Some guides suggest burying chiastolite in dry salt overnight or cleaning it in salted water. Our data cannot clear that, so skip it.
+- **Salt.** Unknown. Some guides suggest burying chiastolite in dry salt overnight or cleaning it in salted water. No gem reference clears that, so skip it.
 - **Toxicity.** OK. For andalusite in general, the International Gem Society lists no known toxicity risk.
 - **Storage.** Brief only. For andalusite in general, the International Gem Society says it has distinct cleavage and is brittle.
 
-Some guides say chiastolite can be submerged in water, or charged in the sun for two hours. With no source behind either, our care data wins, and the gentle way costs you nothing.
+Some guides say chiastolite can be submerged in water, or charged in the sun for two hours. No gem reference backs either, and the gentle way costs you nothing.
 
 ## Chiastolite vs Look-Alikes
 

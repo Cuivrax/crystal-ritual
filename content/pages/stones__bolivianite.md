@@ -164,7 +164,7 @@ The [Label Decoder](/tools/crystal-label-decoder/) does not list bolivianite yet
 - **Chemicals.** No Chemicals. Hydrofluoric acid, ammonium fluoride and alkaline solutions can damage it.
 - **Salt.** Not Enough Data. Leave salt bowls out.
 - **Cleaning.** Ultrasonic cleaners are usually safe unless a stone is dyed or fracture filled. Steam cleaning is not recommended.
-- **Toxicity.** Not Enough Data in our Care Checker. As background, the hazard listed for ametrine is silicosis, a lung disease from breathing quartz dust, which concerns cutting, not wearing.
+- **Toxicity.** Not Enough Data. As background, the hazard listed for ametrine is silicosis, a lung disease from breathing quartz dust, which concerns cutting, not wearing.
 
 ### How to Clean Bolivianite at Home
 

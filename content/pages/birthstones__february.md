@@ -161,13 +161,13 @@ Small pieces cost little. A tumbled amethyst half an inch to an inch across was 
 
 ## How to Care for a February Birthstone
 
-**Mineral Fact.** Amethyst is quartz with good toughness, suitable for all jewelry. These ratings come from our care data, the same data as the [Care Checker](/tools/crystal-care-checker/).
+**Mineral Fact.** Amethyst is quartz with good toughness, suitable for all jewelry. The [Care Checker](/tools/crystal-care-checker/) gives the reason and the source behind each rating.
 
 - **Water.** OK. Warm water, mild detergent and a soft brush. Keep soaks brief, since the guidance covers washing, not long soaks.
 - **Sun.** Brief only. Some amethyst color can fade with prolonged exposure to intense light, so a sunny windowsill is the wrong home for it.
 - **Heat.** Avoid. Amethyst remains sensitive to extreme heat, and it can crack as well as fade.
 - **Chemicals.** Avoid. Keep it away from hydrofluoric acid, ammonium fluoride and alkaline solutions.
-- **Salt.** Unknown. Our care data has no salt guidance yet, so skip salt baths for now.
+- **Salt.** Unknown. Skip salt baths. No gem reference clears them for amethyst.
 - **Cleaning machines.** Skip them. Inclusions can shatter in an ultrasonic cleaner.
 - **Storage.** Keep it apart from harder gems, and take amethyst jewelry off for strenuous activity.
 - **Toxicity.** OK to wear and handle. The silica risk concerns dust from cutting and polishing, not intact stones.

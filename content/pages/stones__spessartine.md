@@ -49,8 +49,6 @@ Spessartine is the manganese garnet, an orange to reddish orange member of the g
 
 <!-- PHOTO HERO. Smithsonian NMNH, "Spessartine". Record http://n2t.net/ark:/65665/39471b447-6764-4b70-9555-bef707129c89 . Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3ee4052650d1e4c36ae929ff4130ccedf . License CC0 (Smithsonian Open Access), https://www.si.edu/openaccess . Credit line "Smithsonian National Museum of Natural History, CC0". Hero pick for spessartine in image_picks_new_stones.json, verdict hero ("Single faceted orange-red spessartine on a grey background with a clear reflection, sharp, well lit"). The same photo is PHOTO 2 on /birthstones/january/. Alt text "Faceted orange-red spessartine garnet, Smithsonian collection". -->
 
-<!-- PHOTO 2, beside "How Is Spessartine Formed?". Wikimedia Commons, "File Spessartine, microcline, smoky quartz.jpg", by Parent Géry. Page https://commons.wikimedia.org/wiki/File:Spessartine,_microcline,_smoky_quartz.jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Spessartine%2C_microcline%2C_smoky_quartz.jpg/1280px-Spessartine%2C_microcline%2C_smoky_quartz.jpg (tracking parameters removed). License Public domain. Credit line "Photo Parent Géry, Public domain, via Wikimedia Commons". Verdict ok in image_picks_new_stones.json ("Orange garnet crystals on white feldspar with smoky quartz, classic spessartine occurrence, sharp, dark background"). Locality not checked, so the caption should not name one. Alt text "Orange spessartine garnet crystals on white feldspar with smoky quartz". -->
-
 ## Spessartine Quick Facts
 
 | Fact | Spessartine |
@@ -96,6 +94,8 @@ Both names are correct. British gemologists first favored "spessartite" and Amer
 Orange is the signature, leaning toward yellow in some stones and toward red in others, and the species also comes in red, yellowish brown, reddish brown, brown and black. In the gem trade, spessartine covers a variety of orange colors. Large stones are very rare and usually quite dark, so a big, bright orange spessartine is uncommon.
 
 ### How Is Spessartine Formed?
+
+<!-- PHOTO 2, beside "How Is Spessartine Formed?". Wikimedia Commons, "File Spessartine, microcline, smoky quartz.jpg", by Parent Géry. Page https://commons.wikimedia.org/wiki/File:Spessartine,_microcline,_smoky_quartz.jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Spessartine%2C_microcline%2C_smoky_quartz.jpg/1280px-Spessartine%2C_microcline%2C_smoky_quartz.jpg (tracking parameters removed). License Public domain. Credit line "Photo Parent Géry, Public domain, via Wikimedia Commons". Verdict ok in image_picks_new_stones.json ("Orange garnet crystals on white feldspar with smoky quartz, classic spessartine occurrence, sharp, dark background"). Locality not checked, so the caption should not name one. Alt text "Orange spessartine garnet crystals on white feldspar with smoky quartz". visual_check ok. -->
 
 **Mineral Fact.** Spessartine is common in granite pegmatites, granites and rhyolites. It also forms in skarns and in manganese-rich rocks altered next to igneous intrusions. In short, it is an orange garnet found as crystals in granite pegmatites. Crystals can grow large. A few Brazilian spessartines have weighed several pounds while staying transparent, and faceters have cut gems of more than 100 carats from Brazilian and Madagascar rough.
 
@@ -199,15 +199,15 @@ Three questions for the seller. Which garnet species or blend is it? Has it been
 - **Sun.** OK. Garnets are stable to light.
 - **Heat.** Brief only. Steam cleaning is not advised, and no other heat guidance is given for garnet.
 - **Chemicals.** Brief only. Garnets are stable to chemicals but can be attacked by hydrofluoric acid.
-- **Salt.** Unknown. We found no reference source on salt and spessartine.
+- **Salt.** Unknown.
 - **Knocks and storage.** Brief only. Durable, but no hard blows.
-- **Toxicity.** Unknown in our care data.
+- **Toxicity.** Unknown.
 
 ### Can Spessartine Go in Water or the Sun?
 
 A wash, yes, and a sunny shelf, yes. A long soak is a different matter, since the garnet care guidance covers washing, not soaking, so our [Care Checker](/tools/crystal-care-checker/) keeps soaks to Brief only. If your stone might be fracture filled, clean it only with warm soapy water.
 
-**Where the beliefs and the care data disagree.** Crystal guides suggest cleansing spessartine with sound, moonlight, smoke or a brief rinse, and one warns against long salt soaks for set jewelry. Salt is Unknown in our data, so leave it out. Sound and moonlight keep the stone dry.
+**Where the beliefs and the Care Checker disagree.** Crystal guides suggest cleansing spessartine with sound, moonlight, smoke or a brief rinse, and one warns against long salt soaks for set jewelry. Salt is Unknown in our Care Checker, so leave it out. Sound and moonlight keep the stone dry.
 
 ## Spessartine vs Look-Alikes
 

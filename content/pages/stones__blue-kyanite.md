@@ -212,7 +212,7 @@ A quick wash in warm, soapy water is fine. Our [Care Checker](/tools/crystal-car
 
 ## Price Guide
 
-We found no current US listings with clear, comparable prices for blue kyanite, so this guide gives no figures. These are the things gem references say set its value.
+These are the things gem references say set its value.
 
 - **Color.** The most popular kyanite gems are transparent with a deep sapphire-blue color. Pale or zoned stones sit lower.
 - **Clarity.** Most kyanite is heavily included, and stones over 5 carats are seldom completely clean, so a clean stone stands out.

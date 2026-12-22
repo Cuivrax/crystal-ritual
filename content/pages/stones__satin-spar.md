@@ -191,7 +191,7 @@ Moonlight, sound and smoke never touch the stone, so they suit it best. Skip wat
 
 ## Price Guide
 
-Gypsum is common and has many sources around the world, so satin spar is not a rare stone. We found no current US listing for it with a clear price and size, so this guide gives no figures. These are the things to compare.
+Gypsum is common and has many sources around the world, so satin spar is not a rare stone. These are the things to compare.
 
 - **Size and carving.** Fibrous gypsum can be carved into pieces of several pounds, so a large lamp, bowl or tower costs more for its size and carving.
 - **Color.** Ask whether orange or pink is natural before paying extra for it.

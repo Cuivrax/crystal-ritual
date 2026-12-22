@@ -152,10 +152,11 @@ Yes. Rainbow obsidian is a naturally occurring volcanic glass, and we found no r
 We use the same five labels on every stone.
 
 - **Natural, untreated.** This is what rainbow obsidian should be.
-- **Natural, treated.** We found no reference source describing any treatment for rainbow obsidian.
 - **Lab-grown.** Not applicable. Man-made glass is not lab-grown obsidian, it is simply glass.
 - **Imitation.** Manufactured blue, green or red glass is sometimes passed off as natural obsidian in rare colors. One crystal encyclopedia warns of artificial glass mass-produced in places such as Indonesia and sold as obsidian.
 - **Trade name.** "Rainbow" is a descriptive name. Some sellers also call it "aurora obsidian."
+
+No gem reference we read reports a treated version.
 
 Three checks you can do at home, with their limits.
 
@@ -172,20 +173,20 @@ Jet, chalcedony and black tourmaline can be confused with obsidian, and a gemolo
 - **Water.** OK. Mild soap, a soft brush and warm water. Keep soaks brief, since the reference care advice covers washing, not long soaks.
 - **Cleaning.** Wipe with a lint-free cloth instead of scrubbing, and avoid mechanical cleaners such as ultrasonic and steam machines.
 - **Heat.** Avoid. Obsidian may contain inclusions that expand when heated.
-- **Sun.** Unknown. We found no reference source on light and rainbow obsidian.
-- **Chemicals.** Unknown. We found no reference source on chemicals yet.
-- **Salt.** Unknown. We found no reference source on salt yet.
+- **Sun.** Unknown.
+- **Chemicals.** Unknown.
+- **Salt.** Unknown.
 - **Storage.** Brief only. Keep each piece in its own pouch, away from harder stones, keys and coins.
 - **Jewelry.** Obsidian is a poor choice for rings and bracelets and best for low-impact pieces such as earrings, brooches and pendants.
 - **Toxicity.** OK to handle. Obsidian is rated low risk, and the hazard listed for it, silicosis, concerns dust from cutting and polishing.
 
 ### Can Rainbow Obsidian Go in Water?
 
-A quick wash, yes. A long soak, not by our data. Some guides say rainbow obsidian can simply go in water, and one magazine piece suggests keeping it in the tub while you bathe. Our care data covers washing only, so we keep the stone out of the bath and dry it right away. If you make moon water, set it beside the jar and never use a raw, sharp piece near anything you drink. Check your own piece in the [Care Checker](/tools/crystal-care-checker/).
+A quick wash, yes. A long soak, better not. Some guides say rainbow obsidian can simply go in water, and one magazine piece suggests keeping it in the tub while you bathe. Our Care Checker covers washing only, so we keep the stone out of the bath and dry it right away. If you make moon water, set it beside the jar and never use a raw, sharp piece near anything you drink. Check your own piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ### How to Cleanse Rainbow Obsidian
 
-For physical cleaning, warm water, mild soap, a soft brush and a lint-free cloth are all you need. For the symbolic cleansing crystal guides describe, the gentle options they list, smoke, a bell or singing bowl, or a night of moonlight on the windowsill, need no water at all. Bring it in by morning, since our data has nothing on sunlight yet.
+For physical cleaning, warm water, mild soap, a soft brush and a lint-free cloth are all you need. For the symbolic cleansing crystal guides describe, the gentle options they list, smoke, a bell or singing bowl, or a night of moonlight on the windowsill, need no water at all. Bring it in by morning.
 
 ## Rainbow Obsidian vs Look-Alikes
 
@@ -206,7 +207,7 @@ These are the things to compare when you shop for a pendant, heart or egg.
 - **Size and shape.** Lapidaries often cut obsidian into cabochons, beads and carvings, and larger pieces allow carvings.
 - **Treatment and fakes.** We found no reference source describing a treatment for rainbow obsidian, but manufactured colored glass is sometimes passed off as natural obsidian in rare colors, so a price only means something once you know the piece is natural glass.
 
-We give no price figures here, since the rainbow obsidian listings we found in November 2026 were sold out.
+
 
 **Next Step.** Choosing a stone for a friend who is grieving? See the other usual picks, and the care notes for each, in [crystals for grief](/crystals-for/grief/).
 

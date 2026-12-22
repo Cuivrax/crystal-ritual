@@ -154,7 +154,7 @@ Three questions to ask the seller.
 
 ## How to Care for Citrine
 
-Heated or natural, citrine takes a rinse with warm, soapy water, but that is a wash, not a long soak, so the [Care Checker](/tools/crystal-care-checker/) rates soaking Brief Only. It rates sunlight Brief Only too, so keep sun sessions short and do not leave it on a sunny windowsill, since some citrine color can fade with prolonged exposure to intense light. Keep it away from heat as well. Heat-treated stones may fade when exposed to heat, so skip steam cleaning and boiling, and abrupt temperature changes can make citrine fracture. The Care Checker has no salt rating for it yet. Handling it is safe. The quartz dust risk listed for citrine applies to cutting and polishing, not to wearing or holding a stone.
+Heated or natural, citrine takes a rinse with warm, soapy water, but that is a wash, not a long soak, so the [Care Checker](/tools/crystal-care-checker/) rates soaking Brief Only. It rates sunlight Brief Only too, so keep sun sessions short and do not leave it on a sunny windowsill, since some citrine color can fade with prolonged exposure to intense light. Keep it away from heat as well. Heat-treated stones may fade when exposed to heat, so skip steam cleaning and boiling, and abrupt temperature changes can make citrine fracture. Leave salt bowls out, since no gem reference clears them. Handling it is safe. The quartz dust risk listed for citrine applies to cutting and polishing, not to wearing or holding a stone.
 
 ## Sources
 

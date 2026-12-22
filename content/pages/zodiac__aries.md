@@ -104,7 +104,7 @@ There is no single Aries birthstone color. Bloodstone is dark green spattered wi
 
 ### Red Jasper
 
-**Widely Linked.** [Red jasper](/stones/red-jasper/) is an opaque red form of jasper, a microcrystalline quartz colored by iron oxide, and it rates about 6.5 to 7 on the Mohs scale. It is tough enough for a pocket, and our care data rates undyed jasper OK for water, sun and heat. According to one dealer guide, many stones labeled jasper are not jasper at all, so ask the seller what you are buying.
+**Widely Linked.** [Red jasper](/stones/red-jasper/) is an opaque red form of jasper, a microcrystalline quartz colored by iron oxide, and it rates about 6.5 to 7 on the Mohs scale. It is tough enough for a pocket, and undyed jasper takes water, sun and heat well. According to one dealer guide, many stones labeled jasper are not jasper at all, so ask the seller what you are buying.
 
 ### Bloodstone
 
@@ -155,13 +155,13 @@ One possible thread, and it is our reading rather than a documented link, is tha
 
 ## Caring for Aries Stones
 
-These ratings come from our care data, the same data as the [Care Checker](/tools/crystal-care-checker/), which shows the reason and the source for each one.
+The [Care Checker](/tools/crystal-care-checker/) gives the reason and the source behind each rating.
 
 | Stone | Water | Sun | Heat | Worth Knowing |
 |---|---|---|---|---|
 | Bloodstone | Not Enough Data | Not Enough Data | Not Enough Data | No cleavage and tough. Needs no special care |
-| Aquamarine | OK | Not Enough Data | Not Enough Data | Resists everyday scratching very well, but it is brittle |
-| Diamond | Not Enough Data | Not Enough Data | Not Enough Data | Chemically resistant. Hardest known natural substance, though it has perfect cleavage |
+| Aquamarine | OK | OK | Keep Away From Heat | Resists everyday scratching very well, but it is brittle |
+| Diamond | OK | Not Enough Data | Brief Only | Chemically resistant. Hardest known natural substance, though it has perfect cleavage |
 | Blue kyanite | Brief Only | Not Enough Data | Brief Only | Heat can pale it. Hardness varies by direction |
 | Fire agate | Not Enough Data | Not Enough Data | Not Enough Data | Hard enough for most types of jewelry |
 | Red jasper | OK | OK | OK | Normal care for undyed jasper. Avoid heat if dyed |

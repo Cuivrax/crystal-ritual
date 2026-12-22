@@ -45,10 +45,6 @@ The July birthstone is ruby, the red variety of the mineral corundum and the onl
 
 <!-- PHOTO HERO, ruby. Smithsonian NMNH, "Corundum", Tajikistan. Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3d98c930b07e841c4ba8c8ae4771eaf2a . Record http://n2t.net/ark:/65665/380634e25-8fb7-4ece-aafa-4a13c463f139 . License CC0 (Smithsonian Open Access), https://www.si.edu/openaccess . Credit line "Smithsonian National Museum of Natural History, CC0". Source images_candidates.csv, visual_check ok, visual_use hero ("faceted gem, red oval ruby on gray"). The record title in our file says "Corundum", not "ruby", so confirm on the record page that the museum calls it ruby before the caption says so. Also used as photo 2 on zodiac__leo.md. Alt text "Faceted red oval ruby from Tajikistan, Smithsonian collection". -->
 
-<!-- PHOTO 2, beside "Ruby, the July Birthstone". Smithsonian NMNH, "Corundum (var. ruby)", Mandalay, Myanmar. Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3641292ced16f4bc294d4e6b87de8c139 . Record http://n2t.net/ark:/65665/3892a869a-b2e8-47b5-872a-07aa8b494d7d . License CC0 (Smithsonian Open Access). Credit line "Smithsonian National Museum of Natural History, CC0". visual_check ok, visual_use secondary ("raw crystal, red ruby on green-gray matrix, black background"). Not used on another page yet. Alt text "Red ruby crystal on a gray-green rock from Mandalay, Myanmar, Smithsonian collection". -->
-
-<!-- PHOTO 3, beside "Turquoise & Onyx, the Older July Stones". Wikimedia Commons, "File Turquoise (Ithaca Peak Mine, near Kingman, Arizona, USA) 2.jpg", by James St. John. Page https://commons.wikimedia.org/wiki/File:Turquoise_(Ithaca_Peak_Mine,_near_Kingman,_Arizona,_USA)_2.jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Turquoise_%28Ithaca_Peak_Mine%2C_near_Kingman%2C_Arizona%2C_USA%29_2.jpg/1280px-Turquoise_%28Ithaca_Peak_Mine%2C_near_Kingman%2C_Arizona%2C_USA%29_2.jpg (tracking parameters removed). License CC BY 2.0, credit required. Credit line "Photo James St. John, CC BY 2.0, via Wikimedia Commons". Source image_picks_new_stones.json (kingman-turquoise, verdict ok, "Rough blue piece with grey matrix from Kingman area mine"). Arizona fits Kunz's American list, which gave July turquoise from New Mexico, California and Arizona. Not used on another page yet. No onyx candidate is checked as good. Alt text "Rough blue turquoise with gray matrix from the Ithaca Peak mine near Kingman, Arizona". -->
-
 ## July Birthstone at a Glance
 
 | | Ruby | Turquoise | Onyx |
@@ -91,6 +87,8 @@ Kunz disagreed. "It is in winter that we seek for warmth," he wrote, and he call
 
 ## Ruby, the July Birthstone
 
+<!-- PHOTO 2, beside "Ruby, the July Birthstone". Smithsonian NMNH, "Corundum (var. ruby)", Mandalay, Myanmar. Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3641292ced16f4bc294d4e6b87de8c139 . Record http://n2t.net/ark:/65665/3892a869a-b2e8-47b5-872a-07aa8b494d7d . License CC0 (Smithsonian Open Access). Credit line "Smithsonian National Museum of Natural History, CC0". visual_check ok, visual_use secondary ("raw crystal, red ruby on green-gray matrix, black background"). Not used on another page yet. Alt text "Red ruby crystal on a gray-green rock from Mandalay, Myanmar, Smithsonian collection". -->
+
 **The Stone.** [Ruby](/stones/ruby/) is gem-quality red corundum, an aluminum oxide. Pure corundum is colorless, and traces of chromium make it red. Every other color of gem corundum is sapphire, and gemologists do not agree on exactly where ruby ends and pink sapphire begins. Fine ruby is a pure, vibrant red to slightly purplish red, and it can glow in sunlight thanks to red fluorescence, the same glow that powered the first laser in 1960.
 
 Myanmar's Mogok valley has been famous for rubies for centuries, and Mozambique, Vietnam, Sri Lanka, Tajikistan and East Africa produce them too. Fine rubies over 1 carat are very rare, and ruby can command the highest price per carat of any colored stone.
@@ -111,6 +109,8 @@ A treatment is any process that changes a gem's color, clarity or durability aft
 - **Burma.** **Tradition.** A ruby inserted in the flesh was believed to protect its bearer from spear, sword or gun (page 103).
 
 ## Turquoise & Onyx, the Older July Stones
+
+<!-- PHOTO 3, beside "Turquoise & Onyx, the Older July Stones". Wikimedia Commons, "File Turquoise (Ithaca Peak Mine, near Kingman, Arizona, USA) 2.jpg", by James St. John. Page https://commons.wikimedia.org/wiki/File:Turquoise_(Ithaca_Peak_Mine,_near_Kingman,_Arizona,_USA)_2.jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Turquoise_%28Ithaca_Peak_Mine%2C_near_Kingman%2C_Arizona%2C_USA%29_2.jpg/1280px-Turquoise_%28Ithaca_Peak_Mine%2C_near_Kingman%2C_Arizona%2C_USA%29_2.jpg (tracking parameters removed). License CC BY 2.0, credit required. Credit line "Photo James St. John, CC BY 2.0, via Wikimedia Commons". Source image_picks_new_stones.json (kingman-turquoise, verdict ok, "Rough blue piece with grey matrix from Kingman area mine"). Arizona fits Kunz's American list, which gave July turquoise from New Mexico, California and Arizona. Not used on another page yet. No onyx candidate is checked as good. Alt text "Rough blue turquoise with gray matrix from the Ithaca Peak mine near Kingman, Arizona". -->
 
 **Turquoise.** [Turquoise](/stones/turquoise/) is an opaque copper aluminum phosphate. It is porous, most of it is treated, and since 1912 it has been a December stone, covered on our [December page](/birthstones/december/). **Tradition.** Kunz's list of American gems paired July with turquoise from New Mexico, California and Arizona (page 323).
 
@@ -189,23 +189,23 @@ Rubies glow red under a UV flashlight, Myanmar stones strongly and iron-rich Tha
 
 ## How to Care for July Birthstones
 
-These ratings come from the same data as our [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data, with the reason and the source.
+Look up any other stone in our [Care Checker](/tools/crystal-care-checker/).
 
 | | Ruby | Turquoise | Onyx |
 |---|---|---|---|
-| Washing | Not Enough Data | Brief Only. Porous | OK. Warm water, mild soap |
+| Washing | OK | Brief Only. Porous | OK. Warm water, mild soap |
 | Soaking | Not Enough Data | Brief Only | Brief Only |
-| Sun and light | Not Enough Data | Brief Only. Store away from bright light | Not Enough Data |
-| Heat | Not Enough Data | Keep Away From Heat | Keep Away From Heat |
-| Chemicals | Not Enough Data | No Chemicals | No Chemicals |
-| Cleaning | Not Enough Data | Brief Only. Damp cloth, very mild soap | OK. Skip ultrasonic and steam |
+| Sun and light | OK | Brief Only. Store away from bright light | Not Enough Data |
+| Heat | OK | Keep Away From Heat | Keep Away From Heat |
+| Chemicals | Brief Only | No Chemicals | No Chemicals |
+| Cleaning | OK | Brief Only. Damp cloth, very mild soap | OK. Skip ultrasonic and steam |
 | Knocks and storage | Not Enough Data | Brief Only. Store apart | OK. Tough |
 
-Salt and toxicity are Not Enough Data for all three.
+No gem reference covers salt for these three, so leave salt bowls out.
 
 ### Why Ruby Care Depends on Its Treatment
 
-Our data has no ruby ratings yet, so here is GIA's published advice. Untreated and heated rubies are very durable, and corundum resists heat, light and common chemicals in normal wear. Glass-filled, cavity-filled and dyed rubies are another story, since even mild acids like lemon juice can damage them.
+GIA's care advice for ruby is short. Untreated and heated rubies are very durable, and corundum resists heat, light and common chemicals in normal wear. Glass-filled, cavity-filled and dyed rubies are another story, since even mild acids like lemon juice can damage them.
 
 ### How to Clean a Ruby Ring at Home
 
@@ -219,7 +219,7 @@ Our data has no ruby ratings yet, so here is GIA's published advice. Untreated a
 1. **Turquoise.** Wipe with a soft cloth dampened in a very mild soap solution, then with a cloth dampened in plain water, and let it dry. Put it on after lotion and perfume, and store it in a box away from bright light.
 2. **Onyx.** Wash in warm water with mild soap and a soft brush, rinse and dry. Skip ultrasonic and steam cleaners, and keep it away from heat, which one seller says can make it lose its bands.
 
-**Where the beliefs and the care data disagree.** Some crystal guides cleanse ruby under running water and then in the sun, or in salted water. Our data has no ruby rating for water, sun or salt, and glass-filled rubies can be harmed by chemicals, so skip the salt bowl. Turquoise rates Brief Only for water and sun, so skip running water and the sunny sill. For a cleansing ritual, moonlight or sound keeps all three dry.
+**Where the beliefs and the Care Checker disagree.** Some crystal guides cleanse ruby under running water and then in the sun, or in salted water. Glass-filled rubies can be harmed by chemicals, so skip the salt bowl. Turquoise rates Brief Only for water and sun, so skip running water and the sunny sill. For a cleansing ritual, moonlight or sound keeps all three dry.
 
 ## Sources
 
@@ -229,7 +229,7 @@ Our data has no ruby ratings yet, so here is GIA's published advice. Untreated a
 - Hobart M. King, Geology.com, [Turquoise](https://geology.com/minerals/turquoise.shtml)
 - Federal Trade Commission, Jewelry Guides, [16 CFR Part 23](https://govinfo.gov/content/pkg/CFR-2024-title16-vol1/pdf/CFR-2024-title16-vol1-part23.pdf), 2024 edition
 - George Frederick Kunz, *The Curious Lore of Precious Stones* (1913), pages 98 to 99, 101 to 103, 159, 251, 315 to 316, 319 to 320, 323 to 324, 329 and 346, [Project Gutenberg 57978](https://www.gutenberg.org/ebooks/57978)
-- Care ratings from the Crystal & Ritual care data, built November 18, 2026
+- Care ratings from the Crystal & Ritual care data, updated December 22, 2026
 - Modern associations as described in popular crystal books and guides, rated on our five-facet scale, see [How We Rate](/sources/)
 - [988 Suicide & Crisis Lifeline](https://988lifeline.org/), the official site
 

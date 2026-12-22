@@ -186,7 +186,7 @@ Check any piece in the [Care Checker](/tools/crystal-care-checker/), and see [cr
 
 ## Price Guide
 
-What is hyalite opal worth? Most hyalite is a modest collector's specimen, and prices vary too much to quote, so this guide gives no figures. These are the things to compare, from the references above.
+What is hyalite opal worth? Most hyalite is a modest collector's specimen, and prices vary too much to quote. These are the things to compare, from the references above.
 
 - **Glow.** The glow is what most buyers want, and its strength varies with uranium content. Ask to see the piece under UV before you buy.
 - **Daylight fluorescence.** The 2013 Zacatecas material glows even in daylight, and that deposit is now mined out.

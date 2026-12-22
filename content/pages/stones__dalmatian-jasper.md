@@ -146,8 +146,9 @@ Usually, yes. It is a real natural rock with a misleading name. Here is where it
 - **Natural, untreated.** White to cream or grayish rock with black spots, sometimes with red-brown iron staining on the surface.
 - **Natural, treated.** Dyed. Dalmatian stone readily accepts dye, and dyed red, green and purple beads and tumbled stones are common at rock shops, gem shows and in bead catalogs. A dyed piece is still Dalmatian stone. One guide says dyed stones lose their virtues, a belief worth knowing if that matters to you.
 - **Lab-grown.** We have not found any lab-grown version.
-- **Imitation.** We found no reference source that documents a glass, ceramic or other imitation sold as Dalmatian jasper.
 - **Trade name.** "Dalmatian jasper" is the trade name, and "dalmatian stone" is the name the GIA authors recommend. One dealer calls it a form of chalcedony, which the lab results contradict.
+
+No gem reference we read reports an imitation version.
 
 ### How to Tell If Dalmatian Jasper Is Real
 
@@ -177,11 +178,11 @@ We do not know, and neither do the guides. One says to avoid long sun, another r
 
 ### Can You Put Dalmatian Jasper in Water?
 
-A quick wash, yes. Our care data rates water as Brief only, so rinse, wash and dry it, and skip long soaks. One guide lists it for gem water, meaning water you drink. Our house rule says no for any stone not cleared for both water and toxicity, and Dalmatian stone is not, so set it beside the glass instead.
+A quick wash, yes. Our Care Checker rates water as Brief only, so rinse, wash and dry it, and skip long soaks. One guide lists it for gem water, meaning water you drink. Our house rule says no for any stone not cleared for both water and toxicity, and Dalmatian stone is not, so set it beside the glass instead.
 
 ### How to Cleanse Dalmatian Jasper
 
-Cleansing is a belief practice, so pick a method that cannot hurt the stone. The guides most often suggest running water, smoke from sage or incense, moonlight and sound. A brief rinse fits our care data, as long as you dry it right away. Smoke and sound do not touch the stone at all. Skip the salt baths and seawater soaks some guides suggest, since salt is Unknown in our data. Our [guide to cleansing crystals](/care/how-to-cleanse-crystals/) covers each method, and the [Care Checker](/tools/crystal-care-checker/) shows the rating for your exact piece.
+Cleansing is a belief practice, so pick a method that cannot hurt the stone. The guides most often suggest running water, smoke from sage or incense, moonlight and sound. A brief rinse is fine, as long as you dry it right away. Smoke and sound do not touch the stone at all. Skip the salt baths and seawater soaks some guides suggest, since salt is Unknown. Our [guide to cleansing crystals](/care/how-to-cleanse-crystals/) covers each method, and the [Care Checker](/tools/crystal-care-checker/) shows the rating for your exact piece.
 
 ## Dalmatian Jasper vs Look-Alikes
 

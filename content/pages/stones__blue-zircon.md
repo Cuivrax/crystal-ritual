@@ -49,8 +49,6 @@ Blue zircon is a natural gem, the mineral zircon, and not cubic zirconia, the la
 
 <!-- PHOTO HERO. Wikimedia Commons, "File 0.45cts gem grade blue zircon.jpg", by 千玄. Page https://commons.wikimedia.org/wiki/File:0.45cts_gem_grade_blue_zircon.jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/0.45cts_gem_grade_blue_zircon.jpg/1280px-0.45cts_gem_grade_blue_zircon.jpg (tracking parameters removed). License CC BY-SA 4.0. Credit line "Photo 千玄, CC BY-SA 4.0, via Wikimedia Commons". Hero pick for blue-zircon in image_picks_new_stones.json, verdict ok, note "small cut blue zircon in gem box, tiny in frame, weak", so crop before use. Alt text "Small faceted blue zircon of 0.45 carat in a gem box". -->
 
-<!-- PHOTO 2, beside "What Color Is Blue Zircon?". Smithsonian NMNH, "Zircon", Cambodia. Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m34b3850ad7f6c4358a208ee1886419d3e . Record http://n2t.net/ark:/65665/337746730-b623-45f8-84ed-3f1601be1af5 . License CC0 (Smithsonian Open Access), https://www.si.edu/openaccess . Credit line "Smithsonian National Museum of Natural History, CC0". visual_check ok in images_candidates.csv. Alt text "Small round faceted blue zircon from Cambodia, Smithsonian collection". -->
-
 <!-- PHOTO 3, beside "How Brown Zircon Becomes Blue". Wikimedia Commons, "File Zircon (GeoDIL number - 255).jpg", by Shannon Heinle (GeoDIL). Page https://commons.wikimedia.org/wiki/File:Zircon_(GeoDIL_number_-_255).jpg . Image https://upload.wikimedia.org/wikipedia/commons/f/f6/Zircon_%28GeoDIL_number_-_255%29.jpg (tracking parameters removed). License CC0. Credit line "Photo Shannon Heinle, CC0, via Wikimedia Commons". Family photo in image_picks_new_stones.json, "dark brown zircon crystals, shows natural zircon but not the blue heat-treated material", so the caption must say it shows untreated brown zircon. Alt text "Dark brown natural zircon crystals, the kind of material that is heated to make blue zircon". -->
 
 ## Blue Zircon Quick Facts
@@ -93,6 +91,8 @@ Blue zircon is not a separate mineral, just the blue color of [zircon](/stones/z
 The names are close, the stones are not. Zircon is ZrSiO₄ and grows in the tetragonal crystal system. Cubic zirconia is zirconium oxide, ZrO₂, in the cubic system, and all the CZ used in jewelry is made in a lab. In a small twist, CZ is manufactured from industrial-grade zircon. The full side-by-side is in [zircon vs cubic zirconia](/compare/zircon-vs-cubic-zirconia/).
 
 ### What Color Is Blue Zircon?
+
+<!-- PHOTO 2, beside "What Color Is Blue Zircon?". Smithsonian NMNH, "Zircon", Cambodia. Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m34b3850ad7f6c4358a208ee1886419d3e . Record http://n2t.net/ark:/65665/337746730-b623-45f8-84ed-3f1601be1af5 . License CC0 (Smithsonian Open Access), https://www.si.edu/openaccess . Credit line "Smithsonian National Museum of Natural History, CC0". visual_check ok in images_candidates.csv. Alt text "Small round faceted blue zircon from Cambodia, Smithsonian collection". -->
 
 Blue zircon runs from a light sky blue to a vivid, medium blue. The finest blues show strong green components in medium tones. Rich, slightly greenish blue heated zircon was even marketed as "Starlite," a name that never really caught on.
 
@@ -192,7 +192,7 @@ No home test can tell you whether the blue is natural, since the heating is unde
 - **Sun and UV.** Avoid (see below).
 - **Heat.** Brief only. Zircon can be affected by heat extremes, and heat can alter the color of some zircon.
 - **Chemicals.** Avoid. For zircon in general, the International Gem Society lists it as soluble in acids.
-- **Salt.** Unknown. No reference covers salt and zircon.
+- **Salt.** Unknown.
 - **Knocks and storage.** Brief only. It scratches far more easily than diamond and chips at the facet edges, so a protective setting helps. No care source gives storage advice for it.
 - **Toxicity.** OK to wear and handle (see the radioactivity note above).
 
@@ -206,7 +206,7 @@ Long-wave UV is the fast route. In GIA's 2016 study, Nathan Renfro exposed eleve
 
 In that small study, yes. An incandescent bulb about 1 cm (less than half an inch) away brought the blue back completely in about 20 minutes for every sample. Darkness did nothing. A stone kept in the dark for a week stayed brown until it went back under the bulb. Because zircon can be affected by heat extremes, ask a jeweler to do this rather than holding your stone against a hot bulb.
 
-**Where the beliefs and the care data disagree.** Some crystal sellers suggest full-moon light or a salt-water rinse to cleanse blue zircon. Salt is rated Unknown for zircon, so skip it, and bring the stone in before the morning sun reaches the sill. Check your piece in the [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data with the reason and the source.
+**Where the beliefs and the Care Checker disagree.** Some crystal sellers suggest full-moon light or a salt-water rinse to cleanse blue zircon. Salt is rated Unknown for zircon, so skip it, and bring the stone in before the morning sun reaches the sill. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Blue Zircon vs Look-Alikes
 

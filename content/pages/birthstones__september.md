@@ -41,10 +41,6 @@ The September birthstone is sapphire, the blue variety of the mineral corundum a
 
 <!-- PHOTO TO FIND, a faceted blue sapphire would suit the hero better. No sapphire row in images_candidates.csv, and the sapphire rows in images_commons_candidates.csv are unchecked and mostly show the Armstrong Siddeley car and jet engine of the same name. Check for a CC0 or CC BY faceted blue sapphire before launch, and keep the Ratnapura rough as a second photo if one is found. -->
 
-<!-- PHOTO 2, beside "Sapphire Colors, From Blue to Padparadscha". Wikimedia Commons, "File PurpleY6Br.jpg", by PumpkinSky. Page https://commons.wikimedia.org/wiki/File:PurpleY6Br.jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/PurpleY6Br.jpg/1280px-PurpleY6Br.jpg (tracking parameters removed). License CC BY-SA 3.0, credit required. Credit line "Photo PumpkinSky, CC BY-SA 3.0, via Wikimedia Commons". From image_picks_new_stones.json, purple-sapphire "more", verdict ok ("same purple Yogo sapphire, other angle"). The other view of this stone is photo 2 of stones__purple-sapphire.md, so the photo pass may prefer another fancy color. Alt text "Faceted purple sapphire seen from the side". -->
-
-<!-- PHOTO TO FIND, lapis lazuli. The two checked Smithsonian lazurite rows in images_candidates.csv are marked visual_use no (small, dim, ruler and label in frame). Candidates to check first in images_commons_candidates.csv, "File Tumble-polished lapis lazuli 1.jpg" (CC BY-SA 4.0, W.carter), https://commons.wikimedia.org/wiki/File:Tumble-polished_lapis_lazuli_1.jpg , and "File Lapis Lazuli from Afghanistan.jpg" (CC BY-SA 3.0, Guy Courtois). -->
-
 ## September Birthstones at a Glance
 
 | | Sapphire | Lapis Lazuli | Chrysolite |
@@ -95,6 +91,8 @@ Gem crystals turn up mainly in river gravels. Kashmir, Myanmar and Sri Lanka are
 
 ### Sapphire Colors, From Blue to Padparadscha
 
+<!-- PHOTO 2, beside "Sapphire Colors, From Blue to Padparadscha". Wikimedia Commons, "File PurpleY6Br.jpg", by PumpkinSky. Page https://commons.wikimedia.org/wiki/File:PurpleY6Br.jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/PurpleY6Br.jpg/1280px-PurpleY6Br.jpg (tracking parameters removed). License CC BY-SA 3.0, credit required. Credit line "Photo PumpkinSky, CC BY-SA 3.0, via Wikimedia Commons". From image_picks_new_stones.json, purple-sapphire "more", verdict ok ("same purple Yogo sapphire, other angle"). The other view of this stone is photo 2 of stones__purple-sapphire.md, so the photo pass may prefer another fancy color. Alt text "Faceted purple sapphire seen from the side". -->
+
 Sapphires that are not blue are called fancy sapphires, from violet, green, yellow and orange to pink, purple, gray, black and brown. A rare pinkish orange kind is [padparadscha](/stones/padparadscha-sapphire/), from the Sinhalese for lotus blossom. Needles of rutile, called silk, can make a six-rayed [star sapphire](/stones/star-sapphire/) when the stone is cut as a dome.
 
 Some sapphires change color, most often from blue in daylight to purple under incandescent light, because of traces of vanadium. Kunz describes a sapphire once in London's South Kensington Museum, rich blue by day and violet by lamplight, that the writer Mme. de Genlis turned into a test of female faithfulness (1913, pages 105 to 106).
@@ -115,6 +113,8 @@ A treatment is any process that changes a gem's color or clarity after mining, a
 **Tradition.** Kunz's calendar gave September the chrysolite and a verse promising that "follies and dark delusions flee afraid" (page 330).
 
 ## Lapis Lazuli, an Alternate September Birthstone
+
+<!-- PHOTO 3. Canva stock photo. Page https://www.canva.com/photos/MADE75G8zJQ/ . Image https://www.canva.com/photos/MADE75G8zJQ/ . License Canva Content License. Credit line "Photo via Canva". Visual check 2026-12-22, Polished lapis lazuli with pyrite flecks. Alt text "Polished lapis lazuli with pyrite flecks". -->
 
 **The Stone.** [Lapis lazuli](/stones/lapis-lazuli/) is a rock, not a single mineral. It must be distinctly blue and hold at least 25 percent lazurite, with white calcite and brassy pyrite in the rest. Afghanistan's Badakhshan region is the leading and oldest source. It rates only 5 to 6, and because it is slightly porous, much of it is dyed to hide the calcite, then waxed or oiled.
 
@@ -174,21 +174,21 @@ For lapis, dyed and waxed stones are common, dyed jasper is sold as "Swiss lapis
 
 ## How to Care for September Birthstones
 
-These ratings come from the same data as our [Care Checker](/tools/crystal-care-checker/).
+Look up any other stone in our [Care Checker](/tools/crystal-care-checker/).
 
 | | Sapphire | Lapis Lazuli | Peridot (Chrysolite) |
 |---|---|---|---|
-| Washing | Not Enough Data | Brief Only. Porous, often dyed | OK. Mild detergent |
+| Washing | OK | Brief Only. Porous, often dyed | OK. Mild detergent |
 | Soaking | Not Enough Data | Brief Only | Brief Only |
 | Sun and salt | Not Enough Data | Not Enough Data | Not Enough Data |
-| Heat | Not Enough Data | Not Enough Data | Keep Away From Heat. No steam |
-| Chemicals | Not Enough Data | No Chemicals. No solvents or acids | No Chemicals. Even sweat's acids |
-| Cleaning | Not Enough Data | OK. Soft brush and mild soap only | OK. No ultrasonic or steam |
+| Heat | OK | Not Enough Data | Keep Away From Heat. No steam |
+| Chemicals | Brief Only | No Chemicals. No solvents or acids | No Chemicals. Even sweat's acids |
+| Cleaning | OK | OK. Soft brush and mild soap only | OK. No ultrasonic or steam |
 | Knocks | OK. Superb for everyday wear | Handle Gently. Scratches easily | Brief Only. Dust can scratch it |
 
 ### How to Clean a Sapphire Ring at Home
 
-Our data has no water rating for sapphire yet, so these steps follow GIA's September care advice, with the cautious choice where it matters.
+These steps follow GIA's care advice for the September stones.
 
 1. **Check the treatment** on the receipt or lab report, or ask your jeweler. Untreated, heated or lattice diffusion-treated stones can be washed. Filled, dyed or unknown stones get a damp cloth only.
 2. **When it looks dull, brush it gently in warm water with a drop of mild dish soap,** using a soft toothbrush behind the stone, where lotion and dust collect.
@@ -203,7 +203,7 @@ Our data has no water rating for sapphire yet, so these steps follow GIA's Septe
 3. **Put it on after perfume and lotion,** and take it off for dishes and cleaning.
 4. **Store it in its own pouch,** since sapphire, quartz and most other gems will scratch it.
 
-**Where the beliefs and the care data disagree.** Some crystal guides cleanse lapis in salt water or sunlight. Our data keeps water brief for porous lapis and has no sun or salt rating, so use moonlight or sound and bring it in before morning.
+**Where the beliefs and the Care Checker disagree.** Some crystal guides cleanse lapis in salt water or sunlight. Lapis is porous, so water stays brief and salt stays out. Use moonlight or sound and bring it in before morning.
 
 ## Sources
 

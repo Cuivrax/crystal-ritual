@@ -148,7 +148,7 @@ A few sites go much further and list heart, skin or hormone conditions. No miner
 
 We use the same five labels on every stone. Here is where pink tourmaline stands on each, and where the evidence is thin.
 
-- **Natural, untreated.** A pink stone straight from the ground. We found no reliable figure for how much of the pink tourmaline sold in the US is untreated. For the darker rubellite end, it is safest to assume every stone is treated, because irradiation can turn pale pink a stable red and cannot be detected, even though some stones are untreated.
+- **Natural, untreated.** A pink stone straight from the ground. For the darker rubellite end, it is safest to assume every stone is treated, because irradiation can turn pale pink a stable red and cannot be detected, even though some stones are untreated.
 - **Natural, treated.** Kunz recorded foil, paste and dye used to deepen pink stones in 1915. Today heat and irradiation are common, often undetectable color treatments for tourmaline, and irradiated color may fade with heat or bright light.
 - **Lab-grown.** None is sold for jewelry, and "simulated tourmaline" online usually means a fake.
 - **Imitation.** Occasional, mostly multicolor fakes made of a colored glass or plastic wafer glued between clear glass, with a glue line a loupe can spot at the edge.
@@ -173,13 +173,13 @@ The [Label Decoder](/tools/crystal-label-decoder/) turns the name on a tag into 
 **Mineral Fact.** With a hardness of 7 to 7.5, no cleavage and only slight brittleness, tourmaline makes a good jewelry stone for everyday wear.
 
 - **Water.** OK. Warm water, detergent and a soft brush, keep soaks brief.
-- **Sun.** Unknown. Irradiated color can fade in bright light, so a drawer beats a sunny sill.
+- **Sun.** OK. GIA says tourmaline is generally stable to light. Color added by irradiation can fade in bright light. Irradiated color can fade in bright light, so a drawer beats a sunny sill.
 - **Salt.** Unknown.
 - **Heat.** Avoid. Tourmaline is moderately sensitive to heat, and bicolor crystals sometimes split at color junctures. Being pyroelectric is a property, not a risk.
 - **Cleaning.** No ultrasonic or steam. The pink variety is often flawed and vulnerable to vibration damage.
 - **Toxicity.** None known for tourmaline in general.
 
-Check your exact piece, tumbled stone, bracelet or ring, in the [Care Checker](/tools/crystal-care-checker/). It shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data for water, sun and salt, with the reason and the source.
+Check your exact piece, tumbled stone, bracelet or ring, in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Pink Tourmaline vs Look-Alikes
 
@@ -192,7 +192,7 @@ Check your exact piece, tumbled stone, bracelet or ring, in the [Care Checker](/
 
 The value of tourmaline varies a lot with color, clarity and origin, and because good crystals turn up worldwide, tourmaline stays generally affordable. Prices typically exceed a few hundred dollars per carat only for large sizes or exceptionally rare colors. At the top end, specimens with attractive color and crystal form can sell for thousands of dollars.
 
-For a pink stone, the quality factors come down to color intensity and tone, clarity, cut and size. Pink to red tourmaline often shows more visible inclusions than green or blue stones, long crystals lead cutters to slender shapes, and how much size adds to value varies with the variety. Treatment matters too, since heat and irradiation are common and often undetectable, so ask about it in writing. We give no price figures here, since the current listings we found did not make clear whether prices were per stone or per carat.
+For a pink stone, the quality factors come down to color intensity and tone, clarity, cut and size. Pink to red tourmaline often shows more visible inclusions than green or blue stones, long crystals lead cutters to slender shapes, and how much size adds to value varies with the variety. Treatment matters too, since heat and irradiation are common and often undetectable, so ask about it in writing. 
 
 **Next Step.** Planning to leave it out under the full moon? Read [how to make moon water without ruining your stones](/rituals/moon-water/).
 

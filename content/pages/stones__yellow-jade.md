@@ -62,7 +62,7 @@ Yellow jade is jadeite or nephrite, the two materials called jade, naturally col
 | Specific gravity | Jadeite 3.3 to 3.5, nephrite 3.0 to 3.3 |
 | Colors | Pale to honey yellow, yellowish brown, yellow-green |
 | Common mix-ups | Dyed quartz or quartzite, serpentine, glass. Dyed jadeite is real jade, but treated |
-| Water | Not Enough Data. A quick wash is the cleaning method |
+| Water | OK. A quick wash is the cleaning method |
 | Sun | Brief Only |
 | Heat | Brief Only |
 | Chemicals | Brief Only |
@@ -157,14 +157,14 @@ Three questions for the seller. Is it jadeite, nephrite or another stone? Is it 
 
 **Mineral Fact.** Jadeite rates 6.5 to 7 and nephrite 6 to 6.5 on the Mohs scale, where talc is 1 and diamond 10, so take some care against scratches. Both have exceptional toughness and resist breaking and chipping.
 
-- **Water.** Not Enough Data. Keep contact to the quick wash below.
+- **Water.** OK. For jade in general, the International Gem Society care guide recommends warm water, detergent and a soft brush. It says nothing about soaking. Keep contact to the quick wash below.
 - **Sun.** Brief Only. Jade itself is stable to light, but resin in treated jadeite can discolor and dye can fade, so keep it off the sunny sill unless you know it is untreated.
 - **Heat.** Brief Only. A jeweler's torch can harm jade, and dyes can fade with heat.
 - **Chemicals.** Brief Only. Warm acids can affect jade, and acid treatment makes some jadeite brittle.
 - **Salt.** Not Enough Data. Skip the salt bowl.
 - **Knocks and storage.** Brief Only. Tough, but it scratches, so store it apart from quartz and other harder stones.
 - **Cleaning.** OK with warm water, detergent and a soft brush. Ultrasonic and steam are safe only for untreated jade.
-- **Toxicity.** Not Enough Data in our Care Checker, so no elixirs.
+- **Toxicity.** Not Enough Data, so no elixirs.
 
 ### How to Clean Yellow Jade at Home
 

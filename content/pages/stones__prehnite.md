@@ -151,10 +151,11 @@ As a mineral, prehnite is a moderately hard green stone that cuts into soft-look
 We use the same five labels on every stone. We found no reference source describing common prehnite fakes, so the bigger risk is a misleading name.
 
 - **Natural, untreated.** Most prehnite. A dealer guide says it is not often treated.
-- **Natural, treated.** Some dealers oil specimens with lubricants to make them shinier. We found no reference source on dyed or stabilized prehnite sold in the US.
-- **Lab-grown.** We found no reference source describing lab-grown prehnite.
+- **Natural, treated.** Some dealers oil specimens with lubricants to make them shinier.
 - **Imitation.** The same goes for glass or other materials sold as prehnite. Prehnite itself is sometimes sold as an imitation of jade under the name "new jade."
 - **Trade names.** "New jade" and "grape jade" are prehnite, the second named for its grape-like nodules, and two guides report "Cape emerald." Prehnite is not jade, emerald or peridot.
+
+No gem reference we read reports a lab-grown version.
 
 Three checks you can do at home, with their limits.
 
@@ -168,7 +169,7 @@ Ask the seller what mineral it is, whether anything was applied to the surface, 
 
 **Mineral Fact.** Prehnite rates 6 to 6.5 on the Mohs scale with one good cleavage. A dealer guide calls it fairly sturdy and long wearing in jewelry.
 
-- **Water, sun and salt.** Unknown. We found no reference source that covers them for prehnite yet.
+- **Water, sun and salt.** Unknown.
 - **Heat.** Avoid sudden temperature changes. Prehnite can give off water when heated and cannot take it back.
 - **Chemicals.** Avoid acids. Prehnite is soluble in acids.
 - **Storage.** OK. Sturdy enough for jewelry.
@@ -176,17 +177,17 @@ Ask the seller what mineral it is, whether anything was applied to the surface, 
 
 ### Is Prehnite Water Safe?
 
-We cannot say yet. No reference source we use covers prehnite and water, so our Care Checker rates it Unknown. Guides contradict each other. One says to avoid immersion and wipe it with a soft cloth, another says to skip soaking and salt water, and two others call it fine for gem water. When guides and our care data disagree, the care data wins.
+We cannot say yet. No reference source we use covers prehnite and water, so our Care Checker rates it Unknown. Guides contradict each other. One says to avoid immersion and wipe it with a soft cloth, another says to skip soaking and salt water, and two others call it fine for gem water.
 
 So for now, no soaks, no salt water and nothing hot, since sudden temperature changes are on the avoid list. Keep it out of water you drink, and skip lemon or vinegar cleaners, which are acids. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ### Does Prehnite Fade?
 
-Possibly. A James Madison University mineral page notes that prehnite's color is "frequently fading upon exposure," and one shop guide blames light and air. Neither source tests sunlight directly, so our Care Checker still rates sun Unknown. Keep it off a sunny windowsill until one does.
+Possibly. A James Madison University mineral page notes that prehnite's color is "frequently fading upon exposure," and one shop guide blames light and air. Neither source tests sunlight directly, so our Care Checker still rates sun Unknown. Keep it off a sunny windowsill for now.
 
 ### How to Cleanse & Charge Prehnite
 
-Cleansing and charging are beliefs, not measurable processes, and no reference source behind this page describes a test that shows a stone holding a charge. Guides most often name moonlight and running water for prehnite, then sound from a singing bowl or bell, smoke, or resting it on a larger crystal. Moonlight, sound and a crystal bed keep water, salt and heat off the stone, which fits what our care data knows. Skip running water, salt and sun charging until a reference source clears them. Our guides on [how to cleanse crystals](/care/how-to-cleanse-crystals/) and [what charging actually means](/care/how-to-charge-crystals/) cover the rest.
+Cleansing and charging are beliefs, not measurable processes, and no reference source behind this page describes a test that shows a stone holding a charge. Guides most often name moonlight and running water for prehnite, then sound from a singing bowl or bell, smoke, or resting it on a larger crystal. Moonlight, sound and a crystal bed keep water, salt and heat off the stone. Skip running water, salt and sun charging until a reference source clears them. Our guides on [how to cleanse crystals](/care/how-to-cleanse-crystals/) and [what charging actually means](/care/how-to-charge-crystals/) cover the rest.
 
 ## Prehnite vs Look-Alikes
 

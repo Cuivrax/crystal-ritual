@@ -57,10 +57,6 @@ The November birthstones are topaz and citrine, the two stones on the modern US 
 
 <!-- PHOTO HERO, golden topaz. Wikimedia Commons, "File Yellow topaz 1.jpg", by James St. John. Page https://commons.wikimedia.org/wiki/File:Yellow_topaz_1.jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Yellow_topaz_1.jpg/1280px-Yellow_topaz_1.jpg (tracking parameters removed). License CC BY 2.0, credit required. Credit line "Photo James St. John, CC BY 2.0, via Wikimedia Commons". Hero pick for yellow-topaz in image_picks_new_stones.json (visual pass, "faceted golden yellow oval topaz on grey, sharp, centered"). Not used on any other page. Alt text "Faceted golden yellow oval topaz on a gray background". -->
 
-<!-- PHOTO 2, beside "Citrine, the Modern November Birthstone". Wikimedia Commons, "File Citrine (GeoDIL number - 310).jpg", by Shannon Heinle. Page https://commons.wikimedia.org/wiki/File:Citrine_(GeoDIL_number_-_310).jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Citrine_%28GeoDIL_number_-_310%29.jpg/1280px-Citrine_%28GeoDIL_number_-_310%29.jpg (tracking parameters removed). License CC0. Credit line "Photo Shannon Heinle, CC0, via Wikimedia Commons". visual_check ok, visual_use secondary in images_commons_candidates.csv ("raw small orange-yellow crystal cluster on black"). The Commons description notes that citrine is rare in nature and often made by heating amethyst, so do not caption it as natural color. Alt text "Small orange-yellow citrine crystal cluster on a black background". -->
-
-<!-- PHOTO 3, beside "Why Most Topaz in Stores Is Blue". Wikimedia Commons, "File Blue topaz (8358129568).jpg", by Mauro Cateb. Page https://commons.wikimedia.org/wiki/File:Blue_topaz_(8358129568).jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Blue_topaz_%288358129568%29.jpg/1280px-Blue_topaz_%288358129568%29.jpg (tracking parameters removed). License CC BY 2.0, credit required. Credit line "Photo Mauro Cateb, CC BY 2.0, via Wikimedia Commons". Hero pick for blue-topaz in image_picks_new_stones.json (visual pass). If the blue topaz stone page later takes it as its hero, swap in "File Blue topaz briolettes.jpg" (CC BY 4.0, W.carter), also checked ok. Alt text "Round faceted bright blue topaz on a white background". -->
-
 ## November Birthstones at a Glance
 
 | | Topaz | Citrine |
@@ -109,6 +105,8 @@ Hardness is only half the story. Topaz has perfect cleavage, a built-in plane al
 
 ### Why Most Topaz in Stores Is Blue
 
+<!-- PHOTO 3, beside "Why Most Topaz in Stores Is Blue". Wikimedia Commons, "File Blue topaz (8358129568).jpg", by Mauro Cateb. Page https://commons.wikimedia.org/wiki/File:Blue_topaz_(8358129568).jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Blue_topaz_%288358129568%29.jpg/1280px-Blue_topaz_%288358129568%29.jpg (tracking parameters removed). License CC BY 2.0, credit required. Credit line "Photo Mauro Cateb, CC BY 2.0, via Wikimedia Commons". Hero pick for blue-topaz in image_picks_new_stones.json (visual pass). If the blue topaz stone page later takes it as its hero, swap in "File Blue topaz briolettes.jpg" (CC BY 4.0, W.carter), also checked ok. Alt text "Round faceted bright blue topaz on a white background". -->
+
 Natural blue topaz is extremely rare and usually pale. In the 1960s, treaters found that irradiating colorless topaz turns it brown and that heating then gives a stable blue, so close to nature that a treated stone cannot be told from a natural one. Before the 1970s, topaz in a jewelry case meant yellow, orange or brown. Since the 1970s and 1980s it has mostly meant blue, sold as Sky Blue, Swiss Blue or [London Blue](/stones/london-blue-topaz/), light to dark.
 
 **Safety.** Freshly irradiated topaz can be slightly radioactive, so US rules require it to be held until safe. The Nuclear Regulatory Commission says there is "no safety reason to stop wearing blue topaz or any other irradiated gems."
@@ -123,6 +121,8 @@ Imperial topaz is a prized reddish orange, mostly from Brazil. Mystic topaz is c
 - **Renaissance Europe.** **Tradition.** People thought topaz could break magic spells and dispel anger.
 
 ## Citrine, the Modern November Birthstone
+
+<!-- PHOTO 2, beside "Citrine, the Modern November Birthstone". Wikimedia Commons, "File Citrine (GeoDIL number - 310).jpg", by Shannon Heinle. Page https://commons.wikimedia.org/wiki/File:Citrine_(GeoDIL_number_-_310).jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Citrine_%28GeoDIL_number_-_310%29.jpg/1280px-Citrine_%28GeoDIL_number_-_310%29.jpg (tracking parameters removed). License CC0. Credit line "Photo Shannon Heinle, CC0, via Wikimedia Commons". visual_check ok, visual_use secondary in images_commons_candidates.csv ("raw small orange-yellow crystal cluster on black"). The Commons description notes that citrine is rare in nature and often made by heating amethyst, so do not caption it as natural color. Alt text "Small orange-yellow citrine crystal cluster on a black background". -->
 
 **The Stone.** [Citrine](/stones/citrine/) is the transparent, pale yellow to brownish orange variety of quartz, the same mineral as amethyst, colored by a trace of iron. Natural citrine is rare. Most citrine on the market is amethyst, or sometimes smoky quartz, heated, usually right at the mine, a stable treatment fully accepted in the trade. Almost all orange citrine geodes started out purple, and our [real citrine vs heated amethyst](/real-or-fake/citrine/) guide shows how to spot them.
 
@@ -208,7 +208,7 @@ Topaz or citrine, natural or lab-grown, these need a gemologist. See [citrine vs
 
 ## How to Care for November Birthstones
 
-These ratings come from the same data as our [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data.
+Look up any other stone in our [Care Checker](/tools/crystal-care-checker/).
 
 | | Topaz | Citrine |
 |---|---|---|
@@ -216,13 +216,13 @@ These ratings come from the same data as our [Care Checker](/tools/crystal-care-
 | Soaking | Brief Only | Brief Only |
 | Sun | Brief Only. Some imperial and yellow to brown topaz fades | Brief Only. Some citrine fades in intense light |
 | Heat | Keep Away From Heat. It can split | Keep Away From Heat. It can fade or crack |
-| Chemicals | Not Enough Data | No Chemicals. Hydrofluoric acid, ammonium fluoride, alkaline solutions |
+| Chemicals | OK | No Chemicals. Hydrofluoric acid, ammonium fluoride, alkaline solutions |
 | Salt | Not Enough Data | Not Enough Data |
 | Machines | No Ultrasonic or Steam | Ultrasonic OK unless inclusions show. No steam |
 | Knocks | Handle Gently. Chips and cleaves easily | OK. Durable |
 | Toxicity | OK. Irradiated blue included | OK. The silica risk is cutting dust |
 
-Treated blue topaz is rated OK in sunlight, since its color does not fade in light. GIA says topaz is affected only very slightly by chemicals. Our data has no rating yet, so take it off before cleaning the house.
+Treated blue topaz is rated OK in sunlight, since its color does not fade in light. GIA says topaz is affected only very slightly by chemicals. Take it off before cleaning the house.
 
 ### How to Clean a Topaz or Citrine Ring at Home
 
@@ -240,7 +240,7 @@ Do it whenever lotion and skin oil dull the sparkle.
 2. Keep both away from sunny windows, hot cars and radiators.
 3. Take rings off for steam rooms, hot dishwater followed by a cold rinse, the gym and heavy chores.
 
-**Where the beliefs and the care data disagree.** Some crystal guides cleanse topaz and citrine in running water or charge them in the sun. A rinse is fine, but soaking is Brief Only for both, and long sun can fade some yellow to brown topaz and some citrine. Moonlight or sound keeps both dry, if you bring them in before the morning sun. Salt has no rating yet for either stone, so leave salt bowls out.
+**Where the beliefs and the Care Checker disagree.** Some crystal guides cleanse topaz and citrine in running water or charge them in the sun. A rinse is fine, but soaking is Brief Only for both, and long sun can fade some yellow to brown topaz and some citrine. Moonlight or sound keeps both dry, if you bring them in before the morning sun. Salt has no rating yet for either stone, so leave salt bowls out.
 
 ## Sources
 
@@ -252,7 +252,7 @@ Do it whenever lotion and skin oil dull the sparkle.
 - George Frederick Kunz, *The Curious Lore of Precious Stones* (1913), pages 133, 154 to 155, 297 to 298, 303, 307 to 308, 315, 319 to 321, 323, 330 to 331, 347, 389 to 390 and 406, [Project Gutenberg 57978](https://www.gutenberg.org/ebooks/57978), and *The Magic of Jewels and Charms* (1915), page 158, [Project Gutenberg 66583](https://www.gutenberg.org/ebooks/66583)
 - Pliny the Elder, *Natural History*, book 37, chapter 32, Bostock and Riley translation (1855), [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0137%3Abook%3D37%3Achapter%3D32)
 - Retail prices from US-dollar listings at online gem dealers and crystal shops, read November 2026
-- Care ratings from the Crystal & Ritual care data, built November 18, 2026
+- Care ratings from the Crystal & Ritual care data, updated December 22, 2026
 - Modern associations as described in popular crystal books and guides, rated on our five-facet scale, see [How We Rate](/sources/)
 - Photos from Wikimedia Commons, credited under each image
 

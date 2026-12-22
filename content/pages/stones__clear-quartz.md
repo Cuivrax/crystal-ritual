@@ -174,7 +174,7 @@ Ask the seller three questions. Is it natural quartz, lab-grown quartz or glass?
 - **Toxicity. OK to wear and handle.** Wearing and handling intact quartz is a negligible risk, but cutting and grinding dust is a high risk for silicosis, so lapidary work needs a respirator, ventilation and wet methods.
 - **Storage. OK.** Keep it apart from softer stones, such as selenite at Mohs 2, which it can scratch.
 
-A quick rinse suits clear quartz as a cleansing ritual. Drinking water is another matter, because our care data clears no stone for water you drink. Read [how to make moon water without ruining your stones](/rituals/moon-water/), check your exact piece, point, sphere or bracelet on elastic, in the [Care Checker](/tools/crystal-care-checker/), and see the full table of [which crystals can go in water](/care/crystals-that-cant-go-in-water/).
+A quick rinse suits clear quartz as a cleansing ritual. Drinking water is another matter, because no stone belongs in water you drink. Read [how to make moon water without ruining your stones](/rituals/moon-water/), check your exact piece, point, sphere or bracelet on elastic, in the [Care Checker](/tools/crystal-care-checker/), and see the full table of [which crystals can go in water](/care/crystals-that-cant-go-in-water/).
 
 ## Clear Quartz vs Look-Alikes
 

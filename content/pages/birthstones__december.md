@@ -164,23 +164,23 @@ Three questions for any seller. What is the mineral name? Has it been treated, a
 
 ## How to Care for December Birthstones
 
-These ratings come from the same data as our [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data with the reason and the source.
+Look up any other stone in our [Care Checker](/tools/crystal-care-checker/).
 
 | | Turquoise | Tanzanite | Zircon |
 |---|---|---|---|
 | Washing | Brief only. Porous, liquids can damage or recolor it | OK. Warm water, mild detergent | OK. Warm water, mild detergent, soft brush |
 | Soaking | Brief only | Brief only | Brief only |
-| Sun and UV | Brief only. Store away from bright light | Unknown | Avoid. UV can turn heated blue zircon brown |
-| Heat | Avoid | Unknown | Unknown |
-| Chemicals | Avoid. Absorbed cleaners can damage or recolor it | Unknown | Unknown |
+| Sun and UV | Brief only. Store away from bright light | OK | Avoid. UV can turn heated blue zircon brown |
+| Heat | Avoid | Keep Away From Heat | Keep Away From Heat |
+| Chemicals | Avoid. Absorbed cleaners can damage or recolor it | Brief Only | OK |
 | Salt | Unknown | Unknown | Unknown |
 | Cleaning | Brief only. Damp cloth with very mild soap, plain water, dry | OK. Soft brush, mild detergent, warm water | Avoid ultrasonic and mechanical cleaners |
 | Knocks and scratches | Brief only. Lower hardness | Brief only. Cleavage and brittleness | Brief only. Brittle, chips at facet edges |
 | Toxicity | Unknown | Unknown | OK. Wearing it poses no significant risk |
 
-Turquoise can be damaged by acids and discolored by cosmetics and skin oils, so put it on after lotion and perfume, and none of the three belongs in a steam or ultrasonic cleaner. GIA warns that tanzanite can crack under very high temperatures or sudden temperature changes, a caution our care data does not cover yet. Take blue zircon off at tanning and nail salons, where minutes of UV can turn it brown.
+Turquoise can be damaged by acids and discolored by cosmetics and skin oils, so put it on after lotion and perfume, and none of the three belongs in a steam or ultrasonic cleaner. GIA warns that tanzanite can crack under very high temperatures or sudden temperature changes. Take blue zircon off at tanning and nail salons, where minutes of UV can turn it brown.
 
-**Where the beliefs and the care data disagree.** Some crystal guides cleanse turquoise in sunlight or under running water. Our care data keeps both brief, because turquoise is porous and is best stored away from bright light. Blue zircon should skip the sun altogether. For a cleansing ritual, sound or moonlight keeps the stone dry, as long as you bring it in before the morning sun reaches the sill. No source in our data covers salt for these three yet, so leave salt bowls out.
+**Where the beliefs and the Care Checker disagree.** Some crystal guides cleanse turquoise in sunlight or under running water. Our Care Checker keeps both brief, because turquoise is porous and is best stored away from bright light. Blue zircon should skip the sun altogether. For a cleansing ritual, sound or moonlight keeps the stone dry, as long as you bring it in before the morning sun reaches the sill. No gem reference covers salt for these three yet, so leave salt bowls out.
 
 ## Sources
 

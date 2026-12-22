@@ -156,11 +156,11 @@ Crystal grid examples online can get elaborate. A desk needs very little.
 
 ### Yellow Calcite
 
-**Mineral Fact.** Calcite is calcium carbonate, the main mineral in limestone and marble. It is soft, a 3 on the Mohs scale, and it fizzes in dilute acid, which is how geologists spot it. It is cheap for a good reason, since calcite is common and the price of a cut stone is mostly the cutting labor. Keep it away from acids, since it fizzes in them, and do not mix it up with citrine, which is quartz and far harder. Our care data has no water or sun rating for it yet. **Modern Association.** Classic for focus, said to help concentration and memory. A desk stone only. More on [yellow calcite](/stones/yellow-calcite/).
+**Mineral Fact.** Calcite is calcium carbonate, the main mineral in limestone and marble. It is soft, a 3 on the Mohs scale, and it fizzes in dilute acid, which is how geologists spot it. It is cheap for a good reason, since calcite is common and the price of a cut stone is mostly the cutting labor. Keep it away from acids, since it fizzes in them, and do not mix it up with citrine, which is quartz and far harder. **Modern Association.** Classic for focus, said to help concentration and memory. A desk stone only. More on [yellow calcite](/stones/yellow-calcite/).
 
 ### Citrine & Lemon Quartz
 
-**Mineral Fact.** Citrine is yellow to brownish orange quartz colored by a trace of iron, and most citrine sold today is heated amethyst. Lemon quartz, the neon, slightly greenish yellow kind, is made by irradiating and heating colorless quartz, and heat treatment is stable and fully accepted in the gem trade. Both rate 7. Treated does not mean fake here. It is still quartz. Some citrine can fade with long exposure to intense light, and our care data has no sun rating for lemon quartz yet. **Modern Association.** Lemon quartz is Classic for focus and citrine Widely Linked, mostly for their bright color. More on [citrine](/stones/citrine/) and on [real citrine vs heated amethyst](/real-or-fake/citrine/).
+**Mineral Fact.** Citrine is yellow to brownish orange quartz colored by a trace of iron, and most citrine sold today is heated amethyst. Lemon quartz, the neon, slightly greenish yellow kind, is made by irradiating and heating colorless quartz, and heat treatment is stable and fully accepted in the gem trade. Both rate 7. Treated does not mean fake here. It is still quartz. Some citrine can fade with long exposure to intense light. **Modern Association.** Lemon quartz is Classic for focus and citrine Widely Linked, mostly for their bright color. More on [citrine](/stones/citrine/) and on [real citrine vs heated amethyst](/real-or-fake/citrine/).
 
 ### Lapis Lazuli
 

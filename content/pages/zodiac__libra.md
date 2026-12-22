@@ -55,8 +55,6 @@ Libra has no single official birthstone, because birthstones belong to months an
 
 <!-- PHOTO HERO, lepidolite. PHOTO TO FIND. No lepidolite candidate has visual_use hero. Best lead, Smithsonian NMNH "Lepidolite", California, image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m33e0beac2a0f8447bbc7957644b1b200c , record http://n2t.net/ark:/65665/3040d41c9-47e8-48ea-9146-0e1c06bdc237 , CC0, visual_check ok but visual_use secondary ("raw chunk, purple-gray granular mica, white background"). Check whether it can carry the hero, or find a rose quartz or opal hero, then log page, license and credit. -->
 
-<!-- PHOTO 2, beside "Prehnite". Smithsonian NMNH, "Prehnite", Paterson, Passaic Co., New Jersey. Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m33406799b4f804a768591c3fb5b33e137 . Record http://n2t.net/ark:/65665/3987ae7f5-ea1e-4758-b976-79c5095d570a . License CC0 (Smithsonian Open Access), https://www.si.edu/openaccess . Credit line "Smithsonian National Museum of Natural History, CC0". Source images_candidates.csv, visual_check ok, visual_use secondary ("raw cluster, dark green finger-like prehnite on black"). Alt text "Dark green prehnite cluster from Paterson, New Jersey, Smithsonian collection". -->
-
 ## Libra Stones at a Glance
 
 | | |
@@ -100,6 +98,8 @@ Modern guides lean pink and lilac, with rose quartz and lepidolite, and pale gre
 **Classic.** [Lepidolite](/stones/lepidolite/) is a rare lithium-rich mica, usually pink, red or purple and often grayish. The color comes from manganese, not from lithium, as many people assume. It is very soft, 2.5 to 3.5 on the Mohs scale, and gem lepidolite is sometimes impregnated with quartz to make it more durable. One shop guide says lepidolite "is mainly assigned to Libra."
 
 ### Prehnite
+
+<!-- PHOTO 2, beside "Prehnite". Smithsonian NMNH, "Prehnite", Paterson, Passaic Co., New Jersey. Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m33406799b4f804a768591c3fb5b33e137 . Record http://n2t.net/ark:/65665/3987ae7f5-ea1e-4758-b976-79c5095d570a . License CC0 (Smithsonian Open Access), https://www.si.edu/openaccess . Credit line "Smithsonian National Museum of Natural History, CC0". Source images_candidates.csv, visual_check ok, visual_use secondary ("raw cluster, dark green finger-like prehnite on black"). Alt text "Dark green prehnite cluster from Paterson, New Jersey, Smithsonian collection". -->
 
 **Widely Linked.** [Prehnite](/stones/prehnite/) is a calcium aluminum silicate, popular as a green cabochon and sometimes faceted. It is named after Colonel Hendrik von Prehn, who first found it at the Cape of Good Hope. It forms at low temperature from groundwater in basaltic rocks, rates 6 to 6.5 on the Mohs scale, and can give off water when heated and cannot take it back.
 
@@ -153,17 +153,17 @@ Modern guides lean pink and lilac, with rose quartz and lepidolite, and pale gre
 
 ## Caring for Libra Stones
 
-These ratings come from our care data, the same data as the [Care Checker](/tools/crystal-care-checker/), which shows the reason and the source for each one.
+The [Care Checker](/tools/crystal-care-checker/) gives the reason and the source behind each rating.
 
 | Stone | Water | Sun | Heat | Worth Knowing |
 |---|---|---|---|---|
-| Lepidolite | Not Enough Data | Not Enough Data | Not Enough Data | No care data yet. Very soft |
+| Lepidolite | Not Enough Data | Not Enough Data | Not Enough Data | Very soft. Dust it with a dry cloth |
 | Prehnite | Not Enough Data | Not Enough Data | Keep Away From Heat | Avoid sudden temperature changes and acids |
 | Opal | Keep Dry | Not Enough Data | Keep Away From Heat | Sensitive to moisture and temperature. Chips easily |
 | Rose quartz | OK | OK | OK | Stable in light and heat. No mechanical cleaners |
-| Sapphire | Not Enough Data | Not Enough Data | Not Enough Data | Superb for everyday wear |
-| Tourmaline | Not Enough Data | Not Enough Data | Not Enough Data | No cleavage, suits everyday wear |
-| Pink tourmaline | OK | Not Enough Data | Keep Away From Heat | Moderately sensitive to heat |
+| Sapphire | OK | OK | OK | Superb for everyday wear |
+| Tourmaline | OK | OK | Keep Away From Heat | No cleavage, suits everyday wear |
+| Pink tourmaline | OK | OK | Keep Away From Heat | Moderately sensitive to heat |
 | Peridot | OK | Not Enough Data | Keep Away From Heat | Somewhat sensitive to acids, even those in sweat |
 | Jasper | Not Enough Data | Not Enough Data | Not Enough Data | Hardy enough for all jewelry |
 

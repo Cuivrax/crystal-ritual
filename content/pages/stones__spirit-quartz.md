@@ -159,7 +159,7 @@ Ask the seller three things. Is it from Boekenhouthoek? Has it been heated, irra
 
 ## How to Care for Spirit Quartz
 
-**Mineral Fact.** Quartz is hard and durable, 7 on the Mohs scratch scale where talc is 1 and diamond 10, and it is inert to most substances. The weak points of spirit quartz are its tiny tips and any treatment. Our care data has no water or cleaning rating for spirit quartz, so GIA's advice for amethyst, its usual color, fills the gap.
+**Mineral Fact.** Quartz is hard and durable, 7 on the Mohs scratch scale where talc is 1 and diamond 10, and it is inert to most substances. The weak points of spirit quartz are its tiny tips and any treatment. For washing, follow GIA's advice for amethyst, its usual color.
 
 - **Water and soaking.** Not Enough Data. GIA says amethyst can be safely cleaned with warm soapy water. Skip water for coated pieces.
 - **Sun.** Not Enough Data. Our Care Checker rates amethyst Brief Only for sun, because some amethyst color can fade with prolonged exposure to intense light.
@@ -180,7 +180,7 @@ Ask the seller three things. Is it from Boekenhouthoek? Has it been heated, irra
 
 ### Can Spirit Quartz Go in Water?
 
-A quick, lukewarm wash, yes, if it is uncoated amethyst. A soak, no. Our data has no rating for spirit quartz in water, and the crevices hold water and grime. Aura pieces stay dry. Never use it to make drinking water.
+A quick, lukewarm wash, yes, if it is uncoated amethyst. A soak, no. The crevices hold water and grime. Aura pieces stay dry. Never use it to make drinking water.
 
 ### Can Spirit Quartz Go in the Sun?
 

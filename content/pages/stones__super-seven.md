@@ -182,7 +182,7 @@ Check any stone with the [Care Checker](/tools/crystal-care-checker/), and see [
 
 ## Price Guide
 
-What is Super Seven worth? There is no grading system for it, as Gem Rock Auctions notes, so this guide gives no figures. Price the piece in front of you, not the name.
+What is Super Seven worth? There is no grading system for it, as Gem Rock Auctions notes. Price the piece in front of you, not the name.
 
 - **Visible inclusions.** You are paying for the mix, so make sure you can see it. A plain purple stone is amethyst and should be priced as amethyst.
 - **Color and clarity of the quartz.** Compare the purple and the clarity with ordinary amethyst of the same size and shape.

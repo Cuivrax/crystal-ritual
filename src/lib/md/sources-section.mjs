@@ -64,6 +64,11 @@ export function labelFor(url) {
     const u = new URL(url);
     const host = u.hostname.replace(/^www\./, '');
     const path = decodeURIComponent(u.pathname).replace(/\/$/, '').split('/').filter(Boolean).slice(-1)[0] || '';
+    const NAMES = { 'gia.edu': 'GIA', 'my.gia.edu': 'GIA', 'gemsociety.org': 'International Gem Society', 'geology.com': 'Geology.com', 'americangemsociety.org': 'American Gem Society', 'gutenberg.org': 'Project Gutenberg', 'si.edu': 'Smithsonian Institution', 'usgs.gov': 'US Geological Survey', 'mindat.org': 'Mindat', 'britannica.com': 'Encyclopaedia Britannica' };
+    if (NAMES[host]) {
+      const p = path.replace(/[-_]+/g, ' ').replace(/\.\w+$/, '').trim();
+      return p && !/^\d+$/.test(p) ? `${NAMES[host]}, ${p.replace(/\b[a-z]/g, (c) => c.toUpperCase())}` : NAMES[host];
+    }
     return path ? `${host}, ${path.replace(/[-_]+/g, ' ').replace(/\.\w+$/, '')}` : host;
   } catch { return url; }
 }

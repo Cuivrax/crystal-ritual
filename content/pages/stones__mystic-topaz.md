@@ -186,7 +186,7 @@ The care rules come from two facts. Topaz has perfect cleavage, so a hard knock 
 - **Ultrasonic and steam.** Avoid. Both can damage the coating, and vibration and heat can split topaz.
 - **Heat.** Avoid. Keep it away from heat and from a jeweler's torch.
 - **Chemicals.** Avoid. Strong chemicals can damage or remove the coating. One crystal guide adds jewelry dips and household cleaners to the list.
-- **Sun.** Unknown. We found no reference source on sunlight and mystic topaz.
+- **Sun.** Unknown.
 - **Salt.** Unknown. One crystal guide warns against burying it in salt or soil, since the grit can scratch the surface.
 - **Scratches.** Brief only. A scratched coating cannot be repaired in the field and must be re-coated by the producer or a specialist.
 - **Storage.** Give it a soft pouch of its own, away from harder stones and metal.
@@ -196,7 +196,7 @@ The care rules come from two facts. Topaz has perfect cleavage, so a hard knock 
 
 ### Can Mystic Topaz Get Wet?
 
-A quick wash, yes. A long soak or a dip in cleaner, no. Salt has no reference source, and grit can scratch the coating, so skip salt bowls. Warm water with a little mild soap and a soft brush is the method the care guides give. If you make moon water, set the stone beside the jar. Check your own piece in the [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data with the reason and the source.
+A quick wash, yes. A long soak or a dip in cleaner, no. Salt has no reference source, and grit can scratch the coating, so skip salt bowls. Warm water with a little mild soap and a soft brush is the method the care guides give. If you make moon water, set the stone beside the jar. Check your own piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Mystic Topaz vs Look-Alikes
 
@@ -214,7 +214,7 @@ Not much, and that is part of its appeal. The starting material is cheap. Colorl
 
 What you pay for is the look, the cut and the setting, not rarity. Color is the most important quality factor for topaz, and cut one of the most important factors in appearance. On a mystic stone the color is the coating, so judge how strong and even the rainbow looks as you tilt it. Its condition counts too, since the coating can easily be scratched. If a seller prices mystic topaz like a rare natural gem, ask why. If a scratched stone needs re-coating, ask a jeweler about the cost before you assume it can be done.
 
-We give no price figures here, since the mystic topaz listings we found in November 2026 had sold or closed.
+
 
 **Next Step.** Curious what plain topaz is like without the film? Meet the mineral on our [topaz page](/stones/topaz/).
 

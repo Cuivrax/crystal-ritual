@@ -102,8 +102,9 @@ Yes, as far as we could find. Sellers offer it as natural, and we found no repor
 - **Natural, untreated.** The material GIA pictured and sellers describe.
 - **Natural, treated.** None reported. Quartz in general can be dyed by heating it and quenching it in a dye bath, which leaves color in a web of fine cracks.
 - **Lab-grown.** None known under this name.
-- **Imitation.** We found no report of imitations sold as mango quartz.
 - **Trade names.** Mango quartz, halloysite quartz and corona quartz all name the same Colombian material.
+
+No gem reference we read reports an imitation version.
 
 ### Two Checks You Can Do at Home
 
@@ -143,7 +144,7 @@ Under the US Federal Trade Commission's Jewelry Guides, a seller should disclose
 
 ### Can Mango Quartz Go in Water or Sun?
 
-A quick wash, yes. A long soak, no, since our care data for quartz covers washing only. Sun is Unknown, so skip the sunny windowsill. Keep every stone out of water you drink, and check clear quartz in the [Care Checker](/tools/crystal-care-checker/) for the quartz side.
+A quick wash, yes. A long soak, no, since our Care Checker for quartz covers washing only. Sun is Unknown, so skip the sunny windowsill. Keep every stone out of water you drink, and check clear quartz in the [Care Checker](/tools/crystal-care-checker/) for the quartz side.
 
 ## Mango Quartz vs Look-Alikes
 

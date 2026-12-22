@@ -112,7 +112,7 @@ Some sturdy stones can take a quick rinse, but no stone needs to be inside the j
 
 This is the indirect method. The stone sits next to the jar, or on its lid, and never touches the water. It still shares the night and the ritual, and nothing can dissolve into what you drink.
 
-Some guides go one step closer and put the stone in a small sealed glass inside the jar. We will list the stones that suit that version once a reference source clears them for a long soak and our care data clears them for toxicity. So far the Care Checker clears a long soak for only three stones, black agate, flower agate and grape agate, and only through one dealer's care table for agate in general, which is not enough for anything you drink. So we list no stone for the sealed glass yet, and beside the jar is the version we suggest.
+Some guides go one step closer and put the stone in a small sealed glass inside the jar. No stone on this site is cleared for a long soak in water you drink, so the stone stays outside the jar. So far the Care Checker clears a long soak for only three stones, black agate, flower agate and grape agate, and only through one dealer's care table for agate in general, which is not enough for anything you drink. So we list no stone for the sealed glass yet, and beside the jar is the version we suggest.
 
 ### Never in Water You Drink
 
@@ -149,7 +149,7 @@ These are not dangerous to you. Water is dangerous to them.
 | Lapis lazuli | Slightly porous and often dyed |
 | Aqua aura and other coated quartz | The metal film is fragile. No soaking in liquid cleaners |
 
-<!-- PHOTO 2, beside the "Stones That Water Damages" table. Wikimedia Commons, "File Gypsum (selenite) (GeoDIL number - 632).jpg", by Darla Sondrol. Page https://commons.wikimedia.org/wiki/File:Gypsum_(selenite)_(GeoDIL_number_-_632).jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Gypsum_%28selenite%29_%28GeoDIL_number_-_632%29.jpg/1280px-Gypsum_%28selenite%29_%28GeoDIL_number_-_632%29.jpg (tracking parameters removed). License CC0. Source credit https://geodil.dperkins.org/h/632.html . Credit line "Photo by Darla Sondrol, CC0, via Wikimedia Commons". visual_check empty, check before use. Alt text "Clear selenite crystals, a form of gypsum that dissolves in water". -->
+<!-- PHOTO 2, beside the "Stones That Water Damages" table. Wikimedia Commons, "File Gypsum (selenite) (GeoDIL number - 632).jpg", by Darla Sondrol. Page https://commons.wikimedia.org/wiki/File:Gypsum_(selenite)_(GeoDIL_number_-_632).jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Gypsum_%28selenite%29_%28GeoDIL_number_-_632%29.jpg/1280px-Gypsum_%28selenite%29_%28GeoDIL_number_-_632%29.jpg (tracking parameters removed). License CC0. Source credit https://geodil.dperkins.org/h/632.html . Credit line "Photo by Darla Sondrol, CC0, via Wikimedia Commons". visual_check empty, check before use. Alt text "Clear selenite crystals, a form of gypsum that dissolves in water". visual_check ok. -->
 
 ### Stones Usually Fine to Rinse
 
@@ -197,7 +197,7 @@ The next new moon after this page went live falls on the evening of Tuesday, Dec
 - Hobart M. King, Geology.com, [pyrite](https://geology.com/minerals/pyrite.shtml), [galena](https://geology.com/minerals/galena.shtml), [malachite](https://geology.com/minerals/malachite.shtml), [quartz](https://geology.com/minerals/quartz.shtml), [turquoise](https://geology.com/minerals/turquoise.shtml), [lapis lazuli](https://geology.com/gemstones/lapis-lazuli/) and [realgar and orpiment](https://geology.com/minerals/realgar-orpiment.shtml)
 - Centers for Disease Control and Prevention, [How to Create an Emergency Water Supply](https://cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html), last reviewed June 27, 2025
 - Melis Yilmaz Balban and colleagues, "Brief structured respiration practices enhance mood and reduce physiological arousal," *Cell Reports Medicine* 4(1), 100895 (2023), [DOI 10.1016/j.xcrm.2022.100895](https://doi.org/10.1016/j.xcrm.2022.100895)
-- Care ratings from the Crystal & Ritual care data, built November 18, 2026, the same data as the [Care Checker](/tools/crystal-care-checker/)
+- Care ratings from the Crystal & Ritual care data, updated December 22, 2026, the same data as the [Care Checker](/tools/crystal-care-checker/)
 - George Frederick Kunz, *The Curious Lore of Precious Stones* (1913), pages 97 to 98 and 336 to 337, [Project Gutenberg 57978](https://www.gutenberg.org/ebooks/57978), and *The Magic of Jewels and Charms* (1915), pages 386 to 387, [Project Gutenberg 66583](https://www.gutenberg.org/ebooks/66583)
 - Moon phases from the US Naval Observatory phase lists for [2026](https://aa.usno.navy.mil/api/moon/phases/year?year=2026) and [2027](https://aa.usno.navy.mil/api/moon/phases/year?year=2027), traditional full moon names from the Old Farmer's Almanac, [Full Moon Names](https://www.almanac.com/full-moon-names), both read November 18, 2026
 - Modern moonlight and cleansing practices as described in popular crystal books and guides, rated on our five-facet scale, see [How We Rate](/sources/)

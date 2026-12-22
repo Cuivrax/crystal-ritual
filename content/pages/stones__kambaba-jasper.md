@@ -152,10 +152,10 @@ A few sites list skin conditions, fertility and pregnancy, and one shop guide ev
 Usually, yes. It is a real natural rock with a misleading name, and here is where it stands on our five labels.
 
 - **Natural, untreated.** The usual case. One bead seller lists its treatment as natural.
-- **Natural, treated.** Dyed. The same seller marks its dyed Kambaba strands in the product title, so dyed beads do exist. We found no reference source on how common they are.
-- **Lab-grown.** We found no reference source on lab-grown Kambaba.
-- **Imitation.** We found no reference source that documents glass or another material sold as Kambaba.
+- **Natural, treated.** Dyed. The same seller marks its dyed Kambaba strands in the product title, so dyed beads do exist.
 - **Trade name.** Kambaba jasper itself. The "stromatolite" and "fossil" labels are the misleading part, along with the "jasper." That bead seller still describes it as fossilized algae.
+
+No gem reference we read reports a lab-grown or imitation version.
 
 ### Kambaba Jasper, Malachite or Serpentine?
 

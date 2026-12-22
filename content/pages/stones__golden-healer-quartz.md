@@ -183,7 +183,7 @@ Repeat every few weeks on an open shelf.
 
 ### Can Golden Healer Quartz Go in Water?
 
-No rating exists yet, so the Care Checker shows Not Enough Data. Some guides cleanse golden healer under running water or charge it in sunlight for hours. With water, sun and salt all unrated, the gentle choice is dry, and sound or moonlight touches nothing. Check your piece in the [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data with the reason and the source.
+Some guides cleanse golden healer under running water or charge it in sunlight for hours. With water, sun and salt all unrated, the gentle choice is dry, and sound or moonlight touches nothing. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Golden Healer vs Look-Alikes
 
@@ -212,7 +212,7 @@ Rock crystal, the clear quartz under the gold, is common and has little intrinsi
 - George Frederick Kunz, *The Curious Lore of Precious Stones* (1913), pages 165, 223 and 347 to 348, [Project Gutenberg 57978](https://www.gutenberg.org/ebooks/57978)
 - Álex Escolà-Gascón and colleagues, "Placebo Effects in Alternative Medical Treatments for Anxiety, False Hope or Healing Potential?" *CNS Spectrums* 30(1), e70 (2025), [doi.org/10.1017/S1092852925100515](https://doi.org/10.1017/S1092852925100515)
 - 988 Suicide & Crisis Lifeline, [988lifeline.org](https://988lifeline.org/)
-- Care ratings from the Crystal & Ritual care data, built November 18, 2026
+- Care ratings from the Crystal & Ritual care data, updated December 22, 2026
 - Modern associations as described in popular crystal books and guides, rated on our five-facet scale, see [How We Rate](/sources/)
 
 Last reviewed November 2026.

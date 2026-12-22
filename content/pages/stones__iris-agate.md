@@ -119,7 +119,7 @@ Some links are marginal or contradictory. Zodiac signs vary from Taurus to Gemin
 
 ### The Desk Lamp Slice
 
-**Try This.** Stand a thin slice in a small holder in front of your desk lamp. When you switch the lamp on to start work, check that the rainbow shows, and name the one task you will finish before you look at messages. Guides say students and people who think for a living like to keep it close. The lamp is the cue, the task is the point. Use a lamp rather than a sunny window, since our care data has nothing on sunlight yet.
+**Try This.** Stand a thin slice in a small holder in front of your desk lamp. When you switch the lamp on to start work, check that the rainbow shows, and name the one task you will finish before you look at messages. Guides say students and people who think for a living like to keep it close. The lamp is the cue, the task is the point. Use a lamp rather than a sunny window.
 
 ### Before You Speak Up
 
@@ -164,14 +164,14 @@ Most of the care data for iris agate is still Unknown, so we stay gentle. Here i
 - **Scratches.** OK. Agate is hard, about 7, and tough enough for most jewelry.
 - **Chemicals.** Brief only. A geology blog advises handling it with care to avoid harsh chemicals and extreme conditions, without details.
 - **Toxicity.** OK to handle. Agate is rated low risk, and the silica hazard concerns dust from cutting and polishing.
-- **Water.** Unknown. We found no reference source on washing iris agate. A soft dry cloth is the gentle default. Chalcedony is relatively porous, which is why it takes dye so easily, one more reason not to soak a slice until a source says it is safe.
+- **Water.** Unknown. A soft dry cloth is the gentle default. Chalcedony is relatively porous, which is why it takes dye so easily, one more reason not to soak a slice until a source says it is safe.
 - **Sun.** Unknown.
 - **Heat.** Unknown.
 - **Salt.** Brief only. Agate is porous and absorbs liquids, so keep salt water contact brief.
 
 ### Can Iris Agate Go in Salt Water or the Sun?
 
-Not by our data, at least not yet. Some guides suggest washing iris agate in salt water or leaving it in direct sunlight for a few hours to "recharge" it. A French agate guide warns the opposite, that intense light can fade agate. With no reference source on either, our Care Checker shows Unknown for both, so we would skip salt and long sunbathing. Moonlight and sound, which other guides suggest, need neither. Check your own piece in the [Care Checker](/tools/crystal-care-checker/).
+Not by the gem references. Some guides suggest washing iris agate in salt water or leaving it in direct sunlight for a few hours to "recharge" it. A French agate guide warns the opposite, that intense light can fade agate. With no reference source on either, our Care Checker shows Unknown for both, so we would skip salt and long sunbathing. Moonlight and sound, which other guides suggest, need neither. Check your own piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Iris Agate vs Look-Alikes
 
@@ -187,7 +187,7 @@ Agate in general is modestly priced. Labor and artistry play a bigger role in pr
 
 For iris agate, the pattern that matters is the rainbow, and it only shows with light through the slice. So ask to see the rainbow before you pay a premium, ask whether the slice is dyed, since dyeing is common for agate and should be disclosed, and treat a locality on the tag as the seller's claim.
 
-We give no price figures here, since we found no current iris agate listing at the US crystal shops and gem dealers we checked in November 2026.
+
 
 **Next Step.** Curious how iris agate fits into the wider family of banded stones? Start with our [agate page](/stones/agate/).
 

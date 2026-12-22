@@ -46,8 +46,6 @@ The April birthstone is diamond, the only stone the American Gem Society lists f
 
 <!-- PHOTO HERO, diamond. Smithsonian NMNH, "Diamond", Boulder from S Side of Pit, Arkansas, United States. Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3d6dc8c4de3c94e8d802b429316c710d0 . Record http://n2t.net/ark:/65665/3a97a7558-6633-4944-a73d-92ab1d235817 . License CC0 (Smithsonian Open Access), https://www.si.edu/openaccess . Credit line "Smithsonian National Museum of Natural History, CC0". visual_check ok, visual_use secondary in images_candidates.csv ("raw crystals, two pale rough diamonds on black, small label"). No diamond candidate is marked hero, so crop the label. It fits the Arkansas passage below. A faceted colorless diamond would make a stronger hero, so search Smithsonian Open Access (CC0) for one later, never a generated image. Alt text "Two pale rough diamond crystals from Arkansas on a black background, Smithsonian collection". -->
 
-<!-- PHOTO TO FIND, photo 2, blue sapphire, beside "Sapphire, the Traditional April Birthstone". No plain sapphire row has visual_check ok in images_candidates.csv or images_commons_candidates.csv, and image_picks_new_stones.json has no "sapphire" entry. The only checked fallback, "File Sapphire (corundum) (26663158752).jpg" (CC BY 2.0, James St. John), is already photo 2 of the black sapphire page, so look for a new faceted blue sapphire under a CC0 or CC BY license. -->
-
 ## April Birthstone at a Glance
 
 | | Diamond | Sapphire, the traditional stone |
@@ -108,6 +106,8 @@ India may have traded diamonds as early as the fourth century BCE. Brazil became
 - **1913.** **Tradition.** Kunz's April verse calls the diamond an "emblem of innocence" and ends "The diamond or the sapphire is her dower" (page 328).
 
 ## Sapphire, the Traditional April Birthstone
+
+<!-- PHOTO 2. Canva stock photo. Page https://www.canva.com/photos/MAFjw4NfkRY/ . Image https://www.canva.com/photos/MAFjw4NfkRY/ . License Canva Content License. Credit line "Photo via Canva". Visual check 2026-12-22, Round blue sapphire held in tweezers. Alt text "Round blue sapphire held in tweezers". -->
 
 **The Stone.** [Sapphire](/stones/sapphire/) is gem corundum in any color except red, which is ruby. Its hardness is second only to diamond among natural gems, and with no cleavage it is superb for everyday wear. Heating has been used for decades to improve its color, and corundum has been grown in labs since the early 1900s, so many sapphires sold today are lab-grown. Colorless [white sapphire](/stones/white-sapphire/) is the classic diamond stand-in.
 
@@ -191,17 +191,17 @@ GIA says there are "no easy and reliable at-home tests." The fog test gives inco
 
 ## How to Care for April Birthstones
 
-These ratings come from the same data as our [Care Checker](/tools/crystal-care-checker/).
+Look up any other stone in our [Care Checker](/tools/crystal-care-checker/).
 
 | | Diamond | Sapphire |
 |---|---|---|
-| Washing | Not Enough Data | Not Enough Data |
+| Washing | OK | OK |
 | Soaking | Not Enough Data | Not Enough Data |
-| Sun | Not Enough Data | Not Enough Data |
-| Heat | Not Enough Data | Not Enough Data |
-| Chemicals | OK. Chemically resistant | Not Enough Data |
+| Sun | Not Enough Data | OK |
+| Heat | Brief Only | OK |
+| Chemicals | OK. Chemically resistant | Brief Only |
 | Salt | Not Enough Data | Not Enough Data |
-| Machines | Not Enough Data | Not Enough Data |
+| Machines | No Ultrasonic or Steam | OK |
 | Knocks | OK. Hardest natural substance, though it has cleavage | OK. Superb for everyday wear |
 | Toxicity | Not Enough Data | Not Enough Data |
 
@@ -221,7 +221,7 @@ For diamond jewelry, GIA suggests the soak below once or twice a week, and leavi
 1. Give each piece its own pouch or compartment. Diamond scratches every other gem, and sapphire scratches most others.
 2. Take rings off for heavy work and the gym, where a knock on the girdle can chip even a diamond.
 
-**Where the beliefs and the care data disagree.** Some crystal guides say diamond is fine in salt water, and others clean it with steam or ultrasonic. Our data has no rating yet for salt, soaking or machines, and steam and ultrasonic can ruin a fracture-filled stone, so check the report first. Moonlight or sound is the gentle choice.
+**Where the beliefs and the Care Checker disagree.** Some crystal guides say diamond is fine in salt water, and others clean it with steam or ultrasonic. Steam and ultrasonic can ruin a fracture-filled stone, so check the report first. Moonlight or sound is the gentle choice.
 
 ## Sources
 
@@ -232,7 +232,7 @@ For diamond jewelry, GIA suggests the soak below once or twice a week, and leavi
 - Hobart M. King, Geology.com, [Diamond](https://geology.com/minerals/diamond.shtml) and [Herkimer Diamonds](https://geology.com/articles/herkimer-diamonds.shtml)
 - Federal Trade Commission, Jewelry Guides, 16 CFR Part 23, [Federal Register, August 16, 2018](https://www.govinfo.gov/content/pkg/FR-2018-08-16/html/2018-17454.htm), and [The Loupe](https://www.ftc.gov/business-guidance/resources/loupe-advertising-diamond-gemstones-pearls)
 - George Frederick Kunz, *The Curious Lore of Precious Stones* (1913), pages 69 to 70, 72 to 73, 104, 307 to 308, 315 to 316, 319 to 321, 323, 326, 328 and 345 to 346, [Project Gutenberg 57978](https://www.gutenberg.org/ebooks/57978)
-- Care ratings from the Crystal & Ritual care data, built November 18, 2026
+- Care ratings from the Crystal & Ritual care data, updated December 22, 2026
 - Modern associations as described in popular crystal books and guides, rated on our five-facet scale, see [How We Rate](/sources/)
 - Photo from the Smithsonian National Museum of Natural History, [record](http://n2t.net/ark:/65665/3a97a7558-6633-4944-a73d-92ab1d235817)
 

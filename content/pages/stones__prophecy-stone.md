@@ -130,10 +130,10 @@ Chakra lists stretch beyond the usual seven. One seller assigns it to the earth 
 Here the question is less real or fake than which iron mineral and which desert.
 
 - **Natural, untreated.** The specimens sold are natural pseudomorphs, and no treatment is documented.
-- **Natural, treated.** None documented.
-- **Lab-grown.** None documented.
 - **Imitation.** No documented imitation. The risk is a different goethite pseudomorph under the same name, such as the brown cubes that replaced pyrite at Pelican Point, Utah, or in Morocco.
 - **Trade names.** Prophecy stone and Egyptian prophecy stone are trade names for goethite, often called limonite, after marcasite. Some crystal guides nickname [prehnite](/stones/prehnite/), a green mineral, the "stone of prophecy," and it is a different stone.
+
+No gem reference we read reports a treated or lab-grown version.
 
 ### Three Checks at Home, With Their Limits
 
@@ -145,7 +145,7 @@ Ask the seller two questions. Is this goethite or limonite after marcasite, and 
 
 ## How to Care for Prophecy Stone
 
-**Mineral Fact.** Goethite is brittle, with one perfect cleavage, at 5 to 5.5 on the Mohs scale. No care guide rates prophecy stones yet, so every field in our Care Checker reads Not Enough Data, and the choices below are the cautious ones.
+**Mineral Fact.** Goethite is brittle, with one perfect cleavage, at 5 to 5.5 on the Mohs scale. No care guide covers prophecy stones, so the choices below are the cautious ones.
 
 - **Water.** Not Enough Data. Keep it dry.
 - **Soaking.** Not Enough Data. Skip it.
@@ -166,7 +166,7 @@ Ask the seller two questions. Is this goethite or limonite after marcasite, and 
 
 ### Can Prophecy Stone Go in Water?
 
-Our care data has no rating yet, so the Care Checker shows Not Enough Data for water, soaking and salt. Keep it dry, the cautious choice. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
+Keep it dry. No gem reference covers water or salt for prophecy stone, and its iron oxides are a good reason to be careful. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Prophecy Stone vs Look-Alikes
 
@@ -176,7 +176,7 @@ Our care data has no rating yet, so the Care Checker shows Not Enough Data for w
 
 ## Price Guide
 
-This guide gives no dollar figures yet. Small pieces are sold singly, and larger specimens as individual collector pieces. What a collector looks for is a sharp, complete star or branch with no broken arms, since goethite is brittle, a stated locality, and a clear species label.
+Small pieces are sold singly, and larger specimens as individual collector pieces. What a collector looks for is a sharp, complete star or branch with no broken arms, since goethite is brittle, a stated locality, and a clear species label.
 
 **Next Step.** Looking for a stone to anchor a quiet minute at the end of the day? Compare the usual picks in [crystals for grounding](/crystals-for/grounding/).
 

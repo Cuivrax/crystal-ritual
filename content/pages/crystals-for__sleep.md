@@ -149,7 +149,7 @@ Nightmares that keep coming back, at any age, are worth a conversation with a do
 
 ### Howlite
 
-**Mineral Fact.** Howlite is a white borate mineral, often veined with dark threads that resemble the veining in turquoise, and it is frequently dyed blue to imitate turquoise. A blue howlite is a dyed howlite. **Modern Association.** Classic for sleep. Crystal guides call it a calming stone, and some believers place it under an insomniac's pillow. **Care.** It has a low hardness, so keep it away from keys and harder stones. It dissolves in dilute acids, dyed pieces should skip steam and harsh cleaners, and our care data has no water rating for it yet. More on [howlite](/stones/howlite/).
+**Mineral Fact.** Howlite is a white borate mineral, often veined with dark threads that resemble the veining in turquoise, and it is frequently dyed blue to imitate turquoise. A blue howlite is a dyed howlite. **Modern Association.** Classic for sleep. Crystal guides call it a calming stone, and some believers place it under an insomniac's pillow. **Care.** It has a low hardness, so keep it away from keys and harder stones. It dissolves in dilute acids, and dyed pieces should skip steam and harsh cleaners. Wipe it with a dry cloth. More on [howlite](/stones/howlite/).
 
 ### Charoite
 
@@ -159,7 +159,7 @@ Nightmares that keep coming back, at any age, are worth a conversation with a do
 
 ### Stilbite
 
-**Mineral Fact.** Stilbite is a zeolite mineral that grows in fan, wheat sheaf and bow-tie shaped bundles, and its name comes from the Greek for "to glitter", after its pearly luster. **Modern Association.** Classic for sleep. Shop guides say it encourages sweet dreams in the bedroom, and some people keep a cluster by the bed next to a dream journal. **Care.** It is brittle with perfect cleavage, so it can split along flat planes, and our care data rates heat and acids as ones to avoid. Treat it as a shelf piece. More on [stilbite](/stones/stilbite/).
+**Mineral Fact.** Stilbite is a zeolite mineral that grows in fan, wheat sheaf and bow-tie shaped bundles, and its name comes from the Greek for "to glitter", after its pearly luster. **Modern Association.** Classic for sleep. Shop guides say it encourages sweet dreams in the bedroom, and some people keep a cluster by the bed next to a dream journal. **Care.** It is brittle with perfect cleavage, so it can split along flat planes, and our Care Checker rates heat and acids as ones to avoid. Treat it as a shelf piece. More on [stilbite](/stones/stilbite/).
 
 <!-- PHOTO 3, in the Stilbite card. Wikimedia Commons, "File Cavansite sur stilbite (Poonah, Maharashtra - India) 3.jpg", by Parent Géry. Page https://commons.wikimedia.org/wiki/File:Cavansite_sur_stilbite_(Poonah,_Maharashtra_-_India)_3.jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Cavansite_sur_stilbite_%28Poonah%2C_Maharashtra_-_India%29_3.jpg/1280px-Cavansite_sur_stilbite_%28Poonah%2C_Maharashtra_-_India%29_3.jpg (tracking parameters removed). License CC BY-SA 3.0. Credit line "Photo Parent Géry, CC BY-SA 3.0, via Wikimedia Commons". Checked as hero in image_picks_new_stones.json ("clear stilbite crystal bundle with cavansite, sharp macro"). Alt text "Bundle of pale stilbite crystals with small blue cavansite crystals, from Maharashtra, India". The blue mineral is cavansite, so the caption must not call the blue part stilbite. -->
 

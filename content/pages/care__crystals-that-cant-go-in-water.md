@@ -109,7 +109,7 @@ Every rating on this page comes from the same care data as our [Care Checker](/t
 | Black agate, flower agate, grape agate | OK | OK |
 | Selenite, celestite, turquoise, lapis lazuli | Brief Only | Brief Only |
 | Fluorite, opal, halite, angelite, marcasite | Avoid | Avoid |
-| Black tourmaline, labradorite, malachite, pyrite | Not Enough Data | Not Enough Data |
+| Labradorite, malachite, pyrite | Not Enough Data | Not Enough Data |
 | Any stone, in water you drink | No | No |
 
 ## Crystals That Can't Go in Water
@@ -181,7 +181,7 @@ Water does damage in five different ways, and knowing which one applies tells yo
 
 **They soak it up.** Turquoise is porous and absorbs liquids that can damage it or change its color. Opal already holds water in its structure, 3% to 21% of it, and hydrophane opal takes in more. In Ethiopian hydrophane opal that can end in a crack.
 
-**They react with it.** Marcasite reacts with moisture and releases sulfuric acid, and realgar can give off toxic fumes. Magnetite can rust. Pyrite has no care rating in our data yet, but it oxidizes when exposed to air and moisture and produces acids, which is why rock used for concrete must be free of it, and it tarnishes easily.
+**They react with it.** Marcasite reacts with moisture and releases sulfuric acid, and realgar can give off toxic fumes. Magnetite can rust. Pyrite oxidizes when exposed to air and moisture and produces acids, which is why rock used for concrete must be free of it, and it tarnishes easily.
 
 **The surface is not the stone.** Dyes, wax and metal films sit in or on the surface. Lapis lazuli is often dyed and waxed, gypsum takes dyes and coatings very easily, and some dyed agate bleeds in water. Not sure if yours is dyed? The [Label Decoder](/tools/crystal-label-decoder/) lists the questions to ask the seller.
 
@@ -189,7 +189,7 @@ Water does damage in five different ways, and knowing which one applies tells yo
 
 ## Why People Put Healing Crystals in Water
 
-**Modern Association.** Holding a stone under running water is one of the most common ways modern crystal guides suggest to cleanse it, next to moonlight, smoke and sound. Some guides go further. One crystal blog tells readers to drop citrine into a water bottle for energy, and a German stone encyclopedia marks citrine as suitable for direct contact with water. Those are beliefs about energy. They say nothing about what water does to the stone, and on that question the care data wins every time.
+**Modern Association.** Holding a stone under running water is one of the most common ways modern crystal guides suggest to cleanse it, next to moonlight, smoke and sound. Some guides go further. One crystal blog tells readers to drop citrine into a water bottle for energy, and a German stone encyclopedia marks citrine as suitable for direct contact with water. Those are beliefs about energy. They say nothing about what water does to the stone, and that is the question that counts.
 
 **Tradition.** Swallowing stones is far older than water bottles. George Frederick Kunz records the old belief that powdered malachite, dissolved in milk and drunk as a potion, would cure colic, and he adds that "if not very carefully used, the effect would have been anything but favorable." The physician De Boot was told that six grains of it worked as a purgative and, Kunz notes, never ventured to test it (*The Magic of Jewels and Charms*, 1915, pages 150 to 151). Malachite is a copper mineral, and it heads our list of stones to keep out of drinking water.
 
@@ -238,7 +238,7 @@ Prefer to keep a stone dry? Moonlight, sound, smoke, a selenite plate and brown 
 
 ## Stones with No Water Rating Yet
 
-Black tourmaline, labradorite, tiger's eye, carnelian, smoky quartz, howlite, lepidolite, malachite and pyrite have no sourced water rating yet, so the Care Checker shows Not Enough Data for them. That does not mean water will ruin them. It means no reference we trust has said, and until one does, a dry method is the gentle choice.
+Labradorite, tiger's eye, carnelian, smoky quartz, howlite, lepidolite, malachite and pyrite are the open cases. No gem reference we trust gives a clear answer on water for them. That does not mean water will ruin them, only that a dry method is the gentle choice.
 
 The same goes for any stone you cannot name. If a gift or a market find has no label, treat it as Not Enough Data, keep it dry and keep it out of anything you drink. For the full method by method picture, including sun and salt, see [how to cleanse crystals without damaging them](/care/how-to-cleanse-crystals/).
 
@@ -252,7 +252,7 @@ The same goes for any stone you cannot name. If a gift or a market find has no l
 - Rocktumbler.com, [dyed gemstones](https://rocktumbler.com/blog/dyed-gemstones)
 - George Frederick Kunz, *The Magic of Jewels and Charms* (1915), pages 150 to 151, [Project Gutenberg 66583](https://www.gutenberg.org/ebooks/66583)
 - Modern cleansing practices as described in popular crystal books and guides, rated on our five-facet scale, see [How We Rate](/sources/)
-- Care ratings from the Crystal & Ritual care data, built November 18, 2026, the same data as the [Care Checker](/tools/crystal-care-checker/)
+- Care ratings from the Crystal & Ritual care data, updated December 22, 2026, the same data as the [Care Checker](/tools/crystal-care-checker/)
 
 Last reviewed November 2026.
 

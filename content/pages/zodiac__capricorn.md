@@ -153,22 +153,22 @@ One possible thread, and it is our reading rather than a documented link, is tha
 
 ## Caring for Capricorn Stones
 
-These ratings come from our care data, the same data as the [Care Checker](/tools/crystal-care-checker/), which shows the reason and the source for each one.
+The [Care Checker](/tools/crystal-care-checker/) gives the reason and the source behind each rating.
 
 | Stone | Water | Sun | Heat | Worth Knowing |
 |---|---|---|---|---|
 | Smoky quartz | Unknown | Avoid | Avoid | UV light and heat can fade it |
 | Jet | Unknown | Unknown | Avoid | Burns like coal. Toxicity Avoid, hazard listed as organic material |
-| Black tourmaline | Unknown | Unknown | Unknown | Suits everyday jewelry |
+| Black tourmaline | OK | OK | Keep Away From Heat | Suits everyday jewelry |
 | Tourmalinated quartz | Unknown | Unknown | Unknown | Quartz is inert with most chemicals |
 | Onyx | OK | Unknown | Avoid | Heat can erase its bands, per dealers |
 | Malachite | Unknown | OK | Avoid | Avoid acids. Never in water you drink |
-| Garnet | Unknown | Unknown | Unknown | No care data yet |
+| Garnet | OK | OK | Unknown | No steam cleaning. Fair to good toughness |
 | Turquoise | Brief only | Brief only | Avoid | Porous, absorbs liquids |
-| Tanzanite | OK | Unknown | Unknown | Cleavage makes daily wear risky |
-| Zircon | OK | Avoid | Unknown | Blue zircon can turn brown under tanning beds or nail lamps |
+| Tanzanite | OK | OK | Keep Away From Heat | Cleavage makes daily wear risky |
+| Zircon | OK | Avoid | Keep Away From Heat | Blue zircon can turn brown under tanning beds or nail lamps |
 
-A few notes behind the table. Our care data marks smoky quartz Keep Out of Sun because UV light can fade it, and Keep Away From Heat because heating lightens the color. Very dark stones are sometimes heated on purpose. Jet is marked Handle With Care for toxicity because the International Gem Society's toxicity table rates it high risk with the hazard listed as organic material. Turquoise is porous, so liquids and cleaning products can damage or recolor it.
+A few notes behind the table. Our Care Checker marks smoky quartz Keep Out of Sun because UV light can fade it, and Keep Away From Heat because heating lightens the color. Very dark stones are sometimes heated on purpose. Jet is marked Handle With Care for toxicity because the International Gem Society's toxicity table rates it high risk with the hazard listed as organic material. Turquoise is porous, so liquids and cleaning products can damage or recolor it.
 
 **Next Step.** Born on January 20 or later? Your sign has moved on to [Aquarius](/zodiac/aquarius/). Compare every sign on the [zodiac stones chart](/zodiac/).
 

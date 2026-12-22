@@ -62,17 +62,21 @@ Garnet and ruby can both be deep red, but they are different minerals. Ruby is r
 | Birthstone | January | July |
 | Anniversary | 2nd | 15th and 40th |
 | Price | Dark red garnet is affordable | A few hundred to thousands of dollars per carat |
-| Our care rating | Not enough data yet | Not enough data yet |
+| Everyday cleaning | Warm, soapy water. No steam | Warm, soapy water. A damp cloth if dyed or filled |
 
 ## What Each Stone Really Is
 
 ### Ruby, the Red Corundum
+
+<!-- PHOTO 2. Canva stock photo. Page https://www.canva.com/photos/MADPsCruVI8/ . Image https://www.canva.com/photos/MADPsCruVI8/ . License Canva Content License. Credit line "Photo via Canva". Visual check 2026-12-22, Faceted rubies in several cuts on white. Alt text "Faceted rubies in several cuts on white". -->
 
 **Mineral Fact.** Ruby is the most valuable variety of corundum, the red one. Gem corundum in every other color is sapphire. A trace of chromium makes it red, and red fluorescence makes fine ruby seem to glow in sunlight. Where ruby ends and pink sapphire begins is not agreed. Myanmar's Mogok valley was the main source for centuries.
 
 Ruby also has a history of being something else. Many famous historic "rubies" turned out to be red spinels, the Black Prince's Ruby in the British crown jewels among them.
 
 ### Garnet, the Red Family
+
+<!-- PHOTO 3. Canva stock photo. Page https://www.canva.com/photos/MADJoiOs57w/ . Image https://www.canva.com/photos/MADJoiOs57w/ . License Canva Content License. Credit line "Photo via Canva". Visual check 2026-12-22, Rough red garnet crystal. Alt text "Rough red garnet crystal". -->
 
 **Mineral Fact.** Garnet is not one mineral. It is a set of closely related minerals forming a group, with gems in almost every color. The red ones include pyrope, almandine and blends of the two, such as the purplish rhodolite. Garnets are never found pure, and the purest pyrope on record was about 83 percent pyrope. Most garnet forms where shale is metamorphosed at converging plate boundaries.
 
@@ -97,9 +101,11 @@ The refractive index alone will not settle it, since garnet's wide range, 1.714 
 ### Home Clues and Their Limits
 
 1. **Tone.** A very dark red leans toward garnet, chrome pyrope especially. Tone alone proves nothing.
-2. **A UV flashlight.** Rubies fluoresce red under long and shortwave ultraviolet light, and Myanmar stones can glow strongly, but Thai stones generally lack the glow. Reference data lists no luminescence for pyrope or almandine garnet. So a red glow fits ruby, and no glow proves nothing, since an iron-rich ruby can stay dark too. A glow will not tell a natural ruby from a lab-made one either. Flame fusion rubies fluoresce more strongly than natural ones, but the difference is only a clue. Only a gem lab settles it. Never look into a UV light or shine one into anyone's eyes, since shortwave UV can damage the eyes.
+2. **A UV flashlight.** A red glow fits ruby, since red garnet shows none. No glow proves nothing, because iron-rich rubies stay dark too.
 3. **No scratch test.** The hardness gap, 9 against 6.5 to 7.5, is real, but scratching a gem damages it and settles less than a lab can.
 4. **A lab report for anything costly.** Modern lab-made rubies can have natural-looking color and inclusions that challenge even trained professionals.
+
+The UV light has a second limit. Myanmar rubies can glow strongly while Thai stones generally do not, and lab-made flame fusion rubies glow more than natural ones, so the light never tells natural from lab-made. Never look into a UV light or shine one into anyone's eyes, since shortwave UV can damage them.
 
 ### Three Questions for the Seller
 
@@ -122,7 +128,7 @@ Garnet's stories are earthier. The word carbuncle, used for certain fine garnets
 - **For a birthday.** Garnet is the January birthstone and ruby the July one on the modern list of the American Gem Society. See our [January birthstone guide](/birthstones/january/) and [July birthstone guide](/birthstones/july/).
 - **For an anniversary.** Garnet marks the 2nd, ruby the 15th and the 40th.
 - **For a budget.** Garnet includes affordable dark red varieties, while rare greens such as tsavorite and demantoid cost more. Ruby runs from a few hundred to thousands of dollars per carat, and in 2015 a 25.59-carat ruby ring sold for $1,266,901 per carat, a record for a colored gemstone at auction.
-- **For daily wear.** Ruby rates 9 on the Mohs scale and garnet 6.5 to 7.5, so ruby resists scratches better. Our care data has no water, sun or salt rating for either stone yet, so check the [Care Checker](/tools/crystal-care-checker/) before any cleansing ritual.
+- **For daily wear.** Ruby rates 9 on the Mohs scale and garnet 6.5 to 7.5, so ruby resists scratches better. Both take warm, soapy water and daylight well, by GIA's care advice. Skip steam for garnet, and give a dyed or glass-filled ruby a damp cloth only. The [Care Checker](/tools/crystal-care-checker/) has the details.
 - **For color.** Ruby is always red. Garnet comes in nearly every color, so a garnet lover has room to roam.
 
 **Try This.** Giving one as a gift? Tuck in a card with the stone's real name and one line of its story, "the glowing coal" for a garnet, "king of precious stones" for a ruby. More on each in our [garnet](/stones/garnet/) and [ruby](/stones/ruby/) pages.

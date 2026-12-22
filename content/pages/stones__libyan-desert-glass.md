@@ -185,7 +185,7 @@ A gem lab can settle it, from refractive index and density or, as GIA did for a 
 **Mineral Fact.** At 5 to 6.5 on the Mohs scale, tektites scratch easily, since household dust has a hardness of 7. Rings need protective settings and only occasional wear, while pendants and earrings should present no problems.
 
 - **Water.** Brief only. Clean tektite jewelry with a soft brush, mild detergent and warm water. Keep any soak brief.
-- **Sun.** Unknown. No reference source covers it yet.
+- **Sun.** Unknown.
 - **Heat.** Avoid. In the heating test the IGS describes, tektites do not froth like obsidian, but they "invariably shatter within a few hours" from thermal stress.
 - **Chemicals.** Unknown.
 - **Salt.** Unknown.
@@ -197,7 +197,7 @@ A gem lab can settle it, from refractive index and density or, as GIA did for a 
 
 A quick wash, yes. A soak, only a brief one. The care advice for tektites covers washing only, so our Care Checker rates water and soaking as Brief only.
 
-Sun is a harder case for a stone linked to the sun. Sellers tie it to solar gods, yet no reference source covers how sunlight affects it, so our care data rates sun as Not Enough Data. Skip the sunny windowsill, and keep it away from hot surfaces, since our care data marks it Keep Away From Heat. Check your piece in the [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data with the reason and the source.
+Sun is a harder case for a stone linked to the sun. Sellers tie it to solar gods, yet no reference source covers how sunlight affects it, so nobody can promise it is safe. Skip the sunny windowsill, and keep it away from hot surfaces, since our Care Checker marks it Keep Away From Heat. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Libyan Desert Glass vs Look-Alikes
 

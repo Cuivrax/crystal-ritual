@@ -109,10 +109,10 @@ Some sellers go much further, listing PMS, menopause symptoms, night sweats, fer
 We use the same five labels on every stone.
 
 - **Natural, untreated.** A concretion or a menilite nodule as it was found, perhaps cleaned.
-- **Natural, treated.** We found no reference source on treatments for goddess stones.
-- **Lab-grown.** None documented.
 - **Imitation.** No documented imitation. A carved figure sold under the same name is a different thing from a natural lump, so ask.
 - **Trade name.** Goddess stone, fairy stone and menalite are trade names. Menilite is a real opal name.
+
+No gem reference we read reports a treated or lab-grown version.
 
 Three questions to ask the seller.
 
@@ -143,7 +143,7 @@ Once every few months is plenty for a shelf stone. Our [Care Checker](/tools/cry
 
 ## Price Guide
 
-No reference source prices goddess stones, so we give no figures. Since the name sells a shape, two answers change what you are paying for, the material (a calcium carbonate concretion or menilite opal) and whether the shape is natural or carved. Ask both before paying extra for the shape, and get the seller's answers on the receipt.
+No reference source prices goddess stones. Since the name sells a shape, two answers change what you are paying for, the material (a calcium carbonate concretion or menilite opal) and whether the shape is natural or carved. Ask both before paying extra for the shape, and get the seller's answers on the receipt.
 
 **Next Step.** Looking at stones linked to fertility? Read [crystals for fertility](/crystals-for/fertility/), which also covers what actually helps.
 

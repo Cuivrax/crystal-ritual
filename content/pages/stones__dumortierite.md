@@ -164,9 +164,10 @@ We use the same five labels on every stone.
 
 - **Natural, untreated.** The usual case. Dumortierite gemstones are natural and not treated or enhanced, and dumortierite quartz is not known for any treatments.
 - **Natural, treated.** We found no reference source describing dyed dumortierite. The treated stone you may meet instead is dyed blue quartzite, which is what the Jaipur lab first suspected in the 2013 case before the stone proved to be natural dumortierite quartz rock.
-- **Lab-grown.** We found no reference source describing lab-grown dumortierite.
 - **Imitation.** Dumortierite is more often the stand-in than the stone being copied. Dumortierite quartz is a hardy substitute for softer stones like lapis lazuli and sodalite, and the 2013 case shows it presented as sapphire.
 - **Trade names.** "Bahia Blue Quartz" and "Blue Moon Quartz" are listed as synonyms for dumortierite quartz, though one gem dealer points out that "blue moon quartz" and "blue denim stone" are not official names.
+
+No gem reference we read reports a lab-grown version.
 
 Three checks you can do at home, with their limits.
 
@@ -182,7 +183,7 @@ Raman analysis settled both cases, in 2013 and in 2015. Ask the seller whether t
 
 - **Water and cleaning.** OK. Warm soapy water and a soft cloth, rinsed thoroughly.
 - **Soaking.** Brief only. The advice covers washing, not long soaks.
-- **Sun.** Unknown. No reference source covers it yet.
+- **Sun.** Unknown.
 - **Heat.** Avoid. Keep it away from extreme heat.
 - **Chemicals.** Avoid. Harsh chemicals might harm the color.
 - **Salt.** Unknown.
@@ -191,7 +192,7 @@ Raman analysis settled both cases, in 2013 and in 2015. Ask the seller whether t
 
 ### Can Dumortierite Go in Water or Sun?
 
-A wash, yes. A long soak, keep it brief. Crystal guides split on this, with one allowing a quick lukewarm rinse with mild soap and another warning against prolonged water, and our care data sits in between. Some guides also recharge it in morning sun or on a moonlit windowsill. Sun is Unknown in our care data, and a windowsill catches the morning sun too, so bring the stone in at dawn and skip long sun sessions. Check your piece in the [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data with the reason and the source.
+A wash, yes. A long soak, keep it brief. Crystal guides split on this, with one allowing a quick lukewarm rinse with mild soap and another warning against prolonged water, and our Care Checker sits in between. Some guides also recharge it in morning sun or on a moonlit windowsill. Sun is Unknown, and a windowsill catches the morning sun too, so bring the stone in at dawn and skip long sun sessions. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Dumortierite vs Look-Alikes
 

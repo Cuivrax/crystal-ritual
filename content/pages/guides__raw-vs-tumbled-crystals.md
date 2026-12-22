@@ -179,7 +179,7 @@ A tumbler also rounds off points and edges for good, so if a raw crystal has fac
 - 988 Suicide & Crisis Lifeline, [988lifeline.org](https://988lifeline.org/)
 - Retail prices from US-dollar listings at online crystal shops, read November 2026
 - Modern associations as described in popular crystal books and guides, rated on our five-facet scale, see [How We Rate](/sources/)
-- Care ratings from the Crystal & Ritual care data, built November 18, 2026, the same data as the [Care Checker](/tools/crystal-care-checker/)
+- Care ratings from the Crystal & Ritual care data, updated December 22, 2026, the same data as the [Care Checker](/tools/crystal-care-checker/)
 
 Last reviewed November 2026.
 

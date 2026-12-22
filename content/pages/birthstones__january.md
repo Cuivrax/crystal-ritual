@@ -166,16 +166,16 @@ Our [Care Checker](/tools/crystal-care-checker/) rates garnets by variety, becau
 
 | Variety | Washing | Sun | Heat | Knocks |
 |---|---|---|---|---|
-| Garnet, general entry | Unknown | Unknown | Unknown | Unknown |
-| Rhodolite | OK | Unknown | Avoid. Inclusions may burst | OK |
+| Garnet, general entry | OK | OK | Unknown | Unknown |
+| Rhodolite | OK | OK | Avoid. Inclusions may burst | OK |
 | Spessartine | OK | OK. Garnets are stable to light | Brief only. No steam | Brief only |
 | Grossular | Brief only | Unknown | Avoid. Some heat sensitivity | Brief only. Hardness varies |
 | Hessonite | Unknown | Unknown | Brief only | Brief only. Below 7 |
 | Tsavorite | OK | Unknown | Brief only | Unknown |
 
-The general garnet entry still reads Unknown, so check your variety. Small inclusions in rhodolite may burst under extreme heat or ultrasound, so hand washing is the safe default for any garnet you love.
+Small inclusions in rhodolite may burst under extreme heat or ultrasound, so hand washing is the safe default for any garnet you love.
 
-**Where the beliefs and the care data disagree.** Several crystal guides suggest a short spell of sun to recharge garnet. GIA's garnet guidance says garnets are stable to light, which is why our spessartine entry rates sun OK, but the other entries are still Unknown, so keep sun sessions short until your variety has a rating. No source in our data covers salt for garnet yet, so leave salt bowls out.
+**Where the beliefs and the Care Checker disagree.** Several crystal guides suggest a short spell of sun to recharge garnet. GIA's garnet guidance says garnets are stable to light, which is why our spessartine entry rates sun OK, but the other entries are still Unknown, so keep sun sessions short until your variety has a rating. No gem reference covers salt for garnet yet, so leave salt bowls out.
 
 ## Sources
 

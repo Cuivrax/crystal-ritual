@@ -175,11 +175,11 @@ Three questions for the seller. Is this calcite, fluorite, aventurine or marble?
 
 ### Can Green Calcite Go in Water?
 
-Not for a soak. Our Care Checker shows Not Enough Data for water and soaking, and guides disagree, one saying never to expose it to water, another allowing a very quick rinse in cool plain water. A damp cloth fits our data. A bowl, a bath, moon water or the garden soil does not, and calcite never goes in water you drink. See [moon water without ruining your stones](/rituals/moon-water/).
+Not for a soak. Guides disagree on water, one saying never to expose it to water, another allowing a very quick rinse in cool plain water. A damp cloth fits the care rating. A bowl, a bath, moon water or the garden soil does not, and calcite never goes in water you drink. See [moon water without ruining your stones](/rituals/moon-water/).
 
 ### Can Green Calcite Go in the Sun?
 
-Our data cannot say yet. One French shop suggests an hour or two of gentle morning sun, and the same shop warns that long exposure can affect the stone's clarity. Until our care data covers it, display it away from a sunny window.
+No gem reference says. One French shop suggests an hour or two of gentle morning sun, and the same shop warns that long exposure can affect the stone's clarity. The careful choice is to display it away from a sunny window.
 
 ### How to Store & Cleanse It
 
@@ -202,7 +202,7 @@ Give each piece its own cloth pouch, and keep it out of a cold car in winter. Fo
 
 ## Price Guide
 
-This guide gives no dollar figures yet. Calcite is common, so the material has little intrinsic value. Well-formed crystals and good color raise a specimen's price, and internal fractures and chips make it less desirable. A faceted green calcite is priced mostly for the cutter's labor, and a "jade" carving that turns out to be dyed marble should be priced as marble.
+Calcite is common, so the material has little intrinsic value. Well-formed crystals and good color raise a specimen's price, and internal fractures and chips make it less desirable. A faceted green calcite is priced mostly for the cutter's labor, and a "jade" carving that turns out to be dyed marble should be priced as marble.
 
 **Next Step.** Choosing a stone for a tense season? Compare the usual picks in [crystals for anxiety](/crystals-for/anxiety/).
 

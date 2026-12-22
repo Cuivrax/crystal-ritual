@@ -7,16 +7,20 @@ import Body from '../Body.astro';
 import AuthorBox from '../AuthorBox.astro';
 import Sources from '../Sources.astro';
 import { childrenOf } from '../../lib/site.mjs';
-import { hubCard, HUB_TOOL } from '../../lib/hub-cards.mjs';
+import { hubCard, HUB_TOOL, inHubOrder } from '../../lib/hub-cards.mjs';
 import { breadcrumbsFor, ogImageFrom, citationsFor, shortName } from '../../lib/page-meta.mjs';
 const { page, doc, site } = Astro.props;
 const crumbs = breadcrumbsFor(page, site);
 const hasAtlas = doc.slots.includes('atlas');
-const children = hasAtlas ? [] : childrenOf(site, page.url);
+const children = hasAtlas ? [] : inHubOrder(childrenOf(site, page.url));
+// The side by side pages answer the same question as the real or fake guides.
+if (page.url === '/real-or-fake/') children.push(...site.pages.filter((p) => p.type === 'compare'));
 // Picture cards when every child has its set, the plain text cards otherwise.
 const pics = [];
 for (const c of children) pics.push(await hubCard(c, shortName(c)));
-const visual = children.length > 0 && pics.every(Boolean);
+// A page without a picture set still gets its card, with its words only.
+const visual = children.length > 0 && pics.filter(Boolean).length >= children.length - 1 && pics.some(Boolean);
+pics.forEach((p, i) => { if (visual && !p) pics[i] = { url: children[i].url, label: shortName(children[i]), tone: 'gray', pics: [], line: children[i].data.description.split(/[.,]/)[0], chip: null }; });
 const tool = HUB_TOOL[page.url] && site.isBuilt(HUB_TOOL[page.url].href) ? HUB_TOOL[page.url] : null;
 ---
 <Base page={page} title={page.data.title} description={page.data.description} url={page.url} image={ogImageFrom(doc.heroHtml)} breadcrumbs={crumbs} citations={citationsFor(page)}>

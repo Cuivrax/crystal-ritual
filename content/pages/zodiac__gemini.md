@@ -156,18 +156,18 @@ One possible thread, and it is our reading rather than a documented link, is tha
 
 ## Caring for Gemini Stones
 
-These ratings come from our care data, the same data as the [Care Checker](/tools/crystal-care-checker/), which shows the reason and the source for each one.
+The [Care Checker](/tools/crystal-care-checker/) gives the reason and the source behind each rating.
 
 | Stone | Water | Sun | Heat | Worth Knowing |
 |---|---|---|---|---|
-| Agate | Not Enough Data | Not Enough Data | Not Enough Data | Durable and tough enough for most jewelry |
+| Agate | OK | Not Enough Data | Brief Only | Durable and tough enough for most jewelry |
 | Blue lace agate | OK | Not Enough Data | Not Enough Data | Dealers say to avoid harsh cleaning chemicals |
 | Celestite | Brief Only | Keep Out of Sun | Keep Away From Heat | Very soft. Slightly soluble in water, per a dealer guide |
 | Citrine | OK | Brief Only | Keep Away From Heat | Heat-treated stones may fade when heated |
 | Alexandrite | OK | Not Enough Data | Keep Away From Heat | Sensitive to knocks and extreme heat |
-| Emerald | Brief Only | Not Enough Data | Keep Away From Heat | Steam can remove fracture fillings. Fragile despite its hardness |
-| Pearl | Not Enough Data | Not Enough Data | Not Enough Data | Very soft. Avoid acids, even vinegar |
-| Moonstone | OK | Not Enough Data | Not Enough Data | Two cleavages, so it can break on a sharp knock |
+| Emerald | Brief Only | Brief Only | Keep Away From Heat | Steam can remove fracture fillings. Fragile despite its hardness |
+| Pearl | Brief Only | Brief Only | Keep Away From Heat | Very soft. Avoid acids, even vinegar |
+| Moonstone | OK | OK | Keep Away From Heat | Two cleavages, so it can break on a sharp knock |
 
 A few notes behind the table. Celestite is sensitive to both light and heat, so a shady shelf suits it. Some citrine can fade with prolonged exposure to intense light. Pearl is mostly calcium carbonate, which acids dissolve.
 

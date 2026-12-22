@@ -201,9 +201,9 @@ Our handling rule for any High-risk stone is short. Look more than you touch. If
 
 ### Can Adamite Go in Water?
 
-Only for a brief, gentle rinse, and never in any water you drink, bathe in or put out for a pet. Guides split between rinsing it under running water and avoiding water entirely. Our care data rates water as Brief only because the matrix crumbles, and the arsenic rules out crystal water, elixirs, baths and moon water jars completely.
+Only for a brief, gentle rinse, and never in any water you drink, bathe in or put out for a pet. Guides split between rinsing it under running water and avoiding water entirely. Our Care Checker rates water as Brief only because the matrix crumbles, and the arsenic rules out crystal water, elixirs, baths and moon water jars completely.
 
-Cleansing ideas that need no contact, like a sound bowl or moonlight on the closed box, avoid the problem. See [crystals that can't go in water](/care/crystals-that-cant-go-in-water/) for the full list, and check your piece in the [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data with the reason and the source.
+Cleansing ideas that need no contact, like a sound bowl or moonlight on the closed box, avoid the problem. See [crystals that can't go in water](/care/crystals-that-cant-go-in-water/) for the full list, and check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Adamite vs Look-Alikes
 
@@ -214,7 +214,7 @@ Cleansing ideas that need no contact, like a sound bowl or moonlight on the clos
 
 ## Price Guide
 
-Adamite sells mostly as mineral specimens, and faceted stones are small collector pieces. We found no current US listing for adamite with a clear price and size, so this guide gives no figures. These are the things to compare.
+Adamite sells mostly as mineral specimens, and faceted stones are small collector pieces. These are the things to compare.
 
 - **Form.** A crystal specimen on matrix and a faceted stone are different purchases, and adamite turns up far more often as a specimen than in jewelry.
 - **Clarity and size.** Green material is usually not clean and yields only small faceted gems of about 1 to 3 carats, and violet crystals noted up to 1 cm long would give stones of about 1 to 2 carats.

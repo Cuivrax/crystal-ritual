@@ -180,7 +180,7 @@ Check any stone in the [Care Checker](/tools/crystal-care-checker/), and see [cr
 
 ## Price Guide
 
-What is hackmanite worth? It ranges from inexpensive rough to collector gems, and gem references give no current price figures, so this guide gives none. These are the things to compare.
+What is hackmanite worth? It ranges from inexpensive rough to collector gems, and gem references give no current price figures. These are the things to compare.
 
 - **The color change.** Ask to see it. A stone that barely reacts is, in practice, sodalite.
 - **Transparency.** A GIA study singled out gem-quality stones from Myanmar and Afghanistan, some unusually transparent.

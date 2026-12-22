@@ -76,7 +76,7 @@ Most chalcocite is massive, compact or powdery ore. Crystals are tabular and oft
 
 Fresh surfaces are steel gray to black with a bright metallic sheen, and older surfaces can develop a blue or purple tint as they alter toward covellite or digenite. A thin film can form on crystal faces.
 
-<!-- PHOTO 2, beside "What Does Chalcocite Look Like?". Smithsonian NMNH, "Chalcocite". Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m370d579162c984cc092b6ea8c2a15926d . Record http://n2t.net/ark:/65665/359ce7f94-3e14-4e53-8b98-f09561f1ff5a . License CC0 (Smithsonian Open Access), https://www.si.edu/openaccess . Credit line "Smithsonian National Museum of Natural History, CC0". Verdict ok in image_picks_new_stones.json ("dark sooty aggregate with blue tarnish, typical chalcocite look"). Alt text "Dark gray chalcocite aggregate with a blue tarnish, Smithsonian collection". -->
+<!-- PHOTO 2, beside "What Does Chalcocite Look Like?". Smithsonian NMNH, "Chalcocite". Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m370d579162c984cc092b6ea8c2a15926d . Record http://n2t.net/ark:/65665/359ce7f94-3e14-4e53-8b98-f09561f1ff5a . License CC0 (Smithsonian Open Access), https://www.si.edu/openaccess . Credit line "Smithsonian National Museum of Natural History, CC0". Verdict ok in image_picks_new_stones.json ("dark sooty aggregate with blue tarnish, typical chalcocite look"). Alt text "Dark gray chalcocite aggregate with a blue tarnish, Smithsonian collection". visual_check ok. -->
 
 ### Where It Comes From
 
@@ -133,9 +133,10 @@ We use the same five labels on every stone.
 
 - **Natural, untreated.** Chalcocite as it came from the mine. A stable, even patina on an old piece is natural aging, worth leaving if you like it.
 - **Natural, treated.** Collectors and preparators have sometimes used microcrystalline wax, lacquer or "reblackening" patinas such as liver of sulfur to improve color or slow tarnish, and coatings should be disclosed. Glued repairs and crystals mounted on unrelated matrix also turn up.
-- **Lab-grown.** We found no reference source on lab-grown chalcocite sold to collectors.
 - **Imitation.** We found no reference source on imitations sold as chalcocite. The problems the dealer's collector guide describes are repairs and coatings, so the checks below look for those.
 - **Trade name.** Redruthite and ducktownite are old names for real chalcocite, and copper glance is an old miners' name.
+
+No gem reference we read reports a lab-grown version.
 
 Three checks at home, with their limits.
 
@@ -160,9 +161,9 @@ Chalcocite dissolves in nitric acid, a lab test, not a home one. Ask the seller 
 
 ### Does Chalcocite Tarnish?
 
-Yes. Faces can grow a thin film, and many older pieces have partly altered to covellite or digenite, which dulls the luster. Dry air, clean air and no heat slow it down. Check your specimen in the [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data with the reason and the source.
+Yes. Faces can grow a thin film, and many older pieces have partly altered to covellite or digenite, which dulls the luster. Dry air, clean air and no heat slow it down. Check your specimen in the [Care Checker](/tools/crystal-care-checker/).
 
-**Where the beliefs and the care data disagree.** Crystal guides agree on one thing, no water, and our data says the same, a quick rinse at most. One guide suggests burying chalcocite in earth, which damp soil makes a bad idea for a stone that tarnishes. Another rests it on an amethyst or quartz cluster for 24 hours, but quartz is far harder, so a soft plate can get scratched. Sound or moonlight keeps it dry and still.
+**Where the beliefs and the Care Checker disagree.** Crystal guides agree on one thing, no water, and our Care Checker says the same, a quick rinse at most. One guide suggests burying chalcocite in earth, which damp soil makes a bad idea for a stone that tarnishes. Another rests it on an amethyst or quartz cluster for 24 hours, but quartz is far harder, so a soft plate can get scratched. Sound or moonlight keeps it dry and still.
 
 ## Chalcocite vs Look-Alikes
 

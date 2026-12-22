@@ -141,14 +141,14 @@ Friendship runs through the old Aquarius garnet like a thread. The zodiac verse 
 
 ## Caring for Aquarius Stones
 
-These ratings come from our care data, the same data as the [Care Checker](/tools/crystal-care-checker/), which shows the reason and the source for each one.
+The [Care Checker](/tools/crystal-care-checker/) gives the reason and the source behind each rating.
 
 | Stone | Water | Sun | Heat | Worth Knowing |
 |---|---|---|---|---|
 | Angelite | Avoid | Unknown | Unknown | Very soft. Dealers advise no solvents, abrasives or ultrasonic cleaners |
-| Aquamarine | OK | Unknown | Unknown | Resists scratching well but is brittle |
+| Aquamarine | OK | OK | Keep Away From Heat | Resists scratching well but is brittle |
 | Blue tiger's eye | OK | Brief only | Unknown | Dealers say long sun exposure can degrade it |
-| Garnet | Unknown | Unknown | Unknown | No care data yet |
+| Garnet | OK | OK | Unknown | No steam cleaning. Fair to good toughness |
 | Amethyst | OK | Brief only | Avoid | Some amethyst fades in prolonged intense light |
 | Celestite | Brief only | Avoid | Avoid | Slightly soluble in water, per a dealer guide |
 | Turquoise | Brief only | Brief only | Avoid | Porous, absorbs liquids |

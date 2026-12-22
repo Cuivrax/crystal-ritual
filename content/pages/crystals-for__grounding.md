@@ -110,7 +110,7 @@ In crystal practice, grounding means feeling rooted, calm and present in your bo
 
 **Classic.** [Apache tears](/stones/apache-tears/) are small obsidian nodules, about one inch or less, from volcanic areas of the southwestern United States. Behind the name is a Native American legend in which the tears of Apache families, mourning warriors who rode off a cliff during an 1870 battle with the US Cavalry, turned to stone. Their size makes them natural pocket stones for the touch step above.
 
-**Care.** Our care data does not cover Apache tears yet. They are hard to polish because the glass chips and bruises easily.
+**Care.** A soft, dry cloth is the gentle way to clean it. They are hard to polish because the glass chips and bruises easily.
 
 ### 3. Petrified Wood
 
@@ -118,7 +118,7 @@ In crystal practice, grounding means feeling rooted, calm and present in your bo
 
 No visible rings? The woody structure is preserved in many cases and can be seen with a microscope, so a piece without obvious rings is not automatically fake.
 
-**Care.** Our care data does not cover petrified wood yet.
+**Care.** A soft, dry cloth is the gentle way to clean it.
 
 ### 4. Hematite
 
@@ -132,13 +132,13 @@ Bracelet pulling in pins and paper clips? Magnetic "hematite" is usually hematin
 
 **Classic.** [Smoky quartz](/stones/smoky-quartz/) is quartz turned brown by natural radiation acting on traces of aluminum. It is the national gem of Scotland, where it is called cairngorm, and since 1985 the state gem of New Hampshire. One crystal seller lists it with black tourmaline and hematite as a grounding partner for moldavite (see below), and a small point on a desk is the usual placement.
 
-**Care.** Heat lightens its color. Sunlight is often blamed for fading too, and our care data rates sun as one to avoid, so a shaded desk beats a sunny windowsill.
+**Care.** Heat lightens its color. Sunlight is often blamed for fading too, and our Care Checker rates sun as one to avoid, so a shaded desk beats a sunny windowsill.
 
 ### 6. Leopardskin Jasper
 
 **Classic.** Despite the name, [leopardskin jasper](/stones/leopardskin-jasper/) is silicified rhyolite, a volcanic rock, according to one collector site, and its spots are spheres that grew outward from a crystal seed. It has no old lore, and one crystal shop says it is seen first and foremost as a grounding stone. Its busy pattern gives your eyes somewhere to rest during the seeing step.
 
-**Care.** Our care data does not cover leopardskin jasper yet.
+**Care.** A soft, dry cloth is the gentle way to clean it.
 
 ### 7. Mahogany Obsidian
 
@@ -150,7 +150,7 @@ Bracelet pulling in pins and paper clips? Magnetic "hematite" is usually hematin
 
 **Classic.** [Aragonite](/stones/aragonite/) is a calcium carbonate mineral, a sister form of calcite. Kunz describes ancient Mexicans carving figures, ornaments and beads from "Mexican onyx," an aragonite stalagmite (1913, page 251), and one large crystal encyclopedia credits the crystal author Melody with tying aragonite to patience and calm under stress.
 
-**Care.** It is too soft (Mohs 3.5 to 4) to wear safely in jewelry, and our care data rates acids and salt water as ones to avoid. Clean it with a soft brush and warm water and skip salt cleansing entirely.
+**Care.** It is too soft (Mohs 3.5 to 4) to wear safely in jewelry, and our Care Checker rates acids and salt water as ones to avoid. Clean it with a soft brush and warm water and skip salt cleansing entirely.
 
 ## What Is a Grounding Stone for Moldavite?
 

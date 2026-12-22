@@ -73,7 +73,7 @@ Agate, jasper, carnelian, chrysoprase and onyx are chalcedonies too. In the gem 
 
 ### What Gives Blue Chalcedony Its Color?
 
-Chalcedony colors come from metallic impurities, such as iron, nickel, copper and titanium, present as the stone crystallizes, and unstained material is often grayish blue. In the related chrysocolla-in-chalcedony, a 2020 lab report traces the greenish blue to micro-inclusions of chrysocolla, a color rooted in copper. We found no reference source that pins the soft blue of ordinary blue chalcedony on one element.
+Chalcedony colors come from metallic impurities, such as iron, nickel, copper and titanium, present as the stone crystallizes, and unstained material is often grayish blue. In the related chrysocolla-in-chalcedony, a 2020 lab report traces the greenish blue to micro-inclusions of chrysocolla, a color rooted in copper.
 
 ### Where It Comes From
 
@@ -151,7 +151,7 @@ We use the same five labels on every stone. Blue chalcedony is often untreated, 
 
 - **Natural, untreated.** A Taipei gem lab operator writing in *Gems & Gemology* in 2015 says blue chalcedony is seldom treated.
 - **Natural, treated.** Dyeing is an ancient and common way to enhance chalcedony, because the stone is relatively porous. It is usually stable and should be disclosed. Fillings happen too, usually to repair or hide cavities or fractures, as in a carving partly filled with epoxy resin. Some chalcedony is coated, all over or only under a cabochon.
-- **Lab-grown.** Labs grow synthetic quartz, colorless crystal by the ton for electronics, though it is seldom cut as a gem. We found no reference source on lab-grown blue chalcedony sold in the US.
+- **Lab-grown.** Labs grow synthetic quartz, colorless crystal by the ton for electronics, though it is seldom cut as a gem.
 - **Imitation.** Blue opal is the imitation most likely to fool buyers at first glance, and dyed quartzite and dyed chalcedony are also common.
 - **Trade names.** Holly Blue, African Blue, Mohave and Mt. Airy are place names. "Taiwanese blue sapphire" is blue chalcedony, not sapphire.
 
@@ -181,7 +181,7 @@ Three questions to ask the seller. Is the color natural or dyed? Is anything fil
 
 ### Can Blue Chalcedony Go in Water or the Sun?
 
-A wash, yes. Keep soaks brief, and skip them for a stone you suspect is dyed. Sun is Unknown in our Care Checker. One dealer tells of a customer's dyed fuchsia chalcedony that faded dramatically after a day in the sun, reason enough to keep any piece off a sunny sill. If you leave it out under the moon, as guides like to, bring it in before the morning sun reaches it.
+A wash, yes. Keep soaks brief, and skip them for a stone you suspect is dyed. Sun is Unknown. One dealer tells of a customer's dyed fuchsia chalcedony that faded dramatically after a day in the sun, reason enough to keep any piece off a sunny sill. If you leave it out under the moon, as guides like to, bring it in before the morning sun reaches it.
 
 ## Blue Chalcedony vs Look-Alikes
 

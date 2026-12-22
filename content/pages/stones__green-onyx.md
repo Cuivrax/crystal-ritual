@@ -153,11 +153,12 @@ Some guides go much further and list green onyx benefits for blood flow, bones, 
 
 We use the same five labels on every stone. Green onyx is mostly a question of which label applies, not of real versus fake.
 
-- **Natural, untreated.** Natural green chalcedony exists, and two natural-color kinds carry names of their own, chrysoprase, colored by nickel, and Aquaprase, the trade name of a bluish green chalcedony from Africa colored by chromium and nickel, a material reported in Winter 2015. We found no reference source describing undyed green chalcedony sold as green onyx.
+- **Natural, untreated.** Natural green chalcedony exists, and two natural-color kinds carry names of their own, chrysoprase, colored by nickel, and Aquaprase, the trade name of a bluish green chalcedony from Africa colored by chromium and nickel, a material reported in Winter 2015.
 - **Natural, treated.** The usual green onyx. Chalcedony or agate dyed green. Chalcedony may also be bleached before dyeing, heated to even out color, or coated all over or only on the back of a cabochon.
-- **Lab-grown.** We found no reference source describing lab-grown chalcedony sold as green onyx.
 - **Imitation.** Onyx marble sold as plain "onyx" is the common one, a calcite standing in for quartz. In Winter 2014, GIA's journal also reported dyed green marble, with calcite as the main mineral, presented as fine jadeite.
 - **Trade names.** Green onyx itself, plus Mexican onyx, limestone onyx and onyx marble, all names for banded travertine.
+
+No gem reference we read reports a lab-grown version.
 
 Three checks you can do at home, with their limits.
 
@@ -198,7 +199,7 @@ Two different stones share the name, so they get two care plans. Our care rating
 
 ### Can Green Onyx Go in Water?
 
-Green onyx jewelry can be washed in warm, soapy water, as long as you keep it brief. An onyx marble vase is calcite, and our care data rates water as Brief only because long exposure can slowly dissolve it, so a soft, barely damp cloth is the cautious choice. Neither kind belongs in drinking water, and no stone in our data is cleared for water you drink. Check your piece in the [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data with the reason and the source.
+Green onyx jewelry can be washed in warm, soapy water, as long as you keep it brief. An onyx marble vase is calcite, and our Care Checker rates water as Brief only because long exposure can slowly dissolve it, so a soft, barely damp cloth is the cautious choice. Neither kind belongs in drinking water, and no stone in our Care Checker is cleared for water you drink. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Green Onyx vs Look-Alikes
 
@@ -209,7 +210,7 @@ Green onyx jewelry can be washed in warm, soapy water, as long as you keep it br
 
 ## Price Guide
 
-Green onyx is an inexpensive material. Chalcedony is not a very expensive gemstone, though intricately carved pieces can cost more for the skilled work, and Mexican onyx carvings are attractive and affordable. We found no current US listing for green onyx with a clear price and size, so this guide gives no figures. These are the things to compare.
+Green onyx is an inexpensive material. Chalcedony is not a very expensive gemstone, though intricately carved pieces can cost more for the skilled work, and Mexican onyx carvings are attractive and affordable. These are the things to compare.
 
 - **Color and translucency.** Strong color saturation and high translucence are the general high value points for all chalcedonies.
 - **Cutting.** Chalcedony is usually cut as cabochons or carved, and for agate and carnelian the value depends more on the beauty of the cutting than on the material itself.

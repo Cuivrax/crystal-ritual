@@ -69,9 +69,9 @@ We use the same five labels on every stone.
 
 - **Natural, untreated.** Possible, if the seller can name the rock and where it was mined.
 - **Natural, treated.** Dyeing is common and stable in jasper, and heating, which changes its color, is common, stable and undetectable.
-- **Lab-grown.** None documented.
-- **Imitation.** None documented, though with no standard material, a mislabeled stone is the likelier problem.
 - **Trade name.** Unicorn jasper and unicorn stone are both trade names.
+
+No gem reference we read reports a lab-grown or imitation version. With no standard material behind the name, a mislabeled stone is the likelier problem.
 
 Three checks you can do at home, with their limits.
 

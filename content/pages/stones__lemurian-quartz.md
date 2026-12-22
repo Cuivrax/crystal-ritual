@@ -155,7 +155,7 @@ There is no recognized test, so these checks tell you what you have, not whether
 
 ## How to Care for Lemurian Quartz
 
-**Mineral Fact.** Quartz rates 7, has no cleavage and is chemically inert in contact with most substances. Our care data for this trade name is mostly Not Enough Data, so the notes below are the cautious choice, not a rating.
+**Mineral Fact.** Quartz rates 7, has no cleavage and is chemically inert in contact with most substances. This is a trade name for quartz, so the notes below follow quartz and stay on the careful side.
 
 - **Chemicals.** OK. Quartz in general resists most chemicals.
 - **Water and soaking.** Not Enough Data. A quick rinse, never a long soak.
@@ -186,7 +186,7 @@ Cleansing is a belief, not a mineral process. Sellers suggest moonlight, sound o
 
 ### Is Lemurian Quartz Worth Paying More For?
 
-Only if the story matters to you. The dealer notes that crystals sold as Lemurian command considerably higher prices than comparable clear quartz, though no mineral property sets them apart, and advises caution about paying inflated prices for specimens that may be indistinguishable from much cheaper quartz. This guide gives no figures. Judge a crystal as you would any quartz point, and treat a polished Lemurian ball as plain quartz.
+Only if the story matters to you. The dealer notes that crystals sold as Lemurian command considerably higher prices than comparable clear quartz, though no mineral property sets them apart, and advises caution about paying inflated prices for specimens that may be indistinguishable from much cheaper quartz. Judge a crystal as you would any quartz point, and treat a polished Lemurian ball as plain quartz.
 
 **Next Step.** Curious how the other quartz trade names work? Start with [clear quartz](/stones/clear-quartz/) and the [Label Decoder](/tools/crystal-label-decoder/).
 

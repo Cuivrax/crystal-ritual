@@ -56,10 +56,10 @@ Purple sapphire is the purple variety of corundum, the same mineral as ruby and 
 | Main sources | Madagascar, Tanzania, Sri Lanka and Myanmar, plus Montana in the US |
 | Common treatments | Heating and lattice diffusion |
 | Water | OK for washing, keep soaks brief |
-| Sun | Unknown |
-| Heat | Unknown |
+| Sun | OK |
+| Heat | OK |
 | Salt | Unknown |
-| Chemicals | Unknown |
+| Chemicals | Brief Only |
 | Toxic to handle | No known risk (sapphire in general) |
 | Common fakes | Lab-grown sold as natural, amethyst sold as sapphire, glass, cubic zirconia |
 | Price range | Set by color, saturation, size and treatment (see Price Guide) |
@@ -182,7 +182,7 @@ Four questions to ask the seller. Natural or lab-grown? Heated, diffused or fill
 
 ### Can Purple Sapphire Go in Water?
 
-For a wash, yes. A long soak is rated Brief only because no care source covers soaking, and an oiled or filled stone is the last one you want sitting in water. Keep every stone out of drinking water. Check your piece in the [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data with the reason and the source.
+For a wash, yes. A long soak is rated Brief only because no care source covers soaking, and an oiled or filled stone is the last one you want sitting in water. Keep every stone out of drinking water. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Purple Sapphire vs Look-Alikes
 

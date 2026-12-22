@@ -62,7 +62,7 @@ London blue topaz is the trade name for the darkest common shade of treated blue
 | Water | OK for washing, keep soaks brief |
 | Sun | OK |
 | Heat | Avoid |
-| Chemicals | Unknown |
+| Chemicals | OK |
 | Salt | Unknown |
 | Toxic or radioactive | No known risk once released for sale |
 | Price range | Among the least expensive gems, about $10 to $30 per carat retail |
@@ -168,7 +168,7 @@ We use the same five labels on every stone.
 - **Natural, untreated.** Natural blue topaz exists but is extremely rare and usually pale. A deep London blue is not what nature usually makes.
 - **Natural, treated.** This is London blue, natural topaz irradiated and heated.
 - **Lab-grown.** Topaz has been synthesized in labs but is not usually commercially available.
-- **Imitation.** Dark blue treated topaz is sometimes sold as aquamarine. We found no reference source naming the imitations most often sold as London blue topaz. In general, colored cubic zirconia makes good imitations of darker blue gems, and synthetic spinel can mimic many natural gems.
+- **Imitation.** Dark blue treated topaz is sometimes sold as aquamarine. In general, colored cubic zirconia makes good imitations of darker blue gems, and synthetic spinel can mimic many natural gems.
 - **Trade name.** London Blue, along with Swiss Blue and Sky Blue.
 
 ### Is London Blue Topaz Natural?
@@ -195,8 +195,8 @@ Three questions to ask the seller. Is it topaz, and was the color produced by ir
 - **Ultrasonic and steam.** Avoid. Topaz can split, and liquid-filled inclusions can make a gem fracture when heated.
 - **Heat.** Avoid. Keep it away from heat, and tell your jeweler it is topaz before any repair.
 - **Sun.** OK. GIA says the blue color of irradiated and heated topaz is stable to light.
-- **Chemicals.** Unknown. We found no reference source on chemicals and London blue. One jeweler suggests keeping it away from makeup and harsh chemicals.
-- **Salt.** Unknown. We found no reference source on salt yet.
+- **Chemicals.** OK. GIA says chemicals affect topaz only very slightly. One jeweler suggests keeping it away from makeup and harsh chemicals.
+- **Salt.** Unknown.
 - **Storage.** Keep it apart from harder gems and away from knocks. No source gives storage advice for London blue itself.
 - **Toxicity.** OK to wear and handle. Topaz has no known toxicity risk, and the NRC knows of no harm from wearing irradiated gems.
 
@@ -206,7 +206,7 @@ Our Care Checker rates sun OK for London blue, based on what reference sources s
 
 ### Can London Blue Topaz Get Wet?
 
-For a wash, yes. One jeweler's blog suggests holding the stone under running water for at least 45 minutes to "cleanse" it. Our care data covers washing, not long soaks, so keep it to a quick rinse. Check your own piece in the [Care Checker](/tools/crystal-care-checker/).
+For a wash, yes. One jeweler's blog suggests holding the stone under running water for at least 45 minutes to "cleanse" it. Our Care Checker covers washing, not long soaks, so keep it to a quick rinse. Check your own piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## London Blue Topaz vs Look-Alikes
 

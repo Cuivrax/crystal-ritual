@@ -57,10 +57,6 @@ The August birthstones are peridot, spinel and sardonyx, the three stones the Am
 
 <!-- PHOTO TO FIND, hero, peridot. No peridot row in images_candidates.csv, no peridot entry in image_picks_new_stones.json, and the peridot rows in images_commons_candidates.csv all have visual_check empty. Candidates to check first, "File Peridot (GeoDIL number - 1027).jpg" (CC0, Darla Sondrol), https://commons.wikimedia.org/wiki/File:Peridot_(GeoDIL_number_-_1027).jpg , "File Peridot crystal (51742300233).jpg" (CC BY 2.0, Steve Jurvetson, credit required, described as peridot from Pakistan), https://commons.wikimedia.org/wiki/File:Peridot_crystal_(51742300233).jpg , and "File Peridot olivine on basalt.JPG" (CC BY-SA 4.0, Pyrope, San Carlos, Arizona), https://commons.wikimedia.org/wiki/File:Peridot_olivine_on_basalt.JPG . "File Peridot Doubling.jpg" (CC BY-SA 4.0, GlobalGemology), https://commons.wikimedia.org/wiki/File:Peridot_Doubling.jpg , would illustrate the doubling check under "Real or Fake Peridot". Skip the rows that show the town of Peridot, Arizona (panoramio landscapes, the post office). Log file, license and credit after the visual check. -->
 
-<!-- PHOTO 2, spinel, beside "Spinel, the Newest August Birthstone". Smithsonian NMNH, "Spinel", Tajikistan. Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3ae2b5cc6b9a84dd8864971f28e1cd2cd . Record http://n2t.net/ark:/65665/371f9d7de-cc3e-478e-96db-5ddb07c985cd . License CC0 (Smithsonian Open Access), https://www.si.edu/openaccess . Credit line "Smithsonian National Museum of Natural History, CC0". images_candidates.csv, visual_check ok, visual_use hero ("faceted pink-red oval gem on light fabric"). Tajikistan fits the balas ruby story told beside it. Alt text "Faceted pink-red oval spinel from Tajikistan, Smithsonian collection". -->
-
-<!-- PHOTO TO FIND, photo 3, sardonyx. No sardonyx row in images_candidates.csv or image_picks_new_stones.json, and the Commons rows have visual_check empty except one marked doubt. Candidates to check first, "File Ring with cameo of an unknown woman Cameo, Italian, 1580-1620 CE, Sardonyx set in gold , Fitzwilliam Museum, Cambridge.jpg" (CC BY-SA 4.0, SpeakingArch, credit required), https://commons.wikimedia.org/wiki/File:Ring_with_cameo_of_an_unknown_woman_Cameo,_Italian,_1580-1620_CE,_Sardonyx_set_in_gold_,_Fitzwilliam_Museum,_Cambridge.jpg , which fits the cameo story, and "File Antique Sardonyx Vase Met DP886897.jpg" (CC0), https://commons.wikimedia.org/wiki/File:Antique_Sardonyx_Vase_Met_DP886897.jpg . Skip the Lennon guitar and the E. T. Parris painting. -->
-
 ## August Birthstones at a Glance
 
 | | Peridot | Spinel | Sardonyx |
@@ -119,6 +115,8 @@ The Red Sea island of Zabargad is the oldest recorded source, lost for centuries
 
 ## Spinel, the Newest August Birthstone
 
+<!-- PHOTO 2, spinel, beside "Spinel, the Newest August Birthstone". Smithsonian NMNH, "Spinel", Tajikistan. Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3ae2b5cc6b9a84dd8864971f28e1cd2cd . Record http://n2t.net/ark:/65665/371f9d7de-cc3e-478e-96db-5ddb07c985cd . License CC0 (Smithsonian Open Access), https://www.si.edu/openaccess . Credit line "Smithsonian National Museum of Natural History, CC0". images_candidates.csv, visual_check ok, visual_use hero ("faceted pink-red oval gem on light fabric"). Tajikistan fits the balas ruby story told beside it. Alt text "Faceted pink-red oval spinel from Tajikistan, Smithsonian collection". -->
+
 **The Stone.** [Spinel](/stones/spinel/) is magnesium aluminum oxide, MgAl₂O₄, rated 7.5 to 8 on the Mohs scale with no cleavage. Its name comes from the Latin spina, thorn, for the shape of its crystals. Chromium makes it red and pink, iron gives most blues, and cobalt the most vivid blue. Major sources include Tajikistan, Myanmar, Sri Lanka, Vietnam, Tanzania and Pakistan. Natural spinel on the market is almost all untreated.
 
 **The Story.** Spinel is the great impostor of the crown jewels.
@@ -129,6 +127,8 @@ The Red Sea island of Zabargad is the oldest recorded source, lost for centuries
 - **1783.** The mineralogist Jean Baptiste Louis Romé de l'Isle identified spinel as a different mineral from ruby, though Geology.com dates the moment European scientists and gem dealers learned the difference to the mid-1800s. Many famous "rubies" had been spinels all along.
 
 ## Sardonyx, the Original August Birthstone
+
+<!-- PHOTO 3. Wikimedia Commons. Page https://commons.wikimedia.org/wiki/File:Pendant_with_cameo_of_a_woman,_Fitzwilliam_Museum,_Cambridge_,Italian,_c.l580,_the_mount_c._1600_Sardonyx_set_in_gold,_enamelled_and_hung_with_pearls.jpg . Image https://commons.wikimedia.org/wiki/File:Pendant_with_cameo_of_a_woman,_Fitzwilliam_Museum,_Cambridge_,Italian,_c.l580,_the_mount_c._1600_Sardonyx_set_in_gold,_enamelled_and_hung_with_pearls.jpg . License CC BY-SA 4.0. Credit line "Photo by SpeakingArch, CC BY-SA 4.0, via Wikimedia Commons". Visual check 2026-12-22, Sardonyx cameo of a woman in a gold mount with pearls, Italian, about 1580. Alt text "Sardonyx cameo of a woman in a gold mount with pearls, Italian, about 1580". -->
 
 **The Stone.** [Sardonyx](/stones/sardonyx/) joins two kinds of chalcedony, a quartz made of microscopic crystals. Bands of brownish red to brown or dark orange sard alternate with white or black onyx. It rates 6.5 to 7 on the Mohs scale. India is known for sardonyx with good contrast, and it also comes from Brazil, Uruguay, Germany, Madagascar and the United States. Like other chalcedony, it is commonly dyed.
 
@@ -205,21 +205,21 @@ Dye is the question that matters, since chalcedony is commonly dyed, so ask whet
 
 ## How to Care for August Birthstones
 
-These ratings come from the same data as our [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data.
+Look up any other stone in our [Care Checker](/tools/crystal-care-checker/).
 
 | | Peridot | Spinel | Sardonyx |
 |---|---|---|---|
-| Washing | OK. Soft brush, mild detergent, warm water | Not Enough Data | OK. Warm soapy water, soft brush |
+| Washing | OK. Soft brush, mild detergent, warm water | OK | OK. Warm soapy water, soft brush |
 | Soaking | Brief Only | Not Enough Data | Brief Only |
-| Sun and UV | Not Enough Data | Not Enough Data | Not Enough Data |
-| Heat | Keep Away From Heat. Thermal shock, no steam | Not Enough Data | Not Enough Data |
-| Chemicals | No Chemicals. Sensitive to acids, even in sweat | Not Enough Data | No Chemicals. No bleach or harsh detergents |
+| Sun and UV | Not Enough Data | OK | Not Enough Data |
+| Heat | Keep Away From Heat. Thermal shock, no steam | Keep Away From Heat | Not Enough Data |
+| Chemicals | No Chemicals. Sensitive to acids, even in sweat | OK | No Chemicals. No bleach or harsh detergents |
 | Salt | Not Enough Data | Not Enough Data | Not Enough Data |
-| Cleaning | OK. No ultrasonic or steam | Not Enough Data | OK. Warm soapy water, soft brush |
+| Cleaning | OK. No ultrasonic or steam | OK | OK. Warm soapy water, soft brush |
 | Knocks and scratches | Brief Only. Dust can scratch it | OK. Excellent scratch resistance | OK. Harder stones can scratch it |
 | Toxicity | Not Enough Data | Not Enough Data | Not Enough Data |
 
-Our data has little on spinel yet, so here is GIA's advice. Its August page calls spinel stable to light and chemicals, says warm soapy water is always safe, and warns that ultrasonic and steam cleaners can be a problem for stones with fractures and that high heat can fade some colors. The cautious choice is soap, water and a soft brush.
+GIA keeps its advice for spinel simple. Its August page calls spinel stable to light and chemicals, says warm soapy water is always safe, and warns that ultrasonic and steam cleaners can be a problem for stones with fractures and that high heat can fade some colors. The cautious choice is soap, water and a soft brush.
 
 ### How to Clean a Peridot Ring at Home
 
@@ -243,7 +243,7 @@ Clean either one with warm water, mild soap and a soft brush, then dry it. Keep 
 2. **Keep peridot covered.** Household dust is hard enough to scratch it.
 3. **Keep all three away from heat,** such as a sunny dresser or a car in summer.
 
-**Where the beliefs and the care data disagree.** Several crystal guides cleanse spinel and peridot under running water or in sunlight, and one seller suggests soaking sardonyx in kosher salt. Our data allows peridot and sardonyx a rinse but only a brief soak, has no rating yet for spinel in water or for any of the three in sun or salt, and marks peridot Keep Away From Heat. So skip long soaks, the salt bowl and the sunny sill, and use moonlight indoors if you like the ritual.
+**Where the beliefs and the Care Checker disagree.** Several crystal guides cleanse spinel and peridot under running water or in sunlight, and one seller suggests soaking sardonyx in kosher salt. Our Care Checker allows peridot and sardonyx a rinse but only a brief soak, lets spinel take warm, soapy water, and marks peridot Keep Away From Heat. So skip long soaks, the salt bowl and the sunny sill, and use moonlight indoors if you like the ritual.
 
 ## Small August Rituals
 

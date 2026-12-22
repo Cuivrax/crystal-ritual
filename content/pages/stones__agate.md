@@ -160,9 +160,9 @@ We use the same five labels on every stone. Agate is easy to find real and hard 
 
 - **Natural, untreated.** Usually soft grays, browns and whites, the unimpressive colors most agate has.
 - **Natural, treated.** Dyeing is ancient, common, usually stable, and should be disclosed. Heating is used too, and much material sold as carnelian is plainer agate heated or stained.
-- **Lab-grown.** We found no reference source on lab-grown agate sold in the US, and in 2001 the Penn State mineralogist Peter Heaney said no one had ever made an agate.
-- **Imitation.** We found no reference source describing glass, resin or other materials sold as agate in the US.
 - **Trade names.** "Agatized wood" is chalcedony, and moss "agates" lack true bands. Stretched names, not fakes.
+
+No gem reference we read reports a lab-grown or imitation version.
 
 ### Is Bright Blue, Pink or Purple Agate Dyed?
 
@@ -189,7 +189,7 @@ Ask the seller whether the color was dyed or heated, and where the stone was fou
 
 ### Can You Cleanse Agate with Water, Sun or Salt?
 
-A wash, yes. A soak or salt, only briefly. Sun, not by our data yet. Many guides rinse agate under running water, one French guide soaks it in lightly salted water, and some set it in the sun. Our Care Checker rates washing OK, following the International Gem Society's advice for chalcedony, rates soaks and salt Brief only because chalcedony is porous, and rates sun Unknown. Keep salt contact short and skip long hours on a sunny sill, especially with dyed pieces, which one shop guide warns can fade. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
+A wash, yes. A soak or salt, only briefly. Sun, better not. Many guides rinse agate under running water, one French guide soaks it in lightly salted water, and some set it in the sun. Our Care Checker rates washing OK, following the International Gem Society's advice for chalcedony, rates soaks and salt Brief only because chalcedony is porous, and rates sun Unknown. Keep salt contact short and skip long hours on a sunny sill, especially with dyed pieces, which one shop guide warns can fade. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Agate vs Look-Alikes
 

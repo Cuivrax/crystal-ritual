@@ -193,7 +193,7 @@ No gem reference gives a rule for dendritic agate. Our [Care Checker](/tools/cry
 
 ## Price Guide
 
-We found no current US listings with clear, comparable prices for dendritic agate, so this guide gives no figures. For agate in general, the International Gem Society says value is generally quite modest and depends on these things.
+For agate in general, the International Gem Society says value is generally quite modest and depends on these things.
 
 - **Pattern.** Larger agates with distinctive, fine or landscape-like patterns command premium prices. For dendritic agate, crisp, well-placed branches on a clean ground are the pattern to look for.
 - **Fashioning.** Labor and artistry count for more than the raw material.

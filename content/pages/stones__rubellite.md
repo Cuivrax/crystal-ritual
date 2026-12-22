@@ -202,7 +202,7 @@ Yes, for washing. Our [Care Checker](/tools/crystal-care-checker/) rates water O
 
 ## Price Guide
 
-We found no current US listings with clear, comparable prices for rubellite, so this guide gives no figures. These are the things GIA and the International Gem Society say to compare.
+These are the things GIA and the International Gem Society say to compare.
 
 - **Color.** For pink and red tourmaline, color is the dominant value factor. The best reds and pinks approach the range of ruby and pink sapphire. African stones with brown tinges rarely match the red of older Brazilian gems.
 - **Clarity.** Dealers usually tolerate some eye-visible inclusions in a strongly colored red tourmaline. An untreated, eye-clean stone is valued most highly.

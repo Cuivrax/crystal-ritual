@@ -121,7 +121,7 @@ Guides put a piece near the front door, and one feng shui guide gives it the nor
 
 ### Is Black Obsidian Safe to Keep at Home?
 
-Toxicity is Not Enough Data in our care data, so we do not call it safe on that count. Raw shards cut, so keep them away from children and pets, and pick tumbled stones for daily handling. Some guides also promise better circulation, detox, pain relief, or help with depression and addiction. Mineralogy and medicine do not support those claims.
+No reference clears it for contact with anything you drink. Raw shards cut, so keep them away from children and pets, and pick tumbled stones for daily handling. Some guides also promise better circulation, detox, pain relief, or help with depression and addiction. Mineralogy and medicine do not support those claims.
 
 ## How to Use Black Obsidian in Everyday Life
 
@@ -187,7 +187,7 @@ A gemologist can go further, since most glass imitations contain additives that 
 
 ### Can Black Obsidian Go in Water or Salt?
 
-A wash, yes. A long soak, or the bowl of sea salt one guide suggests, no, since our care data rates soaking Brief Only and salt Not Enough Data. For a symbolic cleanse, sound keeps it dry, or moonlight on an indoor sill if you bring the stone in before the morning sun. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
+A wash, yes. A long soak, or the bowl of sea salt one guide suggests, no. Obsidian takes a short wash, not a soak. For a symbolic cleanse, sound keeps it dry, or moonlight on an indoor sill if you bring the stone in before the morning sun. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Black Obsidian vs Look-Alikes
 

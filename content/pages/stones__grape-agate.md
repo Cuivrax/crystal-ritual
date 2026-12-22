@@ -173,7 +173,7 @@ No, not for long. Our Care Checker marks it Keep Out of Sun because purple grape
 
 ### Can Grape Agate Go in Water?
 
-Yes, for washing and soaking, by our agate data. Salt is another matter. One seller warns that salt solutions can damage the surface of the grapes over time, and our care data has no rating for salt, so skip it. Like every stone, grape agate stays out of water you drink. Check your piece in the [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data with the reason and the source.
+Yes, for washing and soaking, by our agate data. Salt is another matter. One seller warns that salt solutions can damage the surface of the grapes over time, so skip it. Like every stone, grape agate stays out of water you drink. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Grape Agate vs Look-Alikes
 

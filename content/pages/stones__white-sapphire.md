@@ -65,10 +65,10 @@ White sapphire is colorless corundum, the same mineral as blue sapphire and ruby
 | Color cause | None. Pure corundum is colorless, and trace metals color the other sapphires |
 | Main sources | Mined in Sri Lanka, Montana and other sapphire regions. Much of what is sold is lab-grown |
 | Water | OK for washing, keep soaks brief |
-| Sun | Unknown |
-| Heat | Unknown |
+| Sun | OK |
+| Heat | OK |
 | Salt | Unknown |
-| Chemicals | Unknown |
+| Chemicals | Brief Only |
 | Toxic to handle | No known risk (sapphire in general) |
 | Common fakes | White sapphire sold as diamond, lab-grown sold as natural, glass or cubic zirconia sold as white sapphire |
 | Price range | Far below diamond at any size. A heated natural 1.5-carat oval listed at about $598 (November 2026), see the price guide below |
@@ -89,7 +89,7 @@ Yes. It is a real mineral, not glass and not a trade name. GIA gives sapphire a 
 
 How much of it is mined is less clear. Some white sapphire comes out of the ground and some is grown in a lab. One diamond retailer calls natural white sapphire "incredibly rare" and says most are yellow or gray stones heated or chemically treated to look clear. A tag alone cannot tell you, so read "natural" as a question.
 
-Sapphires are mined all over the world, though gem quality is much rarer. Sri Lanka still produces every color, white rough also comes from Montana, and the gem gravels of Ratnapura, Sri Lanka, have yielded a 350-carat colorless sapphire crystal. We found no reference source on which mines supply most of the colorless sapphire sold today.
+Sapphires are mined all over the world, though gem quality is much rarer. Sri Lanka still produces every color, white rough also comes from Montana, and the gem gravels of Ratnapura, Sri Lanka, have yielded a 350-carat colorless sapphire crystal.
 
 ### What Does a White Sapphire Look Like?
 
@@ -157,7 +157,7 @@ We use the same five labels on every stone. With white sapphire the classic dece
 - **Natural, untreated.** Mined and never heated or filled. Dealers call it rare.
 - **Natural, treated.** Heating improves color and clarity and is an accepted practice in the gem trade. Some stones get coatings to look whiter or a diffusion treatment that changes the outer layer. Fracture-filled stones hold leaded glass that makes them look clearer. Avoid buying them.
 - **Lab-grown.** Corundum was first made in a lab in the early 1900s, and many sapphires sold today are lab-grown. Natural and lab-made sapphires have the same optical and physical properties.
-- **Imitation.** Glass, plastic and other synthetics imitate sapphires, and cubic zirconia can be made colorless. A diamond simulant chart lists white sapphire beside glass, white topaz, synthetic spinel and cubic zirconia, the colorless materials to rule out. We found no reference source on which of them is most often sold as white sapphire in the US.
+- **Imitation.** Glass, plastic and other synthetics imitate sapphires, and cubic zirconia can be made colorless. A diamond simulant chart lists white sapphire beside glass, white topaz, synthetic spinel and cubic zirconia, the colorless materials to rule out.
 - **Trade name.** "Colorless sapphire" is simply another name for the same stone.
 
 ### What Does Lab-Created White Sapphire Mean?
@@ -184,7 +184,7 @@ Three questions for the seller. Natural or lab-grown? Heated, coated, diffused o
 
 ### Can You Soak White Sapphire?
 
-Briefly. One gem shop suggests soaking it in warm soapy water for 20 to 30 minutes. Long soaks are rated Brief only, because the care guidance covers washing, not soaking, and a filled or oiled stone is the one you least want sitting in water. Wash, rinse, dry. Check your exact piece in the [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data with the reason and the source.
+Briefly. One gem shop suggests soaking it in warm soapy water for 20 to 30 minutes. Long soaks are rated Brief only, because the care guidance covers washing, not soaking, and a filled or oiled stone is the one you least want sitting in water. Wash, rinse, dry. Check your exact piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## White Sapphire vs Look-Alikes
 
@@ -200,7 +200,7 @@ White sapphires are much less expensive than diamonds at any carat size. A 2026 
 
 One diamond retailer notes that color-treated white sapphires cost less than naturally occurring ones. A natural, untreated stone with a lab report and a lab-grown one can look identical and cost very differently, so the paperwork is part of what you pay for.
 
-Two current listings give a sense of the natural end, both loose stones from Madagascar heated to improve their color. One listing we found, a 1.50-carat oval about 7.6 by 5.9 mm, was about $598. Another, a lot of four round stones of 4.5 mm, 1.73 carats in all, was about $228 for the set. We found no current listing for lab-grown white sapphire to set beside them. Prices from online gem listings in US dollars, November 2026.
+Two current listings give a sense of the natural end, both loose stones from Madagascar heated to improve their color. One listing we found, a 1.50-carat oval about 7.6 by 5.9 mm, was about $598. Another, a lot of four round stones of 4.5 mm, 1.73 carats in all, was about $228 for the set. Prices from online gem listings in US dollars, November 2026.
 
 **Next Step.** Weighing it against a diamond for a ring? Read [white sapphire vs diamond](/compare/white-sapphire-vs-diamond/) first.
 

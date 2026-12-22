@@ -55,7 +55,7 @@ Orthoceras is a fossil, not a mineral. It is the chambered shell of an extinct s
 | Age | The true genus is Ordovician (about 485 to 444 million years ago). Moroccan shop pieces come from Silurian to Devonian limestone, periods that together ran about 444 to 359 million years ago |
 | Main sources | Morocco, most likely near Erfoud, for shop plates. Sweden and the Baltic region for the true genus |
 | Water, sun, heat, salt | Unknown |
-| Chemicals | Unknown in our Care Checker. Calcite reacts with acids |
+| Chemicals | Unknown. Calcite reacts with acids |
 | Toxic to handle | Unknown |
 | Common fakes | Baculites reportedly sold under its name, matrix carved to look bigger, several fossils glued into one |
 | Price range | Size and preparation drive the price, see the price guide below |
@@ -179,10 +179,10 @@ The rock is real, and the shape is human work. A tall sculpture or tower is carv
 
 **Mineral Fact.** Orthoceras is calcite and limestone, and calcite rates 3 on the Mohs scale. It is far softer than quartz, agate or most of the crystals it shares a shelf with.
 
-- **Water.** Unknown in our Care Checker. A soft dry cloth is the cautious way to dust it.
+- **Water.** Unknown. A soft dry cloth is the cautious way to dust it.
 - **Sun.** Unknown.
 - **Heat.** Unknown.
-- **Chemicals.** Unknown in our Care Checker. Calcite reacts with acids, which is why crushed limestone is used to neutralize them, so keep vinegar and acidic cleaners away.
+- **Chemicals.** Unknown. Calcite reacts with acids, which is why crushed limestone is used to neutralize them, so keep vinegar and acidic cleaners away.
 - **Salt.** Unknown.
 - **Storage.** Unknown. Calcite's softness makes a separate shelf or a lined box the cautious choice.
 - **Toxicity.** Unknown.
@@ -199,7 +199,7 @@ Our Care Checker has no rating for orthoceras yet, so it shows Unknown for water
 
 ## Price Guide
 
-This guide gives no dollar figures yet. Size and preparation drive the price, and preparation can inflate size. Judge a specimen by its chambered portion when a seller asks a premium for a large one. On a sculpture, ask whether the price is for the fossils or for the carving around them.
+Size and preparation drive the price, and preparation can inflate size. Judge a specimen by its chambered portion when a seller asks a premium for a large one. On a sculpture, ask whether the price is for the fossils or for the carving around them.
 
 **Next Step.** Building a grounding corner? See how orthoceras compares with the other usual picks in [crystals for grounding](/crystals-for/grounding/).
 

@@ -55,8 +55,6 @@ Virgo has no single official birthstone, because birthstones belong to months an
 
 <!-- PHOTO HERO, purpurite. Wikimedia Commons, "File Purpurite 4.jpg", by Géry Parent. Page https://commons.wikimedia.org/wiki/File:Purpurite_4.jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Purpurite_4.jpg/1280px-Purpurite_4.jpg (tracking parameters removed). License Public domain. Credit line "Photo Géry PARENT, Public domain, via Wikimedia Commons". Source image_picks_new_stones.json, verdict hero ("Rich purple massive purpurite with pale matrix on a dark background, sharp, fills the frame, no text"). Alt text "Rich purple purpurite with pale matrix on a dark background". -->
 
-<!-- PHOTO 2, beside "Carnelian". Wikimedia Commons, "File Three oval carnelian cabochons 1.jpg", by W.carter. Page https://commons.wikimedia.org/wiki/File:Three_oval_carnelian_cabochons_1.jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Three_oval_carnelian_cabochons_1.jpg/1280px-Three_oval_carnelian_cabochons_1.jpg (tracking parameters removed). License CC BY 4.0. Credit line "Photo W.carter, CC BY 4.0, via Wikimedia Commons". Source images_commons_candidates.csv, visual_check ok, visual_use hero ("cabochons, three flat orange-red ovals on grey, sharp"). Alt text "Three polished orange-red carnelian cabochons on gray". -->
-
 ## Virgo Stones at a Glance
 
 | | |
@@ -109,6 +107,8 @@ Modern guides pull toward green, with moss agate and diopside, and toward purple
 
 ### Carnelian
 
+<!-- PHOTO 2, beside "Carnelian". Wikimedia Commons, "File Three oval carnelian cabochons 1.jpg", by W.carter. Page https://commons.wikimedia.org/wiki/File:Three_oval_carnelian_cabochons_1.jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Three_oval_carnelian_cabochons_1.jpg/1280px-Three_oval_carnelian_cabochons_1.jpg (tracking parameters removed). License CC BY 4.0. Credit line "Photo W.carter, CC BY 4.0, via Wikimedia Commons". Source images_commons_candidates.csv, visual_check ok, visual_use hero ("cabochons, three flat orange-red ovals on grey, sharp"). Alt text "Three polished orange-red carnelian cabochons on gray". -->
+
 **Widely Linked.** [Carnelian](/stones/carnelian/) is a translucent orange to red to brown chalcedony colored by iron, 7 on the Mohs scale, and most commercial carnelian comes from India. Heat treatment darkens its red, so assume a piece has been enhanced unless told otherwise, and much material sold as carnelian is plainer agate that was heated or stained. One guide still calls carnelian "the birthstone for the zodiac sign of Virgo," a rare case where a modern guide repeats the 1913 list.
 
 ### Andalusite
@@ -155,19 +155,19 @@ Carnelian is the rare thread that runs unbroken. The 1913 verse, Kunz's month ca
 
 ## Caring for Virgo Stones
 
-These ratings come from our care data, the same data as the [Care Checker](/tools/crystal-care-checker/), which shows the reason and the source for each one.
+The [Care Checker](/tools/crystal-care-checker/) gives the reason and the source behind each rating.
 
 | Stone | Water | Sun | Heat | Worth Knowing |
 |---|---|---|---|---|
 | Purpurite | Brief Only | Not Enough Data | Not Enough Data | Too soft for jewelry. Soluble in acids |
-| Moss agate | Not Enough Data | Not Enough Data | Not Enough Data | No care data yet |
+| Moss agate | Not Enough Data | Not Enough Data | Not Enough Data | Porous and often dyed. A soft dry cloth is the gentle choice |
 | Diopside | Not Enough Data | Not Enough Data | Not Enough Data | Perfect cleavage. Earrings and pendants over rings |
 | Carnelian | Not Enough Data | Not Enough Data | Not Enough Data | Often heated or dyed. Keep dyed stones from harsh chemicals and acetone |
 | Andalusite | Brief Only | Not Enough Data | Keep Away From Heat | Inclusions could shatter if heated |
-| Sapphire | Not Enough Data | Not Enough Data | Not Enough Data | Superb for everyday wear |
+| Sapphire | OK | OK | OK | Superb for everyday wear |
 | Peridot | OK | Not Enough Data | Keep Away From Heat | Somewhat sensitive to acids, even those in sweat |
 | Sardonyx | OK | Not Enough Data | Not Enough Data | Dealers advise no bleach or harsh detergents |
-| Spinel | Not Enough Data | Not Enough Data | Not Enough Data | Scratch resistant, no cleavage |
+| Spinel | OK | OK | Keep Away From Heat | Scratch resistant, no cleavage |
 
 Purpurite is marked Brief Only for water, so clean it with warm water, mild detergent and a soft brush, never with steam or ultrasound, and keep it away from acids. Andalusite is marked Keep Away From Heat because liquid or mineral inclusions could shatter when heated or vibrated.
 

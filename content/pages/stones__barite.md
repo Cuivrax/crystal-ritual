@@ -133,9 +133,9 @@ The rest is scattered. Guides cannot agree on a chakra (crown, third eye, throat
 
 Some guides go much further, with claims about migraines, insomnia, radiation damage, digestion, memory, children's bones and recovery from substance abuse or self-harm. Mineralogy and medicine do not support any of them, and none of them should stand in for care.
 
-### Where the Guides Contradict Our Care Data
+### Where the Guides Contradict Our Care Checker
 
-One shop lists barite as suitable for gemstone water, and another guide suggests a few hours of direct sun to charge it. Our care data wins on both. Barite carries a barium hazard and grows next to lead ores, so it never goes in water you drink. There is no reliable guidance on sun exposure, so we would not leave it on a sunny sill for hours. Sound or moonlight, which other guides suggest, keep it dry and out of harm's way.
+One shop lists barite as suitable for gemstone water, and another guide suggests a few hours of direct sun to charge it. Skip both. Barite carries a barium hazard and grows next to lead ores, so it never goes in water you drink. There is no reliable guidance on sun exposure, so we would not leave it on a sunny sill for hours. Sound or moonlight, which other guides suggest, keep it dry and out of harm's way.
 
 ## How to Use Barite in Everyday Life
 
@@ -168,7 +168,7 @@ One shop lists barite as suitable for gemstone water, and another guide suggests
 We use the same five labels on every stone. Barite is simpler than most.
 
 - **Natural, untreated.** Nearly everything sold. There are no known gem treatments for barite.
-- **Natural, treated.** None known. Dyed barite does exist in one documented form. A Spring 2022 *Gems & Gemology* report describes beads of barite, calcite and blue dye that reached a lab in Taiwan as "Wulanhua" turquoise, a material from Hubei, China. We found no reference report of dyed or coated barite specimens sold as barite in the US.
+- **Natural, treated.** None known. Dyed barite does exist in one documented form. A Spring 2022 *Gems & Gemology* report describes beads of barite, calcite and blue dye that reached a lab in Taiwan as "Wulanhua" turquoise, a material from Hubei, China.
 - **Lab-grown.** Scientists have grown barite for research, but the material has no known jewelry use.
 - **Imitation.** We found no reference report of another material sold as barite. The documented mix-up runs the other way, barite dressed up as turquoise. The usual confusions are with celestine, calcite and gypsum, covered below.
 - **Trade name.** "Desert rose" can be barite or gypsum, "rose rock" is Oklahoma barite, and "Bologna stone" is an old name for its radiating form.
@@ -200,7 +200,7 @@ Weigh it in your hand. Gypsum roses are much lighter, more brittle and thinner t
 
 ### Can Barite Go in Water?
 
-A quick wipe with a damp cloth, yes. A soak or a bath, no, because soaking is not covered by any care guidance. And never in water you drink, whatever any guide says about gemstone water. The [list of crystals that can't go in water](/care/crystals-that-cant-go-in-water/) has the rest. Check your exact piece in the [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data with the reason and the source.
+A quick wipe with a damp cloth, yes. A soak or a bath, no, because soaking is not covered by any care guidance. And never in water you drink, whatever any guide says about gemstone water. The [list of crystals that can't go in water](/care/crystals-that-cant-go-in-water/) has the rest. Check your exact piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Barite vs Look-Alikes
 
@@ -215,7 +215,7 @@ A quick wipe with a damp cloth, yes. A soak or a bath, no, because soaking is no
 
 Industrial barite is cheap. An undated reference figure puts drilling-mud barite at about $150 per metric ton at the mine. Collector specimens are a different market. Crystal barite is not rare, so an ordinary white cluster is no treasure, and color, sharp crystals and a known locality are what collectors talk about.
 
-Two current listings show how low the entry point can be. One listing we found, a barite cluster from Durango, Mexico, about 2.3 by 1.6 inches, was on sale for about $31. Another, a barite specimen from the Androvo mine in Bulgaria, about 1.5 by 1.2 inches, was about $5. We found no current listing for a rose rock, a blue Colorado crystal or vanadinite on barite to compare. Prices from online listings in US dollars, November 2026.
+Two current listings show how low the entry point can be. One listing we found, a barite cluster from Durango, Mexico, about 2.3 by 1.6 inches, was on sale for about $31. Another, a barite specimen from the Androvo mine in Bulgaria, about 1.5 by 1.2 inches, was about $5. Prices from online listings in US dollars, November 2026.
 
 **Next Step.** Building a shelf of soft stones? Check barite, selenite and celestite together in the [Care Checker](/tools/crystal-care-checker/) before you clean any of them.
 

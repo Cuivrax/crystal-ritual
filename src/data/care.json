@@ -1,6 +1,6 @@
 {
  "site": "Crystal & Ritual",
- "generated": "2026-11-18",
+ "generated": "2026-12-22",
  "fields": [
   "water",
   "sun_light",
@@ -1633,16 +1633,20 @@
      ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says the color of aquamarine is stable in light.",
+     "short": "GIA says the color of aquamarine is stable in light.",
+     "sources": [
+      "https://www.gia.edu/aquamarine-care-cleaning"
+     ]
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "GIA does not recommend heat exposure for aquamarine.",
+     "short": "GIA does not recommend heat exposure for aquamarine.",
+     "sources": [
+      "https://www.gia.edu/aquamarine-care-cleaning"
+     ]
     },
     "chemicals": {
      "rating": "unknown",
@@ -3318,10 +3322,12 @@
      ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "Untreated sapphire holds up well, but GIA warns that mild acids such as lemon juice can damage dyed or filled stones, and boric acid etches any sapphire.",
+     "short": "Untreated sapphire holds up well, but GIA warns that mild acids such as lemon juice can damage dyed or filled stones, and boric acid etches any sapphire.",
+     "sources": [
+      "https://www.gia.edu/sapphire-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -3381,22 +3387,28 @@
      ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says spinel is stable when exposed to light.",
+     "short": "GIA says spinel is stable when exposed to light.",
+     "sources": [
+      "https://www.gia.edu/spinel-care-cleaning"
+     ]
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "GIA says high heat can fade some spinel colors.",
+     "short": "GIA says high heat can fade some spinel colors.",
+     "sources": [
+      "https://www.gia.edu/spinel-care-cleaning"
+     ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says spinel is stable when exposed to chemicals.",
+     "short": "GIA says spinel is stable when exposed to chemicals.",
+     "sources": [
+      "https://www.gia.edu/spinel-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -3450,28 +3462,36 @@
    ],
    "care": {
     "water": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA calls warm soapy water the best way to clean tourmaline. No source on long soaking.",
+     "short": "GIA calls warm soapy water the best way to clean tourmaline.",
+     "sources": [
+      "https://www.gia.edu/tourmaline-care-cleaning"
+     ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says tourmaline is generally stable to light. Color added by irradiation can fade in bright light.",
+     "short": "GIA says tourmaline is generally stable to light.",
+     "sources": [
+      "https://www.gia.edu/tourmaline-care-cleaning"
+     ]
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "GIA says heat can damage tourmaline and sudden temperature change can fracture it.",
+     "short": "GIA says heat can damage tourmaline and sudden temperature change can fracture it.",
+     "sources": [
+      "https://www.gia.edu/tourmaline-care-cleaning"
+     ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says chemicals do not affect tourmaline.",
+     "short": "GIA says chemicals do not affect tourmaline.",
+     "sources": [
+      "https://www.gia.edu/tourmaline-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -3495,10 +3515,12 @@
      ]
     },
     "cleaning": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "GIA does not recommend ultrasonic or steam cleaners for tourmaline.",
+     "short": "GIA does not recommend ultrasonic or steam cleaners for tourmaline.",
+     "sources": [
+      "https://www.gia.edu/tourmaline-care-cleaning"
+     ]
     },
     "soak": {
      "rating": "unknown",
@@ -5028,10 +5050,12 @@
      ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says tourmaline is generally stable to light. Color added by irradiation can fade in bright light.",
+     "short": "GIA says tourmaline is generally stable to light.",
+     "sources": [
+      "https://www.gia.edu/tourmaline-care-cleaning"
+     ]
     },
     "heat": {
      "rating": "brief_only",
@@ -5042,10 +5066,12 @@
      ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says chemicals do not affect tourmaline.",
+     "short": "GIA says chemicals do not affect tourmaline.",
+     "sources": [
+      "https://www.gia.edu/tourmaline-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -8339,10 +8365,12 @@
    ],
    "care": {
     "water": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says diamonds can be cleaned with household detergents and jewelry cleaning solutions.",
+     "short": "GIA says diamonds can be cleaned with household detergents and jewelry cleaning solutions.",
+     "sources": [
+      "https://www.gia.edu/diamond-care-cleaning"
+     ]
     },
     "sun_light": {
      "rating": "unknown",
@@ -8351,10 +8379,12 @@
      "sources": []
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "Everyday warmth is no problem, but GIA says sudden extreme temperature change can fracture a diamond.",
+     "short": "Everyday warmth is no problem, but GIA says sudden extreme temperature change can fracture a diamond.",
+     "sources": [
+      "https://www.gia.edu/diamond-care-cleaning"
+     ]
     },
     "chemicals": {
      "rating": "ok",
@@ -8387,10 +8417,12 @@
      ]
     },
     "cleaning": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "GIA does not recommend home ultrasonic or steam cleaners, which can loosen stones in their settings.",
+     "short": "GIA does not recommend home ultrasonic or steam cleaners, which can loosen stones in their settings.",
+     "sources": [
+      "https://www.gia.edu/diamond-care-cleaning"
+     ]
     },
     "soak": {
      "rating": "unknown",
@@ -9096,10 +9128,12 @@
      ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "GIA says light can change or break down the oils and resins that fill the fractures of many emeralds.",
+     "short": "GIA says light can change or break down the oils and resins that fill the fractures of many emeralds.",
+     "sources": [
+      "https://www.gia.edu/emerald-care-cleaning"
+     ]
     },
     "heat": {
      "rating": "avoid",
@@ -9110,10 +9144,12 @@
      ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "GIA says chemicals can damage the oils and resins that fill the fractures of many emeralds.",
+     "short": "GIA says chemicals can damage the oils and resins that fill the fractures of many emeralds.",
+     "sources": [
+      "https://www.gia.edu/emerald-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -10174,16 +10210,20 @@
    ],
    "care": {
     "water": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says warm soapy water is always safe for garnet. No source on long soaking.",
+     "short": "GIA says warm soapy water is always safe for garnet.",
+     "sources": [
+      "https://www.gia.edu/garnet-care-cleaning"
+     ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says garnets are stable to light.",
+     "short": "GIA says garnets are stable to light.",
+     "sources": [
+      "https://www.gia.edu/garnet-care-cleaning"
+     ]
     },
     "heat": {
      "rating": "unknown",
@@ -10192,10 +10232,12 @@
      "sources": []
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says garnets are stable to chemicals, except hydrofluoric acid.",
+     "short": "GIA says garnets are stable to chemicals, except hydrofluoric acid.",
+     "sources": [
+      "https://www.gia.edu/garnet-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -10216,10 +10258,12 @@
      "sources": []
     },
     "cleaning": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "GIA does not recommend steam. Ultrasonic is usually safe unless the stone has fractures.",
+     "short": "GIA does not recommend steam.",
+     "sources": [
+      "https://www.gia.edu/garnet-care-cleaning"
+     ]
     },
     "soak": {
      "rating": "unknown",
@@ -11420,10 +11464,12 @@
      ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says garnets are stable to light.",
+     "short": "GIA says garnets are stable to light.",
+     "sources": [
+      "https://www.gia.edu/garnet-care-cleaning"
+     ]
     },
     "heat": {
      "rating": "brief_only",
@@ -11435,10 +11481,12 @@
      ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says garnets are stable to chemicals, except hydrofluoric acid.",
+     "short": "GIA says garnets are stable to chemicals, except hydrofluoric acid.",
+     "sources": [
+      "https://www.gia.edu/garnet-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -11961,22 +12009,28 @@
      ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says sapphire resists light under normal wear.",
+     "short": "GIA says sapphire resists light under normal wear.",
+     "sources": [
+      "https://www.gia.edu/sapphire-care-cleaning"
+     ]
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says sapphire resists heat under normal wear. Filled stones need more care.",
+     "short": "GIA says sapphire resists heat under normal wear.",
+     "sources": [
+      "https://www.gia.edu/sapphire-care-cleaning"
+     ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "Untreated sapphire holds up well, but GIA warns that mild acids such as lemon juice can damage dyed or filled stones, and boric acid etches any sapphire.",
+     "short": "Untreated sapphire holds up well, but GIA warns that mild acids such as lemon juice can damage dyed or filled stones, and boric acid etches any sapphire.",
+     "sources": [
+      "https://www.gia.edu/sapphire-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -12053,10 +12107,12 @@
      ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says chemicals do not affect tourmaline.",
+     "short": "GIA says chemicals do not affect tourmaline.",
+     "sources": [
+      "https://www.gia.edu/tourmaline-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -13236,16 +13292,20 @@
    ],
    "care": {
     "water": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA calls warm soapy water the best way to clean tourmaline. No source on long soaking.",
+     "short": "GIA calls warm soapy water the best way to clean tourmaline.",
+     "sources": [
+      "https://www.gia.edu/tourmaline-care-cleaning"
+     ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says tourmaline is generally stable to light. Color added by irradiation can fade in bright light.",
+     "short": "GIA says tourmaline is generally stable to light.",
+     "sources": [
+      "https://www.gia.edu/tourmaline-care-cleaning"
+     ]
     },
     "heat": {
      "rating": "avoid",
@@ -13385,10 +13445,12 @@
    ],
    "care": {
     "water": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says warm soapy water works best for iolite. No source on long soaking.",
+     "short": "GIA says warm soapy water works best for iolite.",
+     "sources": [
+      "https://www.gia.edu/iolite-care-cleaning"
+     ]
     },
     "sun_light": {
      "rating": "unknown",
@@ -13397,10 +13459,12 @@
      "sources": []
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "GIA says high heat or sudden temperature change can break iolite.",
+     "short": "GIA says high heat or sudden temperature change can break iolite.",
+     "sources": [
+      "https://www.gia.edu/iolite-care-cleaning"
+     ]
     },
     "chemicals": {
      "rating": "unknown",
@@ -13429,10 +13493,12 @@
      ]
     },
     "cleaning": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "GIA says to avoid steam and ultrasonic cleaning for iolite.",
+     "short": "GIA says to avoid steam and ultrasonic cleaning for iolite.",
+     "sources": [
+      "https://www.gia.edu/iolite-care-cleaning"
+     ]
     },
     "soak": {
      "rating": "unknown",
@@ -14050,10 +14116,12 @@
    ],
    "care": {
     "water": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says warm soapy water works best for kunzite. No source on long soaking.",
+     "short": "GIA says warm soapy water works best for kunzite.",
+     "sources": [
+      "https://www.gia.edu/kunzite-care-cleaning"
+     ]
     },
     "sun_light": {
      "rating": "avoid",
@@ -14065,10 +14133,12 @@
      "wikipedia_only": true
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "GIA says high heat or sudden temperature change can break kunzite.",
+     "short": "GIA says high heat or sudden temperature change can break kunzite.",
+     "sources": [
+      "https://www.gia.edu/kunzite-care-cleaning"
+     ]
     },
     "chemicals": {
      "rating": "unknown",
@@ -14095,10 +14165,12 @@
      "sources": []
     },
     "cleaning": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "GIA says to avoid steam and ultrasonic cleaning for kunzite.",
+     "short": "GIA says to avoid steam and ultrasonic cleaning for kunzite.",
+     "sources": [
+      "https://www.gia.edu/kunzite-care-cleaning"
+     ]
     },
     "soak": {
      "rating": "unknown",
@@ -15296,10 +15368,12 @@
      ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says chemicals affect topaz only very slightly.",
+     "short": "GIA says chemicals affect topaz only very slightly.",
+     "sources": [
+      "https://www.gia.edu/topaz-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -16411,22 +16485,28 @@
      ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says moonstone is stable to light.",
+     "short": "GIA says moonstone is stable to light.",
+     "sources": [
+      "https://www.gia.edu/moonstone-care-cleaning"
+     ]
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "GIA says high heat or sudden temperature change can break moonstone.",
+     "short": "GIA says high heat or sudden temperature change can break moonstone.",
+     "sources": [
+      "https://www.gia.edu/moonstone-care-cleaning"
+     ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "GIA recommends nothing but warm soapy water for moonstone, so keep cleaners off it.",
+     "short": "GIA recommends nothing but warm soapy water for moonstone, so keep cleaners off it.",
+     "sources": [
+      "https://www.gia.edu/moonstone-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -16558,16 +16638,20 @@
      ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says the color of morganite is stable in light.",
+     "short": "GIA says the color of morganite is stable in light.",
+     "sources": [
+      "https://www.gia.edu/morganite-care-cleaning"
+     ]
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "GIA does not recommend heat exposure for morganite.",
+     "short": "GIA does not recommend heat exposure for morganite.",
+     "sources": [
+      "https://www.gia.edu/morganite-care-cleaning"
+     ]
     },
     "chemicals": {
      "rating": "unknown",
@@ -17885,22 +17969,28 @@
    ],
    "care": {
     "water": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "GIA allows warm soapy water for an occasional cleaning. The string must dry fully before wear.",
+     "short": "GIA allows warm soapy water for an occasional cleaning.",
+     "sources": [
+      "https://www.gia.edu/pearl-care-cleaning"
+     ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "GIA says pearls are generally stable to light, but the heat of intense light can dry and crack the nacre.",
+     "short": "GIA says pearls are generally stable to light, but the heat of intense light can dry and crack the nacre.",
+     "sources": [
+      "https://www.gia.edu/pearl-care-cleaning"
+     ]
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "GIA says high heat can burn, discolor, split or crack cultured pearls.",
+     "short": "GIA says high heat can burn, discolor, split or crack cultured pearls.",
+     "sources": [
+      "https://www.gia.edu/pearl-care-cleaning"
+     ]
     },
     "chemicals": {
      "rating": "avoid",
@@ -17932,10 +18022,12 @@
      ]
     },
     "cleaning": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "GIA says pearls should never go in an ultrasonic or steam cleaner.",
+     "short": "GIA says pearls should never go in an ultrasonic or steam cleaner.",
+     "sources": [
+      "https://www.gia.edu/pearl-care-cleaning"
+     ]
     },
     "soak": {
      "rating": "unknown",
@@ -18929,16 +19021,20 @@
      ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says sapphire resists light under normal wear.",
+     "short": "GIA says sapphire resists light under normal wear.",
+     "sources": [
+      "https://www.gia.edu/sapphire-care-cleaning"
+     ]
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says sapphire resists heat under normal wear. Filled stones need more care.",
+     "short": "GIA says sapphire resists heat under normal wear.",
+     "sources": [
+      "https://www.gia.edu/sapphire-care-cleaning"
+     ]
     },
     "chemicals": {
      "rating": "brief_only",
@@ -19025,10 +19121,12 @@
      ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says chemicals affect topaz only very slightly.",
+     "short": "GIA says chemicals affect topaz only very slightly.",
+     "sources": [
+      "https://www.gia.edu/topaz-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -19088,10 +19186,12 @@
      ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says tourmaline is generally stable to light. Color added by irradiation can fade in bright light.",
+     "short": "GIA says tourmaline is generally stable to light.",
+     "sources": [
+      "https://www.gia.edu/tourmaline-care-cleaning"
+     ]
     },
     "heat": {
      "rating": "avoid",
@@ -19102,10 +19202,12 @@
      ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says chemicals do not affect tourmaline.",
+     "short": "GIA says chemicals do not affect tourmaline.",
+     "sources": [
+      "https://www.gia.edu/tourmaline-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -19762,22 +19864,28 @@
      ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says sapphire resists light under normal wear.",
+     "short": "GIA says sapphire resists light under normal wear.",
+     "sources": [
+      "https://www.gia.edu/sapphire-care-cleaning"
+     ]
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says sapphire resists heat under normal wear. Filled stones need more care.",
+     "short": "GIA says sapphire resists heat under normal wear.",
+     "sources": [
+      "https://www.gia.edu/sapphire-care-cleaning"
+     ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "Untreated sapphire holds up well, but GIA warns that mild acids such as lemon juice can damage dyed or filled stones, and boric acid etches any sapphire.",
+     "short": "Untreated sapphire holds up well, but GIA warns that mild acids such as lemon juice can damage dyed or filled stones, and boric acid etches any sapphire.",
+     "sources": [
+      "https://www.gia.edu/sapphire-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -21272,22 +21380,28 @@
      ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says spinel is stable when exposed to light.",
+     "short": "GIA says spinel is stable when exposed to light.",
+     "sources": [
+      "https://www.gia.edu/spinel-care-cleaning"
+     ]
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "GIA says high heat can fade some spinel colors.",
+     "short": "GIA says high heat can fade some spinel colors.",
+     "sources": [
+      "https://www.gia.edu/spinel-care-cleaning"
+     ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says spinel is stable when exposed to chemicals.",
+     "short": "GIA says spinel is stable when exposed to chemicals.",
+     "sources": [
+      "https://www.gia.edu/spinel-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -21416,10 +21530,12 @@
      ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says tourmaline is generally stable to light. Color added by irradiation can fade in bright light.",
+     "short": "GIA says tourmaline is generally stable to light.",
+     "sources": [
+      "https://www.gia.edu/tourmaline-care-cleaning"
+     ]
     },
     "heat": {
      "rating": "brief_only",
@@ -21430,10 +21546,12 @@
      ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says chemicals do not affect tourmaline.",
+     "short": "GIA says chemicals do not affect tourmaline.",
+     "sources": [
+      "https://www.gia.edu/tourmaline-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -21576,10 +21694,12 @@
      ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says garnets are stable to light.",
+     "short": "GIA says garnets are stable to light.",
+     "sources": [
+      "https://www.gia.edu/garnet-care-cleaning"
+     ]
     },
     "heat": {
      "rating": "avoid",
@@ -21590,10 +21710,12 @@
      ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says garnets are stable to chemicals, except hydrofluoric acid.",
+     "short": "GIA says garnets are stable to chemicals, except hydrofluoric acid.",
+     "sources": [
+      "https://www.gia.edu/garnet-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -21945,28 +22067,36 @@
    ],
    "care": {
     "water": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says warm soapy water is always safe for ruby. Dyed or filled stones get a damp cloth only.",
+     "short": "GIA says warm soapy water is always safe for ruby.",
+     "sources": [
+      "https://www.gia.edu/ruby-care-cleaning"
+     ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says ruby resists light under normal wear.",
+     "short": "GIA says ruby resists light under normal wear.",
+     "sources": [
+      "https://www.gia.edu/ruby-care-cleaning"
+     ]
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says ruby resists heat under normal wear. Filled stones need more care.",
+     "short": "GIA says ruby resists heat under normal wear.",
+     "sources": [
+      "https://www.gia.edu/ruby-care-cleaning"
+     ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "Untreated ruby holds up well, but GIA warns that mild acids such as lemon juice can damage dyed or filled stones, and boric acid etches any ruby.",
+     "short": "Untreated ruby holds up well, but GIA warns that mild acids such as lemon juice can damage dyed or filled stones, and boric acid etches any ruby.",
+     "sources": [
+      "https://www.gia.edu/ruby-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -21987,10 +22117,12 @@
      "sources": []
     },
     "cleaning": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says ultrasonic and steam are usually safe for untreated and heated ruby, never for filled or dyed stones.",
+     "short": "GIA says ultrasonic and steam are usually safe for untreated and heated ruby, never for filled or dyed stones.",
+     "sources": [
+      "https://www.gia.edu/ruby-care-cleaning"
+     ]
     },
     "soak": {
      "rating": "unknown",
@@ -22374,28 +22506,36 @@
    ],
    "care": {
     "water": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says warm soapy water is always safe for sapphire. Dyed or filled stones get a damp cloth only.",
+     "short": "GIA says warm soapy water is always safe for sapphire.",
+     "sources": [
+      "https://www.gia.edu/sapphire-care-cleaning"
+     ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says sapphire resists light under normal wear.",
+     "short": "GIA says sapphire resists light under normal wear.",
+     "sources": [
+      "https://www.gia.edu/sapphire-care-cleaning"
+     ]
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says sapphire resists heat under normal wear. Filled stones need more care.",
+     "short": "GIA says sapphire resists heat under normal wear.",
+     "sources": [
+      "https://www.gia.edu/sapphire-care-cleaning"
+     ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "Untreated sapphire holds up well, but GIA warns that mild acids such as lemon juice can damage dyed or filled stones, and boric acid etches any sapphire.",
+     "short": "Untreated sapphire holds up well, but GIA warns that mild acids such as lemon juice can damage dyed or filled stones, and boric acid etches any sapphire.",
+     "sources": [
+      "https://www.gia.edu/sapphire-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -22418,10 +22558,12 @@
      ]
     },
     "cleaning": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says ultrasonic and steam are usually safe for untreated and heated sapphire, never for filled or dyed stones.",
+     "short": "GIA says ultrasonic and steam are usually safe for untreated and heated sapphire, never for filled or dyed stones.",
+     "sources": [
+      "https://www.gia.edu/sapphire-care-cleaning"
+     ]
     },
     "soak": {
      "rating": "unknown",
@@ -23792,28 +23934,36 @@
    ],
    "care": {
     "water": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says it is always safe to clean spinel with warm soapy water. No source on long soaking.",
+     "short": "GIA says it is always safe to clean spinel with warm soapy water.",
+     "sources": [
+      "https://www.gia.edu/spinel-care-cleaning"
+     ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says spinel is stable when exposed to light.",
+     "short": "GIA says spinel is stable when exposed to light.",
+     "sources": [
+      "https://www.gia.edu/spinel-care-cleaning"
+     ]
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "GIA says high heat can fade some spinel colors.",
+     "short": "GIA says high heat can fade some spinel colors.",
+     "sources": [
+      "https://www.gia.edu/spinel-care-cleaning"
+     ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says spinel is stable when exposed to chemicals.",
+     "short": "GIA says spinel is stable when exposed to chemicals.",
+     "sources": [
+      "https://www.gia.edu/spinel-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -23836,10 +23986,12 @@
      ]
     },
     "cleaning": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says ultrasonic and steam are usually safe unless the stone has fractures.",
+     "short": "GIA says ultrasonic and steam are usually safe unless the stone has fractures.",
+     "sources": [
+      "https://www.gia.edu/spinel-care-cleaning"
+     ]
     },
     "soak": {
      "rating": "unknown",
@@ -24082,10 +24234,12 @@
      ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says ruby resists light under normal wear.",
+     "short": "GIA says ruby resists light under normal wear.",
+     "sources": [
+      "https://www.gia.edu/ruby-care-cleaning"
+     ]
     },
     "heat": {
      "rating": "brief_only",
@@ -24096,10 +24250,12 @@
      ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "Untreated ruby holds up well, but GIA warns that mild acids such as lemon juice can damage dyed or filled stones, and boric acid etches any ruby.",
+     "short": "Untreated ruby holds up well, but GIA warns that mild acids such as lemon juice can damage dyed or filled stones, and boric acid etches any ruby.",
+     "sources": [
+      "https://www.gia.edu/ruby-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -24156,10 +24312,12 @@
      ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says sapphire resists light under normal wear.",
+     "short": "GIA says sapphire resists light under normal wear.",
+     "sources": [
+      "https://www.gia.edu/sapphire-care-cleaning"
+     ]
     },
     "heat": {
      "rating": "avoid",
@@ -24833,22 +24991,28 @@
      ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says tanzanite resists light under normal wear.",
+     "short": "GIA says tanzanite resists light under normal wear.",
+     "sources": [
+      "https://www.gia.edu/tanzanite-care-cleaning"
+     ]
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "GIA warns against very high heat and sudden temperature change.",
+     "short": "GIA warns against very high heat and sudden temperature change.",
+     "sources": [
+      "https://www.gia.edu/tanzanite-care-cleaning"
+     ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "GIA says tanzanite resists common chemicals, but hydrochloric and hydrofluoric acids attack it.",
+     "short": "GIA says tanzanite resists common chemicals, but hydrochloric and hydrofluoric acids attack it.",
+     "sources": [
+      "https://www.gia.edu/tanzanite-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -25305,10 +25469,12 @@
      ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says chemicals affect topaz only very slightly.",
+     "short": "GIA says chemicals affect topaz only very slightly.",
+     "sources": [
+      "https://www.gia.edu/topaz-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -25432,30 +25598,36 @@
    ],
    "care": {
     "water": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA calls warm soapy water the best way to clean tourmaline. No source on long soaking.",
+     "short": "GIA calls warm soapy water the best way to clean tourmaline.",
+     "sources": [
+      "https://www.gia.edu/tourmaline-care-cleaning"
+     ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says tourmaline is generally stable to light. Color added by irradiation can fade in bright light.",
+     "short": "GIA says tourmaline is generally stable to light.",
+     "sources": [
+      "https://www.gia.edu/tourmaline-care-cleaning"
+     ]
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "Tourmaline becomes charged when heated (pyroelectric). No care advice on heat is given.",
-     "short": "Tourmaline becomes charged when heated (pyroelectric).",
+     "rating": "avoid",
+     "reason": "GIA says heat can damage tourmaline and sudden temperature change can fracture it.",
+     "short": "GIA says heat can damage tourmaline and sudden temperature change can fracture it.",
      "sources": [
-      "https://www.gemsociety.org/article/tourmaline-jewelry-and-gemstone-information/"
+      "https://www.gia.edu/tourmaline-care-cleaning"
      ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says chemicals do not affect tourmaline.",
+     "short": "GIA says chemicals do not affect tourmaline.",
+     "sources": [
+      "https://www.gia.edu/tourmaline-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -25478,10 +25650,12 @@
      ]
     },
     "cleaning": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "GIA does not recommend ultrasonic or steam cleaners for tourmaline.",
+     "short": "GIA does not recommend ultrasonic or steam cleaners for tourmaline.",
+     "sources": [
+      "https://www.gia.edu/tourmaline-care-cleaning"
+     ]
     },
     "soak": {
      "rating": "unknown",
@@ -26764,22 +26938,28 @@
      ]
     },
     "sun_light": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says sapphire resists light under normal wear.",
+     "short": "GIA says sapphire resists light under normal wear.",
+     "sources": [
+      "https://www.gia.edu/sapphire-care-cleaning"
+     ]
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says sapphire resists heat under normal wear. Filled stones need more care.",
+     "short": "GIA says sapphire resists heat under normal wear.",
+     "sources": [
+      "https://www.gia.edu/sapphire-care-cleaning"
+     ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "Untreated sapphire holds up well, but GIA warns that mild acids such as lemon juice can damage dyed or filled stones, and boric acid etches any sapphire.",
+     "short": "Untreated sapphire holds up well, but GIA warns that mild acids such as lemon juice can damage dyed or filled stones, and boric acid etches any sapphire.",
+     "sources": [
+      "https://www.gia.edu/sapphire-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -26855,10 +27035,12 @@
      ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says chemicals affect topaz only very slightly.",
+     "short": "GIA says chemicals affect topaz only very slightly.",
+     "sources": [
+      "https://www.gia.edu/topaz-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -27683,10 +27865,12 @@
      ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "brief_only",
+     "reason": "Untreated sapphire holds up well, but GIA warns that mild acids such as lemon juice can damage dyed or filled stones, and boric acid etches any sapphire.",
+     "short": "Untreated sapphire holds up well, but GIA warns that mild acids such as lemon juice can damage dyed or filled stones, and boric acid etches any sapphire.",
+     "sources": [
+      "https://www.gia.edu/sapphire-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -27763,10 +27947,12 @@
      ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says chemicals affect topaz only very slightly.",
+     "short": "GIA says chemicals affect topaz only very slightly.",
+     "sources": [
+      "https://www.gia.edu/topaz-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",
@@ -27984,16 +28170,20 @@
      ]
     },
     "heat": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "avoid",
+     "reason": "GIA says heat can change the color of some zircon.",
+     "short": "GIA says heat can change the color of some zircon.",
+     "sources": [
+      "https://www.gia.edu/zircon-care-cleaning"
+     ]
     },
     "chemicals": {
-     "rating": "unknown",
-     "reason": "None of our sources cover this yet.",
-     "short": "None of our sources cover this yet.",
-     "sources": []
+     "rating": "ok",
+     "reason": "GIA says zircon is stable when exposed to chemicals.",
+     "short": "GIA says zircon is stable when exposed to chemicals.",
+     "sources": [
+      "https://www.gia.edu/zircon-care-cleaning"
+     ]
     },
     "salt": {
      "rating": "unknown",

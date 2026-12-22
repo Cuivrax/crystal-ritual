@@ -63,7 +63,7 @@ White jade is jade in white to cream, most often nephrite from Hetian in western
 | Sun | Brief only (a risk for treated jadeite) |
 | Heat | Avoid |
 | Salt | Unknown |
-| Toxic to handle | Unknown in our care data. No known health risk in wearing or handling nephrite |
+| Toxic to handle | Unknown. No known health risk in wearing or handling nephrite |
 | Common fakes | Glass, quartzite, marble, serpentine, bleached and resin-filled jadeite |
 | Price range | Very wide. Top mutton fat can rival fine jadeite. Loose white jadeite ovals about $26 to $66 (see Price Guide) |
 | Birthstone | None on the modern list |
@@ -149,7 +149,7 @@ We use the same five labels on every stone.
 
 - **Natural, untreated.** White nephrite as it came from the river or mine, polished and perhaps waxed. In jadeite this is "Type A," wax only, a traditional finish serious buyers accept.
 - **Natural, treated.** "Type B" jadeite is soaked in acid, which lightens the color, then filled with wax or polymer resin. Acid can leave it brittle and resin can discolor, so it may look worse within a few years. "Type C" is also dyed. Type B is hard to detect, often sold without disclosure and worth a small fraction of Type A.
-- **Lab-grown.** General Electric grew green and lavender jadeite in the lab as an experiment, and a 1987 study reported no plans for commercial production. GE has not released synthetic jadeite commercially to date, and nephrite has not yet been synthesized. We found no reference source describing lab-grown white jade sold in the US.
+- **Lab-grown.** General Electric grew green and lavender jadeite in the lab as an experiment, and a 1987 study reported no plans for commercial production. GE has not released synthetic jadeite commercially to date, and nephrite has not yet been synthesized.
 - **Imitation.** Glass and plastic in jade style are abundant, and errors and deception are common. GIA has reported a block of marble submitted as jadeite rough, and notes quartzite imitations in the same market.
 - **Trade names.** "Korean jade" covers glass, soapstone and serpentine, and "Manchurian jade" is soapstone. Names like Mexican jade generally refer to other minerals, and the US Federal Trade Commission's 2018 jewelry guides call such wrong names potentially deceptive.
 
@@ -176,7 +176,7 @@ No. Experts need the stone and their instruments, and quartzite, milky quartz, m
 - **Chemicals.** Brief only. Warm acids can affect jade, and acid treatments may weaken some pieces.
 - **Salt.** Unknown. We found no reference source on salt and jade, so skip the salt bowl some guides suggest.
 - **Scratches.** Brief only. Jade scratches but resists chipping. A pouch of its own is our habit, not a sourced rule.
-- **Toxicity.** Unknown in our care data. As background, wearing nephrite jewelry and handling rough or finished pieces poses no known health risk, while cutting dust is the known hazard, so lapidaries use a respirator and wet grinding. Do not cut or grind jade at home.
+- **Toxicity.** Unknown. As background, wearing nephrite jewelry and handling rough or finished pieces poses no known health risk, while cutting dust is the known hazard, so lapidaries use a respirator and wet grinding. Do not cut or grind jade at home.
 
 Check your exact bangle or carving in the [Care Checker](/tools/crystal-care-checker/), with the reason and source behind each rating.
 

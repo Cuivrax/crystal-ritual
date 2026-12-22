@@ -141,10 +141,10 @@ Some guides list allergies, skin rashes, blood sugar, fertility, circulation or 
 We use the same five labels on every stone. The name is the first thing to correct.
 
 - **Natural, untreated.** The material itself, colored by natural sulfide pigments. In 2014 most specimens were reported filled (see the next label), and we found no newer figure for the untreated share.
-- **Natural, treated.** The stone is porous. In 2014, GIA's *Gems & Gemology* reported that the porous rock is easily cut and polished and that most specimens are filled with a product called Opticon. We found no reference source on dyed or coated bumblebee stone.
-- **Lab-grown.** We found no reference source on a lab-made version.
-- **Imitation.** We found no reference source describing dyed or other stones sold as bumblebee jasper.
+- **Natural, treated.** The stone is porous. In 2014, GIA's *Gems & Gemology* reported that the porous rock is easily cut and polished and that most specimens are filled with a product called Opticon.
 - **Trade names.** "Bumblebee jasper" is a trade name that hides what the stone is, since it is not jasper or quartz. The 2018 study calls it Bumble Bee Stone, or BBS, and in 2014 it was also sold at the Tucson show as Eclipse "jasper." A piece sold under the jasper name can still be the real material.
+
+No gem reference we read reports a lab-grown or imitation version.
 
 Two checks you can do at home, and one you should never do.
 
@@ -164,8 +164,8 @@ Three questions to ask the seller. Has it been filled, stabilized, sealed or dye
 - **Heat.** Unknown. No source covers it yet.
 - **Acids and chemicals.** Avoid. It fizzes in dilute hydrochloric acid, and the retailer says to avoid acids.
 - **Salt.** Unknown. No source covers it yet.
-- **Cleaning.** Unknown in our data. A dry, soft cloth is the gentle choice until a source covers it.
-- **Storage.** Unknown in our data. Since calcite rates only 3, a separate soft pouch is the cautious choice.
+- **Cleaning.** Unknown. A dry, soft cloth is the gentle choice until a source covers it.
+- **Storage.** Unknown. Since calcite rates only 3, a separate soft pouch is the cautious choice.
 - **Toxicity.** Avoid. A retailer says it is safe to wear but contains arsenic and sulfur minerals. Do not ingest it or let children mouth it.
 
 ### Is Bumblebee Jasper Toxic?
@@ -185,7 +185,7 @@ Our guide to [toxic crystals](/care/toxic-crystals/) covers the other stones tha
 
 Keep it dry. Our Care Checker marks it Keep Dry, because a retailer advises against soaking or long water exposure for this soft, porous stone. Take a bumblebee ring or bracelet off before you wash your hands, shower or swim, and if a piece gets splashed, pat it dry at once.
 
-That rules out every water cleanse, from running water to a moon water jar. One guide calls it safe for indirect gem water, but our care data wins. Our care data marks it Keep Dry and Handle With Care, so it has no place near anything you drink, and our list of [crystals that can't go in water](/care/crystals-that-cant-go-in-water/) includes it for both reasons.
+That rules out every water cleanse, from running water to a moon water jar. One guide calls it safe for indirect gem water, but it is not worth the risk. Our Care Checker marks it Keep Dry and Handle With Care, so it has no place near anything you drink, and our list of [crystals that can't go in water](/care/crystals-that-cant-go-in-water/) includes it for both reasons.
 
 ### Can Bumblebee Jasper Go in the Sun?
 

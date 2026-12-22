@@ -218,7 +218,7 @@ A quick wash, yes. A soak, a salt bowl or a sunny windowsill, no. Moonlight, sou
 
 ## Price Guide
 
-This guide gives no dollar figures yet. Common opal is frequently cut as a gem and can command reasonable prices, while the best precious opals rival expensive diamonds per carat.
+Common opal is frequently cut as a gem and can command reasonable prices, while the best precious opals rival expensive diamonds per carat.
 
 - **Opal or chalcedony.** Chrysoprase ranks as the second most valuable chalcedony, so a stone should be priced as what it is.
 - **Form and grade.** At Haneti the better material becomes cabochons and some lower-grade rough becomes beads, so compare like with like.

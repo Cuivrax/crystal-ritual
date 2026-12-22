@@ -184,7 +184,7 @@ Yes, for washing. Clean it with mild detergent, warm water and a soft brush. For
 
 ### Can Chrysoprase Go in the Sun?
 
-Better not. Color in some chrysoprase is unstable, and prolonged sunlight can fade it. Dyed and natural European stones fade, while natural untreated Australian ones do not. You usually cannot tell which you have by eye, so our care data marks it Keep Out of Sun. A few guides suggest charging chrysoprase in strong midday sun. Here the care data wins, and the evening jewelry box is the safer habit.
+Better not. Color in some chrysoprase is unstable, and prolonged sunlight can fade it. Dyed and natural European stones fade, while natural untreated Australian ones do not. You usually cannot tell which you have by eye, so our Care Checker marks it Keep Out of Sun. A few guides suggest charging chrysoprase in strong midday sun. The evening jewelry box is the safer habit.
 
 ## Chrysoprase vs Look-Alikes
 
@@ -206,7 +206,7 @@ Aquaprase is a bluish green to turquoise chalcedony sold under that trade name s
 
 Chrysoprase is a valued chalcedony, yet rarely seen in mass-market jewelry, because stones of consistent color in standard sizes are hard to get in quantity. It turns up mostly in designer, limited-run and one-of-a-kind pieces. The 2026 GIA report found that the new Western Australian material has drawn connoisseurs despite its limited volume, especially in markets with an appetite for fine green translucent gems.
 
-What sets the price is mostly color, translucency and whether the color is natural. Chrysoprase runs from apple to olive green and from nearly opaque to nearly transparent, and very fine, highly saturated stones have been sold as "imperial jade," a far pricier gem. Origin claims matter too, since untreated Australian stones hold their color in sunlight while European ones can fade. Dyed green chalcedony is not chrysoprase at any price, so ask the questions above before you look at the tag. We give no price figures here, since the current listings we found did not make clear whether prices were per stone or per carat.
+What sets the price is mostly color, translucency and whether the color is natural. Chrysoprase runs from apple to olive green and from nearly opaque to nearly transparent, and very fine, highly saturated stones have been sold as "imperial jade," a far pricier gem. Origin claims matter too, since untreated Australian stones hold their color in sunlight while European ones can fade. Dyed green chalcedony is not chrysoprase at any price, so ask the questions above before you look at the tag. 
 
 **Next Step.** Choosing a stone for someone heartbroken? Compare the usual picks in [crystals for love](/crystals-for/love/).
 

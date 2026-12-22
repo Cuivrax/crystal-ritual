@@ -127,7 +127,7 @@ Worry stones, smooth stones with a shallow dip for the thumb, are made for exact
 
 **Classic.** [Smoky quartz](/stones/smoky-quartz/) is quartz turned brown by natural radiation acting on traces of aluminum. In 12th-century China, flat panes of it served as sunglasses, and a few were worn by judges in court to hide their expressions, a fitting past for a stone now sold for composure. One German shop sells it as a stone of grounding, calm and letting go, and a small point on the desk is the usual placement.
 
-**Care.** Heat lightens its color, and our care data rates strong sun as one to avoid, since UV light is often said to fade it too. Skip the sunny windowsill.
+**Care.** Heat lightens its color, and our Care Checker rates strong sun as one to avoid, since UV light is often said to fade it too. Skip the sunny windowsill.
 
 ### 3. Strawberry Quartz
 
@@ -157,7 +157,7 @@ Worry stones, smooth stones with a shallow dip for the thumb, are made for exact
 
 **Classic.** [Howlite](/stones/howlite/) is a white mineral with dark web-like veins, often dyed blue to imitate turquoise. It was first described in 1868, after miners at a gypsum quarry in Nova Scotia told the geologist Henry How about a new material that was making their work harder, as one dealer tells it, so its calm meaning is entirely modern. The same dealer repeats the belief that it calms an overactive mind.
 
-**Care.** It is soft and dissolves in dilute acids. Dyed pieces should skip harsh chemicals, ultrasonic cleaners and steam, a dealer guide adds. Our care data has no water rating for it yet.
+**Care.** It is soft and dissolves in dilute acids. Dyed pieces should skip harsh chemicals, ultrasonic cleaners and steam, a dealer guide adds. A dry cloth is the gentle way to clean it.
 
 ### 8. Moonstone
 

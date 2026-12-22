@@ -57,8 +57,6 @@ Scorpio has no single official birthstone, because birthstones belong to months 
 
 <!-- PHOTO HERO, charoite. Smithsonian NMNH, "Charoite". Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m36ce89eeff13746f4a7f70ebe8eee0725 . Record http://n2t.net/ark:/65665/30e8ff595-b0a6-4c11-8ecf-202e9de6a561 . License CC0 (Smithsonian Open Access), https://www.si.edu/openaccess . Credit line "Smithsonian National Museum of Natural History, CC0". Source images_candidates.csv, visual_check ok, visual_use hero ("museum polished charoite sphere on small stand, purple swirls"). The record's locality reads "Ruins of Arni, Russian Armenia", while our sources give the Chara River area of Russia as the only source of charoite, so check the record before use and keep the locality out of the caption. Alt text "Polished purple charoite sphere with swirling pattern on a small stand". -->
 
-<!-- PHOTO 2, beside "Beryl, the 1913 Stone". Smithsonian NMNH, "Beryl (var. green beryl)". Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m303e88c7b7325427587bbaae21f19b1e0 . Record http://n2t.net/ark:/65665/31c5c2879-4930-49a3-847f-eed010adfdfd . License CC0. Credit line "Smithsonian National Museum of Natural History, CC0". Source image_picks_new_stones.json (green-beryl), verdict hero ("pale green faceted gem, sharp, clean background, fills frame"). Alt text "Faceted pale green beryl, Smithsonian collection". -->
-
 ## Scorpio Stones at a Glance
 
 | | |
@@ -118,6 +116,8 @@ Modern guides go darker, with black obsidian, deep green malachite and purple ch
 
 ### Beryl, the 1913 Stone
 
+<!-- PHOTO 2, beside "Beryl, the 1913 Stone". Smithsonian NMNH, "Beryl (var. green beryl)". Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m303e88c7b7325427587bbaae21f19b1e0 . Record http://n2t.net/ark:/65665/31c5c2879-4930-49a3-847f-eed010adfdfd . License CC0. Credit line "Smithsonian National Museum of Natural History, CC0". Source image_picks_new_stones.json (green-beryl), verdict hero ("pale green faceted gem, sharp, clean background, fills frame"). Alt text "Faceted pale green beryl, Smithsonian collection". -->
+
 **Rarely Linked.** Modern Scorpio lists hardly mention [beryl](/stones/beryl/), though most of its varieties are familiar. Blue to blue-green beryl is [aquamarine](/stones/aquamarine/), golden beryl is heliodor, pink beryl is morganite, colorless beryl is goshenite, and green beryl colored by chromium or vanadium is emerald. Beryl rates 7.5 to 8 on the Mohs scale, but it is brittle and breaks along its cleavage. **Tradition.** Kunz notes that polished spheres of beryl were often preferred for crystal gazing (1913, page 180).
 
 ### November Stones for November Scorpios
@@ -157,7 +157,7 @@ The garnet is one place where old and new meet. One shop guide calls it "the mai
 
 ## Caring for Scorpio Stones
 
-These ratings come from our care data, the same data as the [Care Checker](/tools/crystal-care-checker/), which shows the reason and the source for each one.
+The [Care Checker](/tools/crystal-care-checker/) gives the reason and the source behind each rating.
 
 | Stone | Water | Sun | Heat | Worth Knowing |
 |---|---|---|---|---|
@@ -166,11 +166,11 @@ These ratings come from our care data, the same data as the [Care Checker](/tool
 | Obsidian | OK | Not Enough Data | Keep Away From Heat | Scratches and chips easily |
 | Unakite | Not Enough Data | Not Enough Data | Not Enough Data | Keep it away from abrasion and knocks |
 | Opal | Keep Dry | Not Enough Data | Keep Away From Heat | Sensitive to moisture and temperature |
-| Tourmaline | Not Enough Data | Not Enough Data | Not Enough Data | No cleavage, suits everyday wear |
+| Tourmaline | OK | OK | Keep Away From Heat | No cleavage, suits everyday wear |
 | Topaz | OK | Brief Only | Keep Away From Heat | Perfect cleavage. Some topaz fades in long sun |
 | Citrine | OK | Brief Only | Keep Away From Heat | Some citrine fades in prolonged intense light |
-| Green beryl | Not Enough Data | Not Enough Data | Brief Only | Brittle. Temperature changes can damage it |
-| Garnet | Not Enough Data | Not Enough Data | Not Enough Data | No care data yet |
+| Green beryl | OK | Not Enough Data | Brief Only | Brittle. Temperature changes can damage it |
+| Garnet | OK | OK | Not Enough Data | No steam cleaning. Fair to good toughness |
 
 Malachite is marked OK for sun because its green does not fade in light, but Keep Away From Heat because it is sensitive to heat, which also matters during jewelry repair and resizing. Topaz is marked Keep Away From Heat because vibration and heat could split it along its perfect cleavage, so skip steam cleaners.
 

@@ -143,9 +143,10 @@ We use the same five labels on every stone.
 
 - **Natural, untreated.** Laguna's reputation rests on its natural color, so a stone sold as Laguna should be untreated. It is fair to ask the seller to say so.
 - **Natural, treated.** Dyeing agate is ancient, common and usually stable, and should be disclosed. Agate is porous and readily accepts dye, and most of the spectacularly colored agates sold in the trade have been dyed.
-- **Lab-grown.** We found no reference source on lab-grown agate sold as Laguna.
 - **Imitation.** We found no reference source listing imitations of Laguna agate. The realistic risk is another agate, dyed or from another deposit, sold under the famous name.
 - **Trade names.** "Laguna lace agate" appears on bead and cabochon listings, sometimes described in pink, purple and blue. Cross describes Laguna by its fortifications, not by lace, so a blue "Laguna lace" bead deserves a question.
+
+No gem reference we read reports a lab-grown version.
 
 Three checks you can do at home, with their limits.
 
@@ -159,7 +160,7 @@ Ask the seller where the stone was mined, whether the color was dyed, and how th
 
 **Mineral Fact.** Agate has remarkable durability and is tough enough for most jewelry. A dealer's guide calls Lagunas hard and stable, Mohs 7, needing little care.
 
-- **Water.** Unknown. No reference source covers rinsing or soaking Laguna yet.
+- **Water.** Unknown.
 - **Cleaning.** OK. Occasionally, with a soft dry or slightly damp cloth.
 - **Sun.** Brief only. The rating rests on a dealer's display tip, to avoid mirrored light and use diffused LED lighting, so keep it off a sunny sill.
 - **Heat.** Unknown.
@@ -170,9 +171,9 @@ Ask the seller where the stone was mined, whether the color was dyed, and how th
 
 ### Can Laguna Agate Go in Water or Sun?
 
-A damp cloth, yes. A rinse or a soak, not by our data yet. Some crystal guides rinse agates under running water, but our Care Checker rates water as Unknown for Laguna because no reference source covers it, and our care data wins over the guides.
+A damp cloth, yes. A rinse or a soak, better not. Some crystal guides rinse agates under running water, but no gem reference covers it for Laguna.
 
-For sun, our care data says Brief only. One seller also advises keeping it out of direct sunlight, so a display under a lamp suits it better than a windowsill. Check your piece in the [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data with the reason and the source.
+For sun, our Care Checker says Brief only. One seller also advises keeping it out of direct sunlight, so a display under a lamp suits it better than a windowsill. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Laguna Agate vs Look-Alikes
 

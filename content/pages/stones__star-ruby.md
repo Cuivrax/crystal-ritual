@@ -58,12 +58,12 @@ A star ruby is a ruby, red corundum, cut as a smooth dome so that fine rutile ne
 | Star cause | Three sets of aligned rutile needles ("silk") |
 | Main sources | Mogok, Myanmar, and Sri Lanka |
 | Water | OK |
-| Sun | Unknown |
+| Sun | OK |
 | Heat | Brief only |
-| Chemicals | Unknown |
+| Chemicals | Brief Only |
 | Salt | Unknown |
 | Toxic to handle | No known toxicity risk |
-| Fragility | Unknown in our care data. Very hard, but fractures weaken any ruby |
+| Fragility | Unknown. Very hard, but fractures weaken any ruby |
 | Common fakes | Lab-grown star ruby, diffusion-made stars, glass. Heated ruby is treated, not fake |
 | Price range | Set by color, star quality, size and treatment, see the Price Guide |
 | Birthstone | July (ruby) on the modern US list |
@@ -164,9 +164,9 @@ Three questions for the seller. Is it natural or lab-grown? Is it heated, diffus
 **Mineral Fact.** At 9 on the Mohs scale, ruby is very hard, but GIA notes that significant surface-reaching fractures can threaten durability.
 
 - **Water.** OK. For ruby in general, the International Gem Society recommends warm water, detergent and a soft brush.
-- **Sun.** Unknown.
+- **Sun.** OK. GIA says ruby resists light under normal wear.
 - **Heat.** Brief only. The International Gem Society says high heat can damage rubies with many crystal inclusions, so tell your jeweler before any repair that uses heat.
-- **Chemicals.** Unknown. Skip harsh cleaners.
+- **Chemicals.** Brief Only. Untreated ruby holds up well, but GIA warns that mild acids such as lemon juice can damage dyed or filled stones, and boric acid etches any ruby. Skip harsh cleaners.
 - **Salt.** Unknown.
 - **Cleaning.** Brief only. Warm water, detergent and a soft brush. The International Gem Society warns that mechanical cleaning can remove oil treatments, so skip ultrasonic and steam on treated or filled stones.
 - **Storage.** OK. For ruby in general, the International Gem Society says its hardness of 9 and lack of cleavage suit everyday wear.
@@ -186,7 +186,7 @@ A short wash in warm, soapy water with a soft brush is the standard advice. Our 
 
 ## Price Guide
 
-No reliable US price figures are published for star rubies as a group, so this guide gives none. These are the factors gem references point to.
+No reliable US price figures are published for star rubies as a group. These are the factors gem references point to.
 
 - **Color.** GIA calls color the most significant factor in ruby value, with fine gems a pure, vibrant red to slightly purplish red.
 - **The star.** A centered star matters enough that the Rosser Reeves ruby was recut to center it. In a GIA study of a famous star sapphire, well-formed, compacted silk gave the star its symmetrical, sharply defined legs.

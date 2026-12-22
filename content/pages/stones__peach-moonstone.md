@@ -134,7 +134,7 @@ Some guides go further, claiming it regulates the menstrual cycle, eases menopau
 
 **Try This.** For a June birthday, give a peach moonstone pendant or earrings rather than a ring, with a card. Write what it is (feldspar with a glow made by layers about as thin as a wavelength of light) and one line of history, that in India it was a lovers' gift and sold only on a yellow cloth.
 
-**Safety.** Small tumbled stones and bead bracelets are not toys, so keep them away from small children and pets. One guide calls moonstone suitable for gemstone water, but our care data rates soaking Brief Only, so keep it out of anything you drink.
+**Safety.** Small tumbled stones and bead bracelets are not toys, so keep them away from small children and pets. One guide calls moonstone suitable for gemstone water, but our Care Checker rates soaking Brief Only, so keep it out of anything you drink.
 
 **What Research Says.** People are more likely to start goal-directed behavior right after a date that feels like a fresh start, such as a new week, month or year, according to three archival field studies of Google searches, gym visits and goal commitments ([Dai, Milkman and Riis, *Management Science*, 2014](https://doi.org/10.1287/mnsc.2014.1901)). The studies observed patterns rather than running an experiment, and none involved stones or moon phases.
 
@@ -189,7 +189,7 @@ A gemologist can confirm moonstone with a refractive index reading, a measure of
 
 ### Can Peach Moonstone Go in the Sun or Salt?
 
-The sun, yes. One seller warns against long direct sun, but GIA says moonstone is stable to light, and our care data follows GIA. A sill that turns hot is another matter. Salt is Not Enough Data, and a few hours in spring water, as one guide suggests, goes beyond Brief Only. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
+The sun, yes. One seller warns against long direct sun, but GIA says moonstone is stable to light, and our Care Checker follows GIA. A sill that turns hot is another matter. Leave salt out, and a few hours in spring water, as one guide suggests, goes beyond Brief Only. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Peach Moonstone vs Look-Alikes
 

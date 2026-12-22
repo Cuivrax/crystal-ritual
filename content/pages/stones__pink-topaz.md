@@ -201,7 +201,7 @@ Some pages say it eases stress or heals the emotions, claims that gem references
 - **Cleaning.** Brief Only. No ultrasonic or steam cleaners, since vibration and heat can split topaz.
 - **Heat.** Keep Away From Heat. High heat or sudden temperature changes can break it, so tell your jeweler it is topaz before any repair.
 - **Sun.** Brief Only. Long exposure to heat or sunlight can fade yellow to brown and reddish brown topaz.
-- **Chemicals.** Not Enough Data. GIA says topaz is affected only very slightly by chemicals.
+- **Chemicals.** OK. GIA says chemicals affect topaz only very slightly.
 - **Salt.** Not Enough Data. Skip salt bowls.
 - **Knocks and storage.** Brief Only. Prongs can stress the cleavage plane, so choose a protective setting for daily wear.
 - **Toxicity.** OK to wear and handle. Topaz has no known toxicity.

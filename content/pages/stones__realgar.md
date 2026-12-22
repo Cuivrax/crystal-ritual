@@ -188,7 +188,7 @@ Check any stone in your collection with the [Care Checker](/tools/crystal-care-c
 
 ## Price Guide
 
-Realgar is sold as a mineral specimen, and specimen prices depend on the piece, so this guide gives no figures. What the references do say helps you judge a piece.
+Realgar is sold as a mineral specimen, and specimen prices depend on the piece. What the references do say helps you judge a piece.
 
 - **Color.** Look for bright red with no yellow crust. Yellow means the specimen has already started turning into pararealgar, and the change keeps going.
 - **Transparency.** Realgar seldom occurs transparent, and minerals.net calls the rare transparent, lustrous crystals "masterpieces in mineral aesthetics." Most pieces are opaque or granular.

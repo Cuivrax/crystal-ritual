@@ -200,7 +200,7 @@ It can be, with care. One gem dealer says black opal is chosen by people who wan
 
 ## Price Guide
 
-What is black opal worth? It ranges more than almost any other gem, and we found no current US listings with clear, comparable prices, so this guide gives no figures. These are the things GIA says to compare.
+What is black opal worth? It ranges more than almost any other gem. These are the things GIA says to compare.
 
 - **Body tone.** Buyers usually prefer a dark background, and a cloudy or milky one lowers the value of any opal. For black opal, experts prefer an opaque body.
 - **Brightness.** Bright play of color beats faint play of color, and a stone that shows color from every angle is worth more.

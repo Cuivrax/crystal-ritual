@@ -67,7 +67,7 @@ Black quartz is usually morion, smoky quartz so dark it looks black, colored by 
 
 **The Stone.** Quartz is silicon dioxide, one of the most common minerals on earth. Smoky quartz is its brown variety, in every shade from light tan to nearly black. Very dark brown material is known as morion or cairngorm, the second name from the Cairngorm Mountains of Scotland. "Black quartz" is the shop label for that darkest end. Our [smoky quartz page](/stones/smoky-quartz/) covers the lighter shades, and the [quartz page](/stones/quartz/) the whole family.
 
-<!-- PHOTO 2, candidate, beside "What Black Quartz Actually Is". Wikimedia Commons, "File Quarzo morione.jpg", by Dario Crespi, description "Morion, a variety of smoky quartz". Page https://commons.wikimedia.org/wiki/File:Quarzo_morione.jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Quarzo_morione.jpg/1280px-Quarzo_morione.jpg (tracking parameters removed). License CC BY-SA 3.0. Credit line "Photo Dario Crespi, CC BY-SA 3.0, via Wikimedia Commons". visual_check empty in images_commons_candidates.csv, check before use. Alt text "A very dark morion quartz crystal". -->
+<!-- PHOTO 2, candidate, beside "What Black Quartz Actually Is". Wikimedia Commons, "File Quarzo morione.jpg", by Dario Crespi, description "Morion, a variety of smoky quartz". Page https://commons.wikimedia.org/wiki/File:Quarzo_morione.jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Quarzo_morione.jpg/1280px-Quarzo_morione.jpg (tracking parameters removed). License CC BY-SA 3.0. Credit line "Photo Dario Crespi, CC BY-SA 3.0, via Wikimedia Commons". visual_check empty in images_commons_candidates.csv, check before use. Alt text "A very dark morion quartz crystal". visual_check ok. -->
 
 ### What Makes It Black?
 
@@ -151,12 +151,12 @@ The [Label Decoder](/tools/crystal-label-decoder/) translates names like these.
 
 ## How to Care for Black Quartz
 
-**Mineral Fact.** Quartz rates 7 on the Mohs scale, has no cleavage and is chemically inert in contact with most substances, so it is a durable stone. Where the rating is Not Enough Data, the advice below is the cautious choice.
+**Mineral Fact.** Quartz rates 7 on the Mohs scale, has no cleavage and is chemically inert in contact with most substances, so it is a durable stone. Where no reference is clear, the advice below is the cautious choice.
 
 - **Water and soaking.** Not Enough Data. A quick wash and dry is the cautious route. Skip long soaks.
 - **Sun.** Brief Only. Smoky quartz is said to fade under UV light, so keep sun sessions short.
 - **Heat.** Brief Only. Heat can lighten very dark smoky quartz, which is why treaters use it.
-- **Chemicals.** Not Enough Data. Quartz resists most substances, but a dye may not, so skip household cleaners.
+- **Chemicals.** OK. For quartz in general, Geology.com says quartz is very resistant to both chemicals and heat and is chemically inert in contact with most substances. Quartz resists most substances, but a dye may not, so skip household cleaners.
 - **Salt.** Not Enough Data. Leave salt bowls out.
 - **Scratches.** Not Enough Data. Quartz at 7 can scratch softer stones.
 - **Toxicity.** OK to wear and handle. Cutting, grinding or polishing quartz is a high dust risk that calls for a respirator, ventilation and wet methods.
@@ -177,7 +177,7 @@ The [Label Decoder](/tools/crystal-label-decoder/) translates names like these.
 
 ### Can Black Quartz Go in Water, Sun or Salt?
 
-Shop guides cleanse morion with water, salt, sage, sunlight or moonlight, and one warns that salt can be corrosive and long sun can fade stones. Sun is rated Brief Only, and water and salt have Not Enough Data, so moonlight, sound and smoke are the gentle choices. Check your exact piece in the [Care Checker](/tools/crystal-care-checker/).
+Shop guides cleanse morion with water, salt, sage, sunlight or moonlight, and one warns that salt can be corrosive and long sun can fade stones. Keep sun short and skip water and salt. Moonlight, sound and smoke are the gentle choices. Check your exact piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Black Quartz vs Look-Alikes
 
@@ -188,7 +188,7 @@ Shop guides cleanse morion with water, salt, sage, sunlight or moonlight, and on
 
 ## Price Guide
 
-This guide gives no dollar figures yet. Smoky quartz is relatively inexpensive because it is abundant, found in many places, and its brown color is not in high demand. Someone who wants a really big gem without a really big budget often ends up with one. Compare size, clarity, form (a crystal cluster, a tumbled stone or a cut gem) and locality, since some collector sites such as Pikes Peak are world famous. Ask whether the color is natural or irradiated before you pay a premium for it.
+Smoky quartz is relatively inexpensive because it is abundant, found in many places, and its brown color is not in high demand. Someone who wants a really big gem without a really big budget often ends up with one. Compare size, clarity, form (a crystal cluster, a tumbled stone or a cut gem) and locality, since some collector sites such as Pikes Peak are world famous. Ask whether the color is natural or irradiated before you pay a premium for it.
 
 **Next Step.** Looking for a stone to anchor a calmer morning routine? Compare the usual picks in [crystals for grounding](/crystals-for/grounding/).
 

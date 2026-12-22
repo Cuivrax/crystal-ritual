@@ -146,10 +146,10 @@ Some sites list brain problems, recovery after a stroke, learning differences or
 We use the same five labels on every stone. Larvikite is mostly a question of names.
 
 - **Natural, untreated.** The usual case. One bead seller lists its larvikite treatment as natural.
-- **Natural, treated.** We found no reference source on dyed or coated larvikite sold in the US.
-- **Lab-grown.** We found no reference source on lab-grown larvikite.
 - **Imitation.** We found no reference source that documents glass or another material sold as larvikite. The usual mix-ups are names and labradorite, covered below.
 - **Trade names.** Blue Pearl Granite, Emerald Pearl, Royal Blue, Marina Pearl, Norwegian Moonstone and black moonstone (see above).
+
+No gem reference we read reports a treated or lab-grown version.
 
 ### Is Larvikite the Same as Labradorite?
 

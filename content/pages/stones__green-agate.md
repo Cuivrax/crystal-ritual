@@ -168,7 +168,7 @@ A gem lab can examine a stone more closely. Our [treated crystals guide](/real-o
 
 ### Can Green Agate Go in Water?
 
-Not by our data yet. Our [Care Checker](/tools/crystal-care-checker/) rates water, sun and salt Unknown for green agate. If your piece is dyed, a quick wipe is gentler than a soak. Our [cleansing guide](/care/how-to-cleanse-crystals/) lists methods that avoid water.
+Not by the gem references. Our [Care Checker](/tools/crystal-care-checker/) rates water, sun and salt Unknown for green agate. If your piece is dyed, a quick wipe is gentler than a soak. Our [cleansing guide](/care/how-to-cleanse-crystals/) lists methods that avoid water.
 
 ## Green Agate vs Look-Alikes
 
@@ -179,7 +179,7 @@ Not by our data yet. Our [Care Checker](/tools/crystal-care-checker/) rates wate
 
 ## Price Guide
 
-What is green agate worth? The International Gem Society says agate's value is generally quite modest, and that labor and artistry count for more than the raw material. We found no current US listings with clear, comparable prices for green agate, so this guide gives no figures. These are the things to compare.
+What is green agate worth? The International Gem Society says agate's value is generally quite modest, and that labor and artistry count for more than the raw material. These are the things to compare.
 
 - **Pattern.** Larger agates with distinctive, fine or landscape-like patterns command premium prices.
 - **Cut and origin.** Custom-cut pieces and stones from prized locations cost substantially more.

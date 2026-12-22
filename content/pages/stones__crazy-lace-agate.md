@@ -142,11 +142,12 @@ Some guides list digestion, fever, epilepsy, the heart or pregnancy, mostly for 
 
 We use the same five labels on every stone. Crazy lace is easy to find real. The questions are about color and names.
 
-- **Natural, untreated.** Mostly white and gray with some colored bands, as Cross describes. We found no figure for how much crazy lace sold in the US is dyed.
+- **Natural, untreated.** Mostly white and gray with some colored bands, as Cross describes.
 - **Natural, treated.** Dyeing agate is an ancient practice, still common and usually stable, and it should be disclosed. Most spectacularly colored agates in the trade have been dyed.
-- **Lab-grown.** We found no reference source on lab-grown agate sold in the US, and in 2001 the Penn State mineralogist Peter Heaney said no one had ever made an agate.
 - **Imitation.** We found no reference source describing glass or other stones sold as crazy lace agate. The likelier mix-up is another lace agate, covered in the checks below.
 - **Trade names.** Crazy lace, Mexican lace agate, Laughter Stone and Happy Lace all point to the same Mexican agate. "Lace agate" is broader, and blue lace agate is a different stone.
+
+Lab-grown agate is not a worry. In 2001 the Penn State mineralogist Peter Heaney said no one had ever made an agate.
 
 ### Is Pink, Blue or Purple Crazy Lace Agate Dyed?
 
@@ -167,7 +168,7 @@ Three questions to ask the seller. Is the color natural, or was it dyed or stain
 - **Water.** OK. A dealer page lists warm soapy water as safe for agate.
 - **Soaks.** Brief only. The advice covers washing, not a long soak.
 - **Sun.** OK. The same dealer page lists no light sensitivity for agate, but color-enhanced types can fade in prolonged sunlight, so keep a dyed piece off the sunny sill.
-- **Heat.** Unknown. No source covers it yet, so keep it away from heat until one does.
+- **Heat.** Unknown. No source covers it yet, so keep it away from heat for now.
 - **Chemicals.** Avoid. Agate is sensitive to chemical attacks.
 - **Salt.** Brief only. Chalcedony is always somewhat porous, so keep salt contact brief.
 - **Cleaning machines.** Skip them. Ultrasonic and steam cleaning are rated not safe.

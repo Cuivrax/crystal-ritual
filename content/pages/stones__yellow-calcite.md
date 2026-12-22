@@ -56,7 +56,7 @@ Yellow calcite is ordinary calcite, the calcium carbonate of limestone, chalk an
 | Heat | Not Enough Data |
 | Acids | No Chemicals |
 | Salt | Not Enough Data |
-| Toxic to handle | Not Enough Data in our care data. One gem reference lists no known toxicity for calcite in general, which dissolves in acids |
+| Toxic to handle | Not Enough Data. One gem reference lists no known toxicity for calcite in general, which dissolves in acids |
 | Common mix-ups | Citrine. Honey, golden and lemon calcite are the same mineral |
 | Price range | Modest, see the Price Guide |
 | Birthstone | None on the modern US list |
@@ -155,7 +155,7 @@ Ask the seller three things. Is this calcite or citrine? Has it been dyed or wax
 
 ## How to Care for Yellow Calcite
 
-**Mineral Fact.** One gem dealer says that at hardness 3, calcite suits only jewelry that avoids knocks or scratches, such as earrings and pendants. Most ratings below read Not Enough Data, so the cautious choice follows each one.
+**Mineral Fact.** One gem dealer says that at hardness 3, calcite suits only jewelry that avoids knocks or scratches, such as earrings and pendants. Calcite is soft and acids dissolve it, so the gentle choice comes first.
 
 - **Water and soaking.** Not Enough Data. Use a barely damp cloth, never a soak, and never let it freeze, since many calcite crystals hold tiny amounts of water.
 - **Sun.** Not Enough Data. One antique jeweler's guide lists calcite's natural colors as stable to light, and some crystal guides suggest morning sun to recharge it, while others warn of fading. A shelf out of direct sun costs nothing.
@@ -164,7 +164,7 @@ Ask the seller three things. Is this calcite or citrine? Has it been dyed or wax
 - **Salt.** Not Enough Data. Skip salt, the cautious choice.
 - **Cleaning.** Not Enough Data. The same guide says never ultrasonic and never steam. A soft brush and a barely damp cloth are the cautious choice.
 - **Storage.** Brief only. At hardness 3 with easy cleavage, it needs its own pouch.
-- **Toxicity.** Not Enough Data in our care data. The International Gem Society's toxicity table lists no known toxicity for calcite in general but notes that it dissolves in acids, stomach acid included. Keep it out of drinks.
+- **Toxicity.** Not Enough Data. The International Gem Society's toxicity table lists no known toxicity for calcite in general but notes that it dissolves in acids, stomach acid included. Keep it out of drinks.
 
 ### How to Clean Yellow Calcite at Home
 
@@ -175,7 +175,7 @@ Ask the seller three things. Is this calcite or citrine? Has it been dyed or wax
 
 ### Can Yellow Calcite Go in Water?
 
-Not for long. Our Care Checker shows Not Enough Data for water, so the cautious choice is a damp cloth, never a bowl. One French shop suggests an hour in a glass of water to cleanse it, which our data cannot back, and moon water, rain and salt water are out for the same reason. See [crystals that can't go in water](/care/crystals-that-cant-go-in-water/).
+Not for long. The cautious choice is a damp cloth, never a bowl. One French shop suggests an hour in a glass of water to cleanse it, which no gem reference backs, and moon water, rain and salt water are out for the same reason. See [crystals that can't go in water](/care/crystals-that-cant-go-in-water/).
 
 ### Why Vinegar, Lemon & Descalers Etch It
 

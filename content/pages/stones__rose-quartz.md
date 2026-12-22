@@ -177,7 +177,7 @@ They are different materials. Rose quartz is evenly pink and cloudy from microsc
 
 ### Does Rose Quartz Fade in the Sun?
 
-Common rose quartz is generally stable in light, so our Care Checker rates sun as OK. This is where our care data overrules several crystal guides, which warn that sunlight washes out the pink. GIA says rose quartz is generally stable when exposed to light and heat, and the more common rose quartzes lack the UV sensitivity of the rarer pink quartz.
+Common rose quartz is generally stable in light, so our Care Checker rates sun as OK. This is where our Care Checker overrules several crystal guides, which warn that sunlight washes out the pink. GIA says rose quartz is generally stable when exposed to light and heat, and the more common rose quartzes lack the UV sensitivity of the rarer pink quartz.
 
 The exception is real. Transparent, crystal-shaped pink quartz can lose its color rapidly under UV light, and its color is often unstable with heat or light. Pink quartz jewelry is best kept for evening wear and stored in the dark. If you own clear pink crystals, treat them that way.
 
@@ -185,7 +185,7 @@ What about the bracelet that paled in ten days? Fast fading does not fit common 
 
 ### Can Rose Quartz Go in Water?
 
-For a wash, yes. Some guides suggest rose quartz elixirs to drink or water for the skin, but our care data covers washing, not soaking, and it clears no stone for drinking water yet. Keep every stone out of your drink, read our [moon water guide](/rituals/moon-water/), and check your exact piece in the [Care Checker](/tools/crystal-care-checker/).
+For a wash, yes. Some guides suggest rose quartz elixirs to drink or water for the skin, but our Care Checker covers washing, not soaking, and it clears no stone for drinking water yet. Keep every stone out of your drink, read our [moon water guide](/rituals/moon-water/), and check your exact piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Rose Quartz vs Look-Alikes
 

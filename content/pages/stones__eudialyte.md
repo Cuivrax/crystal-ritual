@@ -117,7 +117,7 @@ No study has shown that eudialyte brings love, courage or protection, and nothin
 
 ### Should Eudialyte Go by the Bed?
 
-Guides often suggest eudialyte for sleep and put it under the pillow. The care data wins here. Because it is mildly radioactive, and the gem society advises keeping it enclosed, we suggest a shelf in a living area rather than a pillow or nightstand, especially for large pieces. Small jewelry is fine to wear by day.
+Guides often suggest eudialyte for sleep and put it under the pillow. Follow the gem references here. Because it is mildly radioactive, and the gem society advises keeping it enclosed, we suggest a shelf in a living area rather than a pillow or nightstand, especially for large pieces. Small jewelry is fine to wear by day.
 
 ## How to Use Eudialyte in Everyday Life
 

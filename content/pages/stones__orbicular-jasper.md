@@ -164,7 +164,7 @@ Three questions for the seller. Where was it mined? Has it been dyed or heated? 
 
 ## How to Care for Orbicular Jasper
 
-**Mineral Fact.** Jasper rates 7 on the Mohs scratch-hardness scale, where talc is 1 and quartz 7, and it is hardy enough for all jewelry uses. Most of our care data here is written for ocean jasper.
+**Mineral Fact.** Jasper rates 7 on the Mohs scratch-hardness scale, where talc is 1 and quartz 7, and it is hardy enough for all jewelry uses. Most of the care advice here is written for ocean jasper, the best-known orbicular kind.
 
 - **Water.** Brief only. A quick rinse is fine. Soaking is Brief only too, so no long soaks.
 - **Sun.** Brief only. Avoid prolonged exposure.
@@ -190,7 +190,7 @@ Briefly, yes. One gem dealer says ocean jasper is generally safe in water for sh
 
 ### Can Orbicular Jasper Go in the Sun?
 
-Briefly. Sun is Brief only in our care data, and some collectors keep dyed pieces out of strong sun, since dye can fade. A morning on the sill fits the rating, a summer in the window does not.
+Briefly. Keep sun short. Some collectors keep dyed pieces out of strong sun, since dye can fade. A morning on the sill fits the rating, a summer in the window does not.
 
 ### How to Cleanse Orbicular Jasper
 

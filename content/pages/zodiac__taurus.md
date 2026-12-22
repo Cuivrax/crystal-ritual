@@ -56,8 +56,6 @@ Taurus has no single official birthstone, because birthstones belong to months a
 
 <!-- PHOTO HERO, emerald. Smithsonian NMNH, "Beryl (var. emerald)", Muzo, Boyaca, Colombia. Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m329823f8befbd49c3a64720a1e0f16f73 . Record http://n2t.net/ark:/65665/387862164-40ea-4906-8d4a-2d4b1aeb38f8 . License CC0 (Smithsonian Open Access), https://www.si.edu/openaccess . Credit line "Smithsonian National Museum of Natural History, CC0". Source images_candidates.csv, visual_check ok, visual_use hero ("large emerald-cut green gem on white"). Not used on any other page yet. Alt text "Large emerald-cut emerald from Muzo, Colombia, Smithsonian collection". -->
 
-<!-- PHOTO 2, beside "Morganite & Kunzite". Smithsonian NMNH, "Spodumene (var. kunzite)", Pala (near), San Diego Co., California. Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3a73fa4fc03bd44ec885071601890247d . Record http://n2t.net/ark:/65665/3e89ae4eb-4fad-407d-bd66-9b49a86e4a6c . License CC0 (Smithsonian Open Access). Credit line "Smithsonian National Museum of Natural History, CC0". visual_check ok, visual_use hero ("violet-pink crystal lit on dark with blue glow"). Also used on crystals-for__love.md, so the photo pass may prefer another. Alt text "Violet-pink kunzite crystal from Pala, California". -->
-
 ## Taurus Stones at a Glance
 
 | | |
@@ -103,6 +101,8 @@ Taurus has two month colors, the diamond of April, best known colorless, and the
 **Widely Linked.** [Rhodonite](/stones/rhodonite/) is a pink manganese silicate mineral, often veined with black manganese oxides, rated 5.5 to 6.5 and usually untreated. It is easily confused with rhodochrosite, which is softer and fizzes in hydrochloric acid ([rhodonite vs rhodochrosite](/compare/rhodonite-vs-rhodochrosite/)). One German guide calls rhodonite "the main stone for Taurus."
 
 ### Morganite & Kunzite
+
+<!-- PHOTO 2, beside "Morganite & Kunzite". Smithsonian NMNH, "Spodumene (var. kunzite)", Pala (near), San Diego Co., California. Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3a73fa4fc03bd44ec885071601890247d . Record http://n2t.net/ark:/65665/3e89ae4eb-4fad-407d-bd66-9b49a86e4a6c . License CC0 (Smithsonian Open Access). Credit line "Smithsonian National Museum of Natural History, CC0". visual_check ok, visual_use hero ("violet-pink crystal lit on dark with blue glow"). Also used on crystals-for__love.md, so the photo pass may prefer another. Alt text "Violet-pink kunzite crystal from Pala, California". -->
 
 **Widely Linked.** [Morganite](/stones/morganite/) is the pink to orange-pink variety of beryl, the same mineral as emerald, colored by traces of manganese and rated 7.5 to 8. Light stones are often heated or irradiated to deepen the pink.
 
@@ -158,19 +158,19 @@ So the 1913 sapphire and the May emerald are both old Venus stones, and today's 
 
 ## Caring for Taurus Stones
 
-These ratings come from our care data, the same data as the [Care Checker](/tools/crystal-care-checker/), which shows the reason and the source for each one.
+The [Care Checker](/tools/crystal-care-checker/) gives the reason and the source behind each rating.
 
 | Stone | Water | Sun | Heat | Worth Knowing |
 |---|---|---|---|---|
 | Blue kyanite | Brief Only | Not Enough Data | Brief Only | Heat can pale it. Hardness varies by direction |
 | Rhodonite | OK | Not Enough Data | Not Enough Data | Cleavage, so handle it with care |
-| Morganite | OK | Not Enough Data | Not Enough Data | Hard and durable enough for daily wear |
-| Kunzite | Not Enough Data | Keep Out of Sun | Not Enough Data | Sunlight can fade the color |
+| Morganite | OK | OK | Keep Away From Heat | Hard and durable enough for daily wear |
+| Kunzite | OK | Keep Out of Sun | Keep Away From Heat | Sunlight can fade the color |
 | Rose quartz | OK | OK | OK | Generally stable in light and heat |
-| Emerald | Brief Only | Not Enough Data | Keep Away From Heat | Steam can remove fracture fillings. Fragile despite its hardness |
+| Emerald | Brief Only | Brief Only | Keep Away From Heat | Steam can remove fracture fillings. Fragile despite its hardness |
 | Malachite | Not Enough Data | OK | Keep Away From Heat | Soft. Avoid acids. Never in water you drink |
-| Diamond | Not Enough Data | Not Enough Data | Not Enough Data | Chemically resistant, though it has perfect cleavage |
-| Sapphire | Not Enough Data | Not Enough Data | Not Enough Data | Superb for everyday wear |
+| Diamond | OK | Not Enough Data | Brief Only | Chemically resistant, though it has perfect cleavage |
+| Sapphire | OK | OK | OK | Superb for everyday wear |
 
 A few notes behind the table. Emerald is marked Keep Away From Heat because steam cleaning can strip the oils and fillings in its fractures. Kunzite is marked Keep Out of Sun because sunlight can fade it, so it belongs in a drawer, not on a sunny sill. Malachite keeps its green in light but reacts with weak acids and dislikes heat.
 

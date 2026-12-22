@@ -170,13 +170,13 @@ The [Label Decoder](/tools/crystal-label-decoder/) translates topaz names like t
 
 ## How to Care for White Topaz
 
-**Mineral Fact.** Topaz rates 8 on the Mohs scale, but its toughness is poor because of its cleavage, and extreme pressure or sharp temperature changes might cause it to break. Where a rating is Not Enough Data, the notes below follow GIA's care guide for topaz.
+**Mineral Fact.** Topaz rates 8 on the Mohs scale, but its toughness is poor because of its cleavage, and extreme pressure or sharp temperature changes might cause it to break. The notes below follow GIA's care guide for topaz.
 
 - **Cleaning.** OK with a soft brush, mild detergent and warm water.
 - **Water and soaking.** Not Enough Data. Warm, soapy water works best for topaz, so a wash is fine. Skip long soaks.
 - **Heat.** Keep Away From Heat. High heat or sudden temperature changes can cause breaks, and the vibration and heat of ultrasonic and steam cleaners could split it.
 - **Sun.** Not Enough Data. Topaz color is generally stable to light, and the fading known for topaz concerns yellow to brown stones.
-- **Chemicals.** Not Enough Data. Topaz is affected only very slightly by chemicals. Take it off for household cleaners anyway.
+- **Chemicals.** OK. GIA says chemicals affect topaz only very slightly. Take it off for household cleaners anyway.
 - **Salt.** Not Enough Data. Leave salt bowls out.
 - **Knocks and storage.** Brief Only. It chips and cleaves easily, so store it wrapped.
 - **Toxicity.** OK to wear and handle. Topaz has no known toxicity.
@@ -199,7 +199,7 @@ Do it when the sparkle looks dull.
 
 ### Can White Topaz Go in Water, Sun or Salt?
 
-A quick wash, yes. Skip long soaks, salt bowls and hot windowsills, since soaking, salt and sun are rated Not Enough Data and heat is Keep Away From Heat. Shop guides suggest a brief rinse under the tap, moonlight, smoke or a singing bowl, and all of these spare it heat. Check your exact piece in the [Care Checker](/tools/crystal-care-checker/).
+A quick wash, yes. Skip long soaks, salt bowls and hot windowsills, since heat can crack topaz and no gem reference clears the rest. Shop guides suggest a brief rinse under the tap, moonlight, smoke or a singing bowl, and all of these spare it heat. Check your exact piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## White Topaz vs Look-Alikes
 
@@ -216,7 +216,7 @@ A quick wash, yes. Skip long soaks, salt bowls and hot windowsills, since soakin
 
 ## Price Guide
 
-This guide gives no dollar figures yet. Blue and colorless topaz are very affordable and widely available, and colorless topaz has a much lower value than the rare natural pink, red, orange and blue colors. Three things move the price.
+Blue and colorless topaz are very affordable and widely available, and colorless topaz has a much lower value than the rare natural pink, red, orange and blue colors. Three things move the price.
 
 - **Cut.** Cut is one of the most important factors in a topaz's appearance, so compare stones under the same light.
 - **Size and clarity.** Colorless topaz grows large and is often transparent, so big stones are within reach.

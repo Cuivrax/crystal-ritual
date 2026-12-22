@@ -87,7 +87,7 @@ Nevada Gem, a turquoise dealer, says high-grade Kingman stones are medium to dar
 
 Copper gives the blue, and iron taking the place of aluminum adds green. US mines typically produce slightly greenish blue stones.
 
-<!-- PHOTO 2, beside "What Color Is Kingman Turquoise?". Wikimedia Commons, "File Turquoise (Kingman Mining District, Arizona, USA).jpg", by James St. John. Page https://commons.wikimedia.org/wiki/File:Turquoise_(Kingman_Mining_District,_Arizona,_USA).jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Turquoise_%28Kingman_Mining_District%2C_Arizona%2C_USA%29.jpg/1280px-Turquoise_%28Kingman_Mining_District%2C_Arizona%2C_USA%29.jpg (tracking parameters removed). License CC BY 2.0, credit required. Credit line "Photo James St. John, CC BY 2.0, via Wikimedia Commons". Verdict ok in image_picks_new_stones.json ("tumbled blue pieces with black matrix"). Alt text "Tumbled blue turquoise pieces with black matrix from the Kingman Mining District, Arizona". -->
+<!-- PHOTO 2, beside "What Color Is Kingman Turquoise?". Wikimedia Commons, "File Turquoise (Kingman Mining District, Arizona, USA).jpg", by James St. John. Page https://commons.wikimedia.org/wiki/File:Turquoise_(Kingman_Mining_District,_Arizona,_USA).jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Turquoise_%28Kingman_Mining_District%2C_Arizona%2C_USA%29.jpg/1280px-Turquoise_%28Kingman_Mining_District%2C_Arizona%2C_USA%29.jpg (tracking parameters removed). License CC BY 2.0, credit required. Credit line "Photo James St. John, CC BY 2.0, via Wikimedia Commons". Verdict ok in image_picks_new_stones.json ("tumbled blue pieces with black matrix"). Alt text "Tumbled blue turquoise pieces with black matrix from the Kingman Mining District, Arizona". visual_check ok. -->
 
 ### Where It Comes From
 
@@ -179,9 +179,9 @@ Three checks at home, with their limits.
 
 ### Can Kingman Turquoise Get Wet?
 
-A quick wipe, yes. A shower, a swim or the dishes, no. Soap, detergents and cleaning solutions soak into turquoise and can turn it green, so take it off first. Check your piece in the [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data with the reason and the source.
+A quick wipe, yes. A shower, a swim or the dishes, no. Soap, detergents and cleaning solutions soak into turquoise and can turn it green, so take it off first. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
-**Where the beliefs and the care data disagree.** Some crystal guides cleanse turquoise in sunlight for hours or in salt water. Our care data rates sun, water and salt Brief only, so skip both. Moonlight keeps it dry, if you bring it in before the morning sun. Skip turquoise elixirs too, since it is porous, often filled with resin and contains copper.
+**Where the beliefs and the Care Checker disagree.** Some crystal guides cleanse turquoise in sunlight for hours or in salt water. Our Care Checker rates sun, water and salt Brief only, so skip both. Moonlight keeps it dry, if you bring it in before the morning sun. Skip turquoise elixirs too, since it is porous, often filled with resin and contains copper.
 
 ## Kingman Turquoise vs Look-Alikes
 

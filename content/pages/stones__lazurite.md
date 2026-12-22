@@ -205,7 +205,7 @@ A quick wash in warm, soapy water is fine, then dry it at once. Our [Care Checke
 
 ## Price Guide
 
-No reliable US price figures are published for lazurite, so this guide gives none. Value follows what the piece is.
+No reliable US price figures are published for lazurite. Value follows what the piece is.
 
 - **Color.** For lapis, the International Gem Society says purists want a deep, uniform blue that is almost all lazurite, while most buyers seek a moderate to generous sprinkling of golden pyrite.
 - **Origin.** Only Afghanistan and Pakistan yield the finest lapis in commercial quantities. Colorado material is fine but scarce, and Chilean lapis is a gray and blue mix.

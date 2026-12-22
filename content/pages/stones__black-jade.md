@@ -57,7 +57,7 @@ Black jade is jade, jadeite or nephrite, in colors so dark they read as black. M
 | Specific gravity (weight against water) | About 3.25 to 3.35 for black jadeite and 2.90 to 3.10 for black nephrite, per one gem dealer |
 | Where it comes from | Myanmar (Hpakan and Tawmaw) and Guatemala (Motagua valley) for black jadeite, British Columbia (Cassiar and Dease Lake), Wyoming (Granite Mountains), New Zealand and China for dark and black nephrite, per one gem dealer |
 | Common fakes | Dyed jade, dyed serpentine, dyed chalcedony sold as black onyx, obsidian, glass |
-| Water, sun, heat, salt, chemicals | Not Enough Data in our care data (see care for advice on jade in general) |
+| Water, sun, heat, salt, chemicals | Not Enough Data (see care for advice on jade in general) |
 | Toxic to handle | Not Enough Data |
 | Price range | From inexpensive beads to costly carvings (see Price Guide) |
 | Birthstone | None |
@@ -142,7 +142,7 @@ Ask the seller four things. Is this jadeite, nephrite or another stone? If jadei
 
 ## How to Care for Black Jade
 
-**Mineral Fact.** Our care data has no ratings for black jade yet, so every field reads Not Enough Data in the Care Checker. GIA's published advice for jade in general fills the gap. Jadeite (6.5 to 7 on the Mohs scale, the 1 to 10 scratch-hardness scale gemologists use) and nephrite (6 to 6.5) can be scratched but have exceptional toughness and resist chipping. Heat from a jeweler's torch can harm jade, warm acids can affect it, and jade itself is stable to light. Ultrasonic and steam cleaners are safe only for untreated jade, and since jade may be dyed, bleached, filled or coated, warm soapy water is always the safe choice.
+**Mineral Fact.** Black jade follows GIA's care advice for jade in general. Jadeite (6.5 to 7 on the Mohs scale, the 1 to 10 scratch-hardness scale gemologists use) and nephrite (6 to 6.5) can be scratched but have exceptional toughness and resist chipping. Heat from a jeweler's torch can harm jade, warm acids can affect it, and jade itself is stable to light. Ultrasonic and steam cleaners are safe only for untreated jade, and since jade may be dyed, bleached, filled or coated, warm soapy water is always the safe choice.
 
 ### How to Clean a Black Jade Bracelet at Home
 
@@ -156,7 +156,7 @@ If your "black jade" turns out to be serpentine, treat it more gently still. Cle
 
 ### Can Black Jade Go in Water, Salt or Sun?
 
-A quick wash in warm soapy water, yes. A salt soak has no rating, so skip it. Much black jade is dyed, and we found no reference source on how black dyes hold up in the sun, so the windowsill charge some shops suggest is not worth the risk. Check your piece in the [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data with the reason and the source.
+A quick wash in warm soapy water, yes. A salt soak has no rating, so skip it. Much black jade is dyed, and we found no reference source on how black dyes hold up in the sun, so the windowsill charge some shops suggest is not worth the risk. Check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Black Jade vs Look-Alikes
 
@@ -194,7 +194,7 @@ Black jade runs from inexpensive dyed beads to costly carvings. The biggest driv
 - George Frederick Kunz, *The Curious Lore of Precious Stones* (1913), pages 121 to 122, 245 and 382 to 383, [Project Gutenberg 57978](https://www.gutenberg.org/ebooks/57978), and *The Magic of Jewels and Charms* (1915), pages 358 to 359, [Project Gutenberg 66583](https://www.gutenberg.org/ebooks/66583)
 - Gerardo Ramirez and Sian L. Beilock, "Writing About Testing Worries Boosts Exam Performance in the Classroom," *Science* 331(6014), 211 to 213 (2011), [doi.org/10.1126/science.1199427](https://doi.org/10.1126/science.1199427)
 - 988 Suicide & Crisis Lifeline, [988lifeline.org](https://988lifeline.org/)
-- Care ratings from the Crystal & Ritual care data, built November 18, 2026
+- Care ratings from the Crystal & Ritual care data, updated December 22, 2026
 - Modern associations as described in popular crystal books and guides, rated on our five-facet scale, see [How We Rate](/sources/)
 
 Last reviewed November 2026.

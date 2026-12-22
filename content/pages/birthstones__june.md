@@ -52,8 +52,6 @@ The June birthstones are pearl, moonstone and alexandrite, the three stones the 
 
 <!-- PHOTO TO FIND, hero, pearl. No pearl photo in our image files is checked for hero use. The Smithsonian "Pearl" rows from the Mississippi River (for example record http://n2t.net/ark:/65665/35a103070-732d-41ef-8db6-29a324e08584) have visual_check ok but visual_use no (tiny pearls on pins with museum labels). Unchecked Commons lead, "File Pearl-variety hg.jpg" by Hannes Grobe/AWI, CC BY 3.0, credit required, https://commons.wikimedia.org/wiki/File:Pearl-variety_hg.jpg (pearls of several colors in an oyster shell). Check it before use, or plan an owner photo of a real cultured pearl strand. Never a generated image for a specific stone. -->
 
-<!-- PHOTO 2, beside "Moonstone, the Glowing Feldspar". Smithsonian NMNH, "Orthoclase (var. moonstone)", Myanmar. Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3eb18d67c99214166b78898950105aeeb . Record http://n2t.net/ark:/65665/3580f2e4d-96d0-4b7e-a94f-36991368a943 . License CC0 (Smithsonian Open Access), https://www.si.edu/openaccess . Credit line "Smithsonian National Museum of Natural History, CC0". Source images_candidates.csv, visual_check ok, visual_use secondary ("cabochon on fingertip with blue-white sheen, dark background"). Also used on crystals-for__love.md and stones__rainbow-moonstone.md. The Virginia albite moonstone (record http://n2t.net/ark:/65665/3b20c30b9-5238-4533-bf1b-16308b71c630, visual_use hero) is the other checked option but already appears on four pages. Alt text "Moonstone cabochon with a blue-white sheen held on a fingertip, from Myanmar, Smithsonian collection". -->
-
 <!-- PHOTO TO FIND, photo 3, beside "Alexandrite, Green by Day & Red by Lamplight". The Smithsonian alexandrite rows are all "doubt" or "wrong" (gray-green rough with no color change shown, or cat's-eye chrysoberyl). Unchecked Commons leads, "File Alexandrite 26.75cts.jpg" (CC BY-SA 3.0, credit required, a cushion cut shown in daylight and incandescent light) https://commons.wikimedia.org/wiki/File:Alexandrite_26.75cts.jpg , and "File Chrysobéryl var. alexandrite (Brésil) 1.jpg" by Parent Géry (CC0, a 2.8 cm crystal) https://commons.wikimedia.org/wiki/File:Chrysob%C3%A9ryl_var._alexandrite_(Br%C3%A9sil)_1.jpg . One stone photographed under two lights would teach the color change best. -->
 
 ## June Birthstones at a Glance
@@ -104,6 +102,8 @@ Natural pearls are now extreme rarities. In the wild, the International Gem Soci
 **The Story.** **Tradition.** White "was associated with the moon and with Monday and was represented by the pearl" (Kunz 1913, page 30), and Kunz called the pearl the "queen-gem," an emblem of "modesty and purity" (pages 69 to 70). In 1917 Pierre Cartier traded a double strand of natural pearls for a mansion on Fifth Avenue. Pearl is the gem of the 3rd and 30th anniversaries.
 
 ## Moonstone, the Glowing Feldspar
+
+<!-- PHOTO 2, beside "Moonstone, the Glowing Feldspar". Smithsonian NMNH, "Orthoclase (var. moonstone)", Myanmar. Image https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3eb18d67c99214166b78898950105aeeb . Record http://n2t.net/ark:/65665/3580f2e4d-96d0-4b7e-a94f-36991368a943 . License CC0 (Smithsonian Open Access), https://www.si.edu/openaccess . Credit line "Smithsonian National Museum of Natural History, CC0". Source images_candidates.csv, visual_check ok, visual_use secondary ("cabochon on fingertip with blue-white sheen, dark background"). Also used on crystals-for__love.md and stones__rainbow-moonstone.md. The Virginia albite moonstone (record http://n2t.net/ark:/65665/3b20c30b9-5238-4533-bf1b-16308b71c630, visual_use hero) is the other checked option but already appears on four pages. Alt text "Moonstone cabochon with a blue-white sheen held on a fingertip, from Myanmar, Smithsonian collection". -->
 
 **The Stone.** [Moonstone](/stones/moonstone/) is a variety of orthoclase, a feldspar. As it forms, orthoclase and albite separate into layers about as thin as a wavelength of light, and light scattered between them makes a glow that seems to float under the surface, called adularescence. Very thin layers glow blue, thicker ones white. The flashing white stones sold as "rainbow moonstone" are a different feldspar, labradorite, as our [rainbow moonstone page](/stones/rainbow-moonstone/) explains.
 
@@ -199,22 +199,22 @@ Only a gem lab, sometimes with X-rays, tells natural from cultured.
 
 ## How to Care for June Birthstones
 
-These ratings come from the same data as our [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data, with the reason and the source.
+Look up any other stone in our [Care Checker](/tools/crystal-care-checker/).
 
 | | Pearl | Moonstone | Alexandrite |
 |---|---|---|---|
-| Washing | Not Enough Data | OK. Warm soapy water | OK. Warm soapy water, soft brush |
+| Washing | Brief Only | OK. Warm soapy water | OK. Warm soapy water, soft brush |
 | Soaking | Not Enough Data | Brief Only | Brief Only |
-| Heat | Not Enough Data | Not Enough Data | Keep Away From Heat |
-| Chemicals | No Chemicals. Attacked by acids | Not Enough Data | Not Enough Data |
-| Cleaning | Not Enough Data | OK. Skip ultrasonic and steam | OK. Ultrasonic per its instructions |
+| Heat | Keep Away From Heat | Keep Away From Heat | Keep Away From Heat |
+| Chemicals | No Chemicals. Attacked by acids | Brief Only | Not Enough Data |
+| Cleaning | No Ultrasonic or Steam | OK. Skip ultrasonic and steam | OK. Ultrasonic per its instructions |
 | Knocks and storage | Not Enough Data | Handle Gently. Scratches, splits on impact | OK. Durable in any setting |
 
-Sun, salt and toxicity are Not Enough Data for all three.
+No gem reference covers salt for these three, so leave salt bowls out.
 
 ### Why Pearl Needs Different Care
 
-Pearl is organic and soft, so habits that suit a hard mineral can ruin it. Our data rates only chemicals so far, and GIA's published advice fills the gaps. Many chemicals and all acids damage pearl, as do hair spray, perfume, cosmetics and perspiration. High heat can burn or crack it, and heat from intense light can dry out the nacre.
+Pearl is organic and soft, so habits that suit a hard mineral can ruin it. GIA's advice for pearls is strict. Many chemicals and all acids damage pearl, as do hair spray, perfume, cosmetics and perspiration. High heat can burn or crack it, and heat from intense light can dry out the nacre.
 
 ### How to Clean a Pearl Ring or Strand at Home
 
@@ -232,7 +232,7 @@ Pearl is organic and soft, so habits that suit a hard mineral can ruin it. Our d
 3. Keep alexandrite away from high heat. GIA calls it stable in normal wear, but the International Gem Society warns of extreme heat, hence the Keep Away From Heat rating.
 4. Store each piece in its own soft pouch. At Mohs 8.5, alexandrite can scratch moonstone and pearl.
 
-**Where the beliefs and the care data disagree.** Some crystal guides leave pearls in salt water overnight or charge June stones in the sun. Our data has no salt or sun rating for any of the three, so skip both, and keep pearls away from hot, dry spots like a sunny dresser. For a cleansing ritual, moonlight or sound keeps all three dry.
+**Where the beliefs and the Care Checker disagree.** Some crystal guides leave pearls in salt water overnight or charge June stones in the sun. Skip both for pearls. GIA warns that perspiration and many chemicals damage nacre and that the heat of strong light can crack it, so keep them off a sunny dresser. For a cleansing ritual, moonlight or sound keeps all three dry.
 
 ## Sources
 
@@ -243,7 +243,7 @@ Pearl is organic and soft, so habits that suit a hard mineral can ruin it. Our d
 - Federal Trade Commission, Jewelry Guides, [16 CFR Part 23](https://govinfo.gov/content/pkg/CFR-2024-title16-vol1/pdf/CFR-2024-title16-vol1-part23.pdf), 2024 edition
 - IMA List of Minerals, July 2026 edition, [IMA CNMNC](https://cnmnc.units.it/)
 - George Frederick Kunz, *The Curious Lore of Precious Stones* (1913), pages 30, 54 to 55, 69 to 70, 97 to 98, 107, 315 to 321, 328 to 329, 335 and 346, [Project Gutenberg 57978](https://www.gutenberg.org/ebooks/57978), and *The Magic of Jewels and Charms* (1915), pages 19 to 20 and 402, [Project Gutenberg 66583](https://www.gutenberg.org/ebooks/66583)
-- Care ratings from the Crystal & Ritual care data, built November 18, 2026
+- Care ratings from the Crystal & Ritual care data, updated December 22, 2026
 - Modern associations as described in popular crystal books and guides, rated on our five-facet scale, see [How We Rate](/sources/)
 - [988 Suicide & Crisis Lifeline](https://988lifeline.org/), the official site
 

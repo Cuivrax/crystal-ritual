@@ -107,7 +107,7 @@ They are two different stones. Merlinite is chalcedony or opal with manganese de
 | Look | Black branches on a white, gray or translucent ground | Mottled black, gray and white, grainy |
 | Mohs hardness | About 7 (chalcedony), 5.5 to 6.5 (opal) | About 6 to 6.5, per dealers |
 | Where sellers say it comes from | New Mexico, now worked out | Madagascar, with smaller deposits in Alaska |
-| Our care data | Water OK, soaks brief | Water OK for washing, chemicals Avoid, store apart |
+| Our Care Checker | Water OK, soaks brief | Water OK for washing, chemicals Avoid, store apart |
 
 The same dealer guide says indigo gabbro is a fairly recent find from Madagascar, first sold as Mystic Merlinite and only later told apart from merlinite, and that it is also sold as Blizzard Stone. One bead dealer describes gabbro as mottled black, gray and white. More in our [indigo gabbro](/stones/indigo-gabbro/) guide.
 
@@ -161,7 +161,7 @@ Some shop guides say merlinite supports the heart, circulation or breathing, eas
 We use the same five labels on every stone.
 
 - **Natural, untreated.** Chalcedony or opal with manganese oxide dendrites that grew inside the stone.
-- **Natural, treated.** Dyeing is an ancient and common way to enhance chalcedony, usually stable, and it should be disclosed. Porous dendritic opal is occasionally stabilized with colorless resin, which should also be disclosed. Dyeing is not a documented commercial practice for dendritic opal. We found no reference source on dyed or painted dendrite patterns sold as merlinite.
+- **Natural, treated.** Dyeing is an ancient and common way to enhance chalcedony, usually stable, and it should be disclosed. Porous dendritic opal is occasionally stabilized with colorless resin, which should also be disclosed. Dyeing is not a documented commercial practice for dendritic opal.
 - **Lab-grown.** We found no reference source on lab-grown or glass merlinite. Synthetic or simulant dendritic opal is not a significant market concern.
 - **Imitation and mix-ups.** Mystic Merlinite is a natural rock, but not merlinite. Uninformed sellers also sometimes pass dendritic agate off as opal.
 - **Trade names.** Merlinite, Mystic Merlinite and Blizzard Stone are all trade names, and "moss opal" is a looser term for fine, mossy dendrites in opal.
@@ -176,7 +176,7 @@ None of these tells you whether a chalcedony was dyed, a question for a gem lab.
 
 ## How to Care for Merlinite
 
-**Mineral Fact.** Chalcedony needs no special care and is tough enough for all jewelry. Our care data rates merlinite as chalcedony.
+**Mineral Fact.** Chalcedony needs no special care and is tough enough for all jewelry. Our Care Checker rates merlinite as chalcedony.
 
 - **Water.** OK. Mild detergent, warm water and a soft brush. Keep soaks brief.
 - **Sun and chemicals.** Unknown. There is no reliable guidance yet, so skip harsh cleaners.
@@ -187,11 +187,11 @@ None of these tells you whether a chalcedony was dyed, a question for a gem lab.
 
 ### If Yours Is Dendritic Opal
 
-Treat it as opal. Our care data rates dendritic opal Brief only for water, soaks, heat, salt and chemicals, since opal is very sensitive to thermal shock. Skip long immersion, ultrasonic cleaners and steam. Mystic Merlinite gets mild soap and water, no harsh chemicals and storage apart from harder stones.
+Treat it as opal. Our Care Checker rates dendritic opal Brief only for water, soaks, heat, salt and chemicals, since opal is very sensitive to thermal shock. Skip long immersion, ultrasonic cleaners and steam. Mystic Merlinite gets mild soap and water, no harsh chemicals and storage apart from harder stones.
 
 ### Can Merlinite Go in Water?
 
-A quick wash, yes. A long soak, not by our data, which covers washing only. Dendritic opal deserves even less water than chalcedony. Check your exact piece in the [Care Checker](/tools/crystal-care-checker/), which shows OK, Brief Only, a warning that names the test such as Keep Dry, or Not Enough Data with the reason and the source.
+A quick wash, yes. A long soak, better not, which covers washing only. Dendritic opal deserves even less water than chalcedony. Check your exact piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Merlinite vs Look-Alikes
 

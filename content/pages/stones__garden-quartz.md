@@ -43,8 +43,6 @@ Garden quartz is clear or smoky quartz that grew around other minerals, often gr
 
 <!-- PHOTO HERO. Wikimedia Commons, "File Quartz with included chlorite (Brad, Transylvania, Romania) 3 (33830760773).jpg", by James St. John. Page https://commons.wikimedia.org/wiki/File:Quartz_with_included_chlorite_(Brad,_Transylvania,_Romania)_3_(33830760773).jpg . Image https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Quartz_with_included_chlorite_%28Brad%2C_Transylvania%2C_Romania%29_3_%2833830760773%29.jpg/1280px-Quartz_with_included_chlorite_%28Brad%2C_Transylvania%2C_Romania%29_3_%2833830760773%29.jpg (tracking parameters removed). License CC BY 2.0. Credit line "Photo James St. John, CC BY 2.0, via Wikimedia Commons". Checked as hero in image_picks_new_stones.json, pass 2 ("quartz crystals with green chlorite inclusions, close and clear"). It is a mineral specimen of chlorite-included quartz, not a piece sold as garden quartz, so caption it that way. Alt text "Quartz crystals with green chlorite inclusions from Brad, Romania". -->
 
-<!-- PHOTO 2, beside "Garden Quartz vs Phantom Quartz", optional. Wikimedia Commons, "File Quartz-Chlorite-Group-178959.jpg", by Robert M. Lavinsky. Page https://commons.wikimedia.org/wiki/File:Quartz-Chlorite-Group-178959.jpg . Image https://upload.wikimedia.org/wikipedia/commons/d/d4/Quartz-Chlorite-Group-178959.jpg (tracking parameters removed). License CC BY-SA 3.0. Credit line "Photo Robert M. Lavinsky, CC BY-SA 3.0, via Wikimedia Commons". Verdict ok in image_picks_new_stones.json ("quartz cluster with green chlorite, subtle"). Alt text "Quartz crystal cluster with green chlorite". -->
-
 ## Garden Quartz Quick Facts
 
 | Fact | Garden quartz |
@@ -91,6 +89,8 @@ In a 2023 *Gems & Gemology* note, Nathan Renfro described quartz from Larimer Co
 Smoky garden quartz is the same thing in a brown host crystal. Smoky quartz runs from pale beige to deep brown, and its color appears to be caused by natural radioactivity. The inclusions are the same, seen through a tinted window.
 
 ### Garden Quartz vs Phantom Quartz
+
+<!-- PHOTO 2, beside "Garden Quartz vs Phantom Quartz", optional. Wikimedia Commons, "File Quartz-Chlorite-Group-178959.jpg", by Robert M. Lavinsky. Page https://commons.wikimedia.org/wiki/File:Quartz-Chlorite-Group-178959.jpg . Image https://upload.wikimedia.org/wikipedia/commons/d/d4/Quartz-Chlorite-Group-178959.jpg (tracking parameters removed). License CC BY-SA 3.0. Credit line "Photo Robert M. Lavinsky, CC BY-SA 3.0, via Wikimedia Commons". Verdict ok in image_picks_new_stones.json ("quartz cluster with green chlorite, subtle"). Alt text "Quartz crystal cluster with green chlorite". visual_check ok. -->
 
 They overlap, but they are not the same. Phantom quartz is rock crystal with the outline of an earlier crystal inside it, left when minerals such as clinochlore coated the crystal's faces before it grew on. Garden quartz is about scenes, clumps and veils rather than an outline. Many pieces show both, like the Colorado quartz with its clinochlore spheres sitting on phantom planes. One blog even gives phantom quartz as another name for garden quartz, which goes too far, since a piece with no outline inside is not a phantom. See [phantom quartz](/stones/phantom-quartz/).
 
@@ -160,7 +160,7 @@ Three questions for the seller. Is it natural quartz, and where was it mined? Wh
 
 **Mineral Fact.** Quartz rates 7 on the Mohs scale of scratch hardness (talc is 1, diamond 10) and is chemically inert in contact with most substances. The chlorite inside rates only 2 to 3.
 
-- **Water.** Not Enough Data. A shop guide says it can be rinsed because quartz rates 7, but hardness is about scratches, not water, and our care data has no water rating for garden quartz yet. A damp cloth is the cautious choice.
+- **Water.** Not Enough Data. A shop guide says it can be rinsed because quartz rates 7, but hardness is about scratches, not water. A damp cloth is the cautious choice.
 - **Sun.** Not Enough Data. Keep it off the sunny windowsill, the cautious choice.
 - **Heat.** Brief Only. Quartz is very resistant to heat, but keep it away from candles, radiators and car dashboards.
 - **Chemicals.** OK. Plain mild soap is all it needs.
@@ -204,7 +204,7 @@ Rock crystal, clear quartz, is common and has little intrinsic value except in v
 - A. Ariga and A. Lleras, *Cognition* 118(3), 2011, [doi.org/10.1016/j.cognition.2010.12.007](https://doi.org/10.1016/j.cognition.2010.12.007)
 - 988 Suicide & Crisis Lifeline, [988lifeline.org](https://988lifeline.org/)
 - American Gem Society, [Birthstones](https://www.americangemsociety.org/birthstones/), and the IMA List of Minerals, July 2026 edition, from the official site of the [IMA Commission on New Minerals, Nomenclature and Classification](https://cnmnc.units.it/)
-- Care ratings from the Crystal & Ritual care data, built November 18, 2026
+- Care ratings from the Crystal & Ritual care data, updated December 22, 2026
 - Modern associations and seller claims as described in popular crystal books and guides, rated on our five-facet scale, see [How We Rate](/sources/)
 
 Last reviewed November 2026.

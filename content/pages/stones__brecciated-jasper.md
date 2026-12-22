@@ -132,8 +132,9 @@ Some pages list digestion, period pain, joints, pregnancy, muscle gain for bodyb
 - **Natural, untreated.** A natural rock. The broken look is the stone, not damage.
 - **Natural, treated.** In jasper in general, dyeing is common and stable, and heating, which changes the color, is common, stable and undetectable. One dealer says jasper is sometimes dyed to look like lapis lazuli. How often brecciated jasper itself is treated is not documented.
 - **Lab-grown.** No lab-grown brecciated jasper is documented.
-- **Imitation.** None documented for this stone, though Pliny's glass jasper shows the idea is ancient.
 - **Trade name.** "Brecciated jasper" is an honest descriptive name. The wider jasper label is looser, and many stones called jasper in the trade are actually rhyolite or other rocks, according to one gem dealer.
+
+No gem reference we read reports an imitation, though Pliny's glass jasper shows the idea is ancient.
 
 ### How to Tell Brecciated Jasper From Look-Alikes
 
@@ -145,7 +146,7 @@ Three questions for the seller. Is it dyed? What fills the seams, quartz or calc
 
 ## How to Care for Brecciated Jasper
 
-**Mineral Fact.** Jasper rates 7 on the Mohs scratch-hardness scale, where talc is 1 and quartz 7, and jaspers are trouble free to care for and hardy enough for all jewelry uses. Our care data covers jasper in general more than this stone.
+**Mineral Fact.** Jasper rates 7 on the Mohs scratch-hardness scale, where talc is 1 and quartz 7, and jaspers are trouble free to care for and hardy enough for all jewelry uses. The advice here is for jasper in general.
 
 - **Water.** Not Enough Data for rinsing or soaking this stone itself.
 - **Sun.** Not Enough Data.
@@ -167,11 +168,11 @@ For a bracelet, take it off before the gym or yard work. One bead seller says ja
 
 ### Can Brecciated Jasper Go in Water?
 
-A damp-cloth wipe, yes. Beyond that, our care data has no rating, so the Care Checker shows Not Enough Data for a rinse or a soak. Some shop guides suggest running water, and one French shop suggests purifying it in distilled salt water. Salt is Not Enough Data too, so the care data wins and the salt stays out. Keep it out of drinking water and set it beside the glass, as in our [moon water guide](/rituals/moon-water/).
+A damp-cloth wipe, yes. No gem reference covers a rinse or a soak for this jasper, so stop there. Some shop guides suggest running water, and one French shop suggests purifying it in distilled salt water. Leave the salt out. Keep it out of drinking water and set it beside the glass, as in our [moon water guide](/rituals/moon-water/).
 
 ### Can Brecciated Jasper Go in the Sun?
 
-Our data cannot say yet. The same French shop recharges it in full sun on a quartz cluster, but how light affects brecciated jasper is not documented, so the Care Checker shows Not Enough Data. Moonlight or a singing bowl answers the question without risk. More in [how to cleanse crystals without damaging them](/care/how-to-cleanse-crystals/), and check your piece in the [Care Checker](/tools/crystal-care-checker/).
+No gem reference gives a clear answer. The same French shop recharges it in full sun on a quartz cluster, but how light affects brecciated jasper is not documented, so keep it in soft light. Moonlight or a singing bowl answers the question without risk. More in [how to cleanse crystals without damaging them](/care/how-to-cleanse-crystals/), and check your piece in the [Care Checker](/tools/crystal-care-checker/).
 
 ## Brecciated Jasper vs Look-Alikes
 

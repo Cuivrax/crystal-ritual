@@ -144,7 +144,7 @@ We use the same five labels on every stone.
 - **Natural, untreated.** Rare natural prasiolite from places like Susanville or Lower Silesia. It is not an important part of the market.
 - **Natural, treated.** Heated or irradiated amethyst. This is most prasiolite, and it is real quartz, not a fake. Treatments are common and accepted in fine gems, and what matters is that the seller tells you.
 - **Lab-grown.** Hydrothermal synthetic quartz comes in many greens, some leek-green like prasiolite, and it is sold as rough, cabochons, beads and faceted stones. Some of it is probably sold as prasiolite without disclosure.
-- **Imitation.** Dyed quartz. Quartz is one of the most frequently dyed gem materials, and some of it is dyed green. We found no reference report of glass sold as prasiolite in the US.
+- **Imitation.** Dyed quartz. Quartz is one of the most frequently dyed gem materials, and some of it is dyed green.
 - **Trade names.** "Green amethyst" is incorrect under the FTC guides. Some sellers also use vermarine or lime citrine for green quartz.
 
 Three checks you can do at home, with their limits.
@@ -173,7 +173,7 @@ Not always. Prasiolite is transparent green quartz. Chrysoprase is green chalced
 
 ### Can Prasiolite Go in the Sun?
 
-No, not for charging or for display. One French shop guide recommends one to two hours of sunlight to recharge prasiolite, "unlike amethyst." Our care data says the opposite and wins here, because Geology.com warns that strong sunlight over long periods can fade the green. A night of moonlight indoors is the gentler choice, brought in before sunrise.
+No, not for charging or for display. One French shop guide recommends one to two hours of sunlight to recharge prasiolite, "unlike amethyst." Our Care Checker says the opposite and wins here, because Geology.com warns that strong sunlight over long periods can fade the green. A night of moonlight indoors is the gentler choice, brought in before sunrise.
 
 ### Can Prasiolite Go in Water?
 
