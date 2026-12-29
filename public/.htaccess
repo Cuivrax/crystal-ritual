@@ -32,7 +32,7 @@ AddDefaultCharset UTF-8
   # Every page URL ends with a slash, /stones/amethyst becomes /stones/amethyst/.
   RewriteCond %{REQUEST_METHOD} =GET [OR]
   RewriteCond %{REQUEST_METHOD} =HEAD
-  RewriteCond %{REQUEST_URI} !\.[a-zA-Z0-9]{1,6}$
+  RewriteCond %{REQUEST_URI} !\.[a-zA-Z0-9]{1,12}$
   RewriteCond %{REQUEST_URI} !/$
   RewriteRule ^(.*)$ /$1/ [R=301,L]
 
