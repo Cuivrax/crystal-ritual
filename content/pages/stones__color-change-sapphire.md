@@ -34,8 +34,6 @@ sources:
 
 Color change sapphire is sapphire, the gem form of the mineral corundum, that looks blue to violet in daylight and turns purple to reddish purple under warm indoor light. Natural stones exist but usually change more gently. A bold shift, with blue and purple showing at the same time, is typical of lab-grown sapphire, which is made very inexpensively.
 
-<!-- PHOTO TO FIND, hero. Our image files have 0 color change sapphire rows, and the sapphire rows in images_commons_candidates.csv are jet engines and cars, never use them. What this page needs is one stone photographed twice, under daylight and under an incandescent bulb, side by side, so the reader sees the change. Ask a dealer for permission, or look for a CC0 or CC BY pair on Wikimedia Commons and log visual_check before use. Never use a generated image for a specific stone. Alt text suggestion "The same sapphire shown blue in daylight and purple under a warm lamp". -->
-
 ## Color Change Sapphire Quick Facts
 
 | Fact | Color change sapphire |

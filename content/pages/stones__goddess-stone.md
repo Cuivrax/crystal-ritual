@@ -28,8 +28,6 @@ sources:
 
 Goddess stone is a shop name, not a mineral, for natural stone lumps whose rounded curves recall a small female figure. Shops sell them as menalite, which sellers describe as a chalky, calcium-rich concretion, or as menilite, a gray to brown opal. The fertility and divine feminine meanings are modern beliefs.
 
-<!-- PHOTO TO FIND, hero. No goddess stone, menalite or menilite photo in images_candidates.csv, images_commons_candidates.csv or image_picks_new_stones.json (0 rows). One lead, a menilite photo by Didier Descouens, CC BY-SA 4.0, shown on the International Gem Society opal page (specimen from Plateau de Merdogne, Puy-de-Dôme, France). Search Wikimedia Commons for "Menilite Descouens", log file page, license and credit, and check visually. It shows menilite, not a figure-shaped goddess stone, so caption it as menilite. -->
-
 ## Goddess Stone Quick Facts
 
 | Fact | Goddess stone |

@@ -29,8 +29,6 @@ sources:
 
 An orange diamond is a diamond, crystallized carbon, whose orange color comes from defects linked to nitrogen in its crystal. Diamonds of pure orange, with no second color, are among the rarest of all fancy-color diamonds. Orange is also easy to produce by lab growth and by treatment, so the report matters more than the name.
 
-<!-- PHOTO TO FIND, hero. No orange diamond rows in images_candidates.csv, images_commons_candidates.csv or image_picks_new_stones.json. The only Smithsonian diamond candidate is a yellowish rough crystal, not orange. Search Smithsonian Open Access (CC0) and Wikimedia Commons for a faceted orange diamond with a clear license, and log file, license, credit and visual check before use. Never use a jeweler's product photo. -->
-
 ## Orange Diamond Quick Facts
 
 | Fact | Orange diamond |

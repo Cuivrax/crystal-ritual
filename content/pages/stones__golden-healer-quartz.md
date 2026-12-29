@@ -37,8 +37,6 @@ sources:
 
 Golden healer quartz is a trade name, not a mineral. Crystal sellers use it for clear quartz whose yellow to golden color comes from a thin film or filling of iron oxide, mostly the rusty mineral goethite. Crystal lovers call it a master healer and a confidence stone, which are modern beliefs. It is not citrine, and the gold can be polished or dissolved away.
 
-<!-- PHOTO TO FIND, hero. No golden healer photo in our image files. The Smithsonian CC0 file has 0 golden healer rows, and the only Wikimedia Commons candidate under this slug ("File 54 Sambaxé -Honoring OXUM", a carnival photo) is unrelated, never use it. Look for a real, licensed photo of a quartz point or cluster with a patchy yellow to orange iron oxide coating, ideally Arkansas quartz, log the license and the visual check, and caption it "quartz with an iron oxide coating, the material sold as golden healer". Never use a generated image for the stone itself. -->
-
 ## Golden Healer Quartz Quick Facts
 
 | Fact | Golden healer quartz |

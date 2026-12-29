@@ -3124,5 +3124,43 @@
   "source": "https://commons.wikimedia.org/wiki/File:Yellow_topaz_1.jpg",
   "title": "Yellow topaz 1",
   "author": "James St. John"
+ },
+ "white-sapphire": {
+  "license": "Canva Content License (used inside a Canva design)",
+  "credit": "",
+  "source": "Canva stock"
+ },
+ "polychrome-jasper": {
+  "license": "Canva Content License (used inside a Canva design)",
+  "credit": "",
+  "source": "Canva stock"
+ },
+ "blue-jade": {
+  "license": "CC BY 2.0",
+  "credit": "James St. John, CC BY 2.0, via Flickr",
+  "source": "https://www.flickr.com/photos/47445767@N05/49167533017",
+  "title": "Blue jadeitite Chinese incense burner",
+  "author": "James St. John"
+ },
+ "goddess-stone": {
+  "license": "CC BY 2.0",
+  "credit": "James St. John, CC BY 2.0, via Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Menilite_opal_nodule_(Upper_Miocene;_Pantano_Camarillas,_Agramón,_Spain)_1.jpg",
+  "title": "Menilite opal nodule 1",
+  "author": "James St. John"
+ },
+ "orange-diamond": {
+  "license": "CC0",
+  "credit": "GeoDIL, CC0, via Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Orange_Diamond_(GeoDIL_number_-_2728).jpg",
+  "title": "Orange Diamond",
+  "author": "GeoDIL"
+ },
+ "color-change-sapphire": {
+  "license": "CC BY-SA 3.0",
+  "credit": "Wiener Edelstein Zentrum, CC BY-SA 3.0, via Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Sapphire_colourchanging_1.40cts.jpg",
+  "title": "Sapphire colourchanging 1.40cts",
+  "author": "Wiener Edelstein Zentrum"
  }
 }

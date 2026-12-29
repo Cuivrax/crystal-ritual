@@ -49,8 +49,6 @@ sources:
 
 White sapphire is colorless corundum, the same mineral as blue sapphire and ruby, with a hardness of 9. It is sold mostly as a lower-cost alternative to diamond, and much of it is grown in a lab. Its meanings of purity and commitment are modern beliefs, and next to a diamond it shows a softer white glow with far less fire.
 
-<!-- PHOTO TO FIND. Hero, a faceted colorless sapphire, ideally next to a diamond in the same light. image_picks_new_stones.json has status "family_only" for white-sapphire (two Commons photos of blue synthetic sapphire, not white), and images_candidates.csv and images_commons_candidates.csv have no white sapphire row. Search Smithsonian Open Access for "Corundum colorless" or "sapphire colorless" and Wikimedia Commons for "colorless sapphire" or "white sapphire", then log the file, license and credit with a visual check. Never use a stock photo labeled white sapphire without checking it, since a colorless stone in a photo can be anything. -->
-
 ## White Sapphire Quick Facts
 
 | Fact | White sapphire |

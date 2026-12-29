@@ -42,8 +42,6 @@ sources:
 
 Polychrome jasper is a many-colored jasper, an opaque, fine-grained form of quartz, mined in Madagascar and named for its earthy reds, browns, yellows and creams, since polychrome means "many colors." It is also sold as desert jasper. Crystal lovers use it for grounding, calm and creative stamina, which are modern beliefs, and it is affordable and easy to care for.
 
-<!-- PHOTO TO FIND, hero. Our image files have 0 polychrome jasper rows (images_candidates.csv, images_commons_candidates.csv, and image_picks_new_stones.json lists polychrome-jasper with status none). Ideal hero, a polished polychrome jasper egg or palm stone showing red, ochre, cream and gray bands, in bright daylight. Search Wikimedia Commons for "polychrome jasper" and "desert jasper Madagascar", confirm license, credit and that the label says Madagascar, and log a visual check before use. Do not use a generic "jasper" photo, since many multicolored jaspers from other places look similar. Alt text suggestion "A polished polychrome jasper egg with red, ochre and cream bands". -->
-
 ## Polychrome Jasper Quick Facts
 
 | Fact | Polychrome jasper |

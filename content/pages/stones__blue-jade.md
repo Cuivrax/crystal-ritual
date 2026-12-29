@@ -39,8 +39,6 @@ sources:
 
 Blue jade is jade in a blue to blue-green color, and the best-documented kind is rare blue jadeite from Guatemala, called Olmec blue in the trade. Crystal guides tie it to calm, patience and peaceful speech. The honest note is that natural blue jade is rare, so a cheap, vivid blue bead deserves questions about dye.
 
-<!-- PHOTO TO FIND, hero. No blue jade photo in our image files has a visual check. images_candidates.csv (Smithsonian CC0) has 0 blue jade rows, image_picks_new_stones.json has no blue-jade entry, and every blue-jade row in images_commons_candidates.csv is unrelated (a "Blue Jade Vine" plant by Thomas Tunsch and "Blue Jade" maize by Amada44), never use them. Leads to check, museum open-access photos of Olmec jadeite objects in blue-green jadeite, or a licensed photo of Guatemalan blue jadeite rough or a cabochon, captioned with what the museum or seller says it is. Do not use a stock photo labeled blue jade without checking, since dyed jade, amazonite and blue glass look alike in photos. Log license, credit and visual_check before use. -->
-
 ## Blue Jade Quick Facts
 
 | Fact | Blue jade |
