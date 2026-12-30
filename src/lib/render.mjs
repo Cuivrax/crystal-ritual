@@ -17,10 +17,10 @@ export { intents, stonesIndex, stoneExtras };
 /** The checked hero of a page, src/assets/photos/<page id>/hero.* with its credit from picks.json. */
 export function pickedHero(page) {
   const pick = picks[page.id];
-  if (!pick || !pick.credit) return null;
+  if (!pick || !(pick.credit || pick.illustration)) return null;
   const path = ['jpg', 'jpeg', 'png', 'webp'].map((e) => `/src/assets/photos/${page.id}/hero.${e}`).find((p) => PHOTO_PATHS.has(p));
   if (!path) return null;
-  return { path, meta: PHOTO_FILES.get(path), credit: pick.credit, page: pick.page_url || null, license: pick.license || null, alt: pick.alt_text || (pick.visual ? pick.visual.split(/[;.]/)[0].trim() : '') };
+  return { path, meta: PHOTO_FILES.get(path), credit: pick.credit || null, caption: pick.illustration ? `${pick.caption}.` : null, page: pick.page_url || null, license: pick.license || null, alt: pick.alt_text || (pick.visual ? pick.visual.split(/[;.]/)[0].trim() : '') };
 }
 
 /** The checked "What It Is" photo of a stone page, src/assets/photos/<page id>/what.* with its caption from picks_what.json. */
@@ -42,13 +42,13 @@ export function photosOf(page) {
     if (p.hero && picked) {
       // The checked photo in site/photos wins over the note's own image.
       const alt = p.file && p.file.includes(`site/photos/${page.id}/hero`) && p.alt ? p.alt : picked.alt;
-      return { ...p, usable: true, image: null, page: picked.page, credit: picked.credit, caption: null, license: picked.license, alt, assetFile: picked.path, meta: picked.meta };
+      return { ...p, usable: true, image: null, page: picked.page, credit: picked.credit, caption: picked.caption || null, license: picked.license, alt, assetFile: picked.path, meta: picked.meta };
     }
     const asset = p.usable ? findPhotoFile(folder, p, PHOTO_PATHS) : null;
     return { ...p, assetFile: asset, meta: asset ? PHOTO_FILES.get(asset) : null };
   });
   if (picked && !list.some((p) => p.hero)) {
-    list.unshift({ role: 'hero', hero: true, usable: true, raw: '', page: picked.page, credit: picked.credit, license: picked.license, alt: picked.alt, assetFile: picked.path, meta: picked.meta });
+    list.unshift({ role: 'hero', hero: true, usable: true, raw: '', page: picked.page, credit: picked.credit, caption: picked.caption, license: picked.license, alt: picked.alt, assetFile: picked.path, meta: picked.meta });
   }
   return list;
 }

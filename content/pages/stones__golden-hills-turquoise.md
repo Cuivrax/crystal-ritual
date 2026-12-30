@@ -31,8 +31,6 @@ sources:
 
 Golden Hills turquoise is a trade name for bright blue stone with a lavender undertone, sold as turquoise. The jewelry trade magazine JCK has described it as turquoise from Kazakhstan, and one seller places its original mine in the Altyn-Tyube area there. No gem lab we could find documents the name or the material's makeup, so treat Golden Hills as a seller's label. The meanings attached to it are those of turquoise in general.
 
-<!-- PHOTO TO FIND, hero. No golden hills turquoise rows in images_candidates.csv, images_commons_candidates.csv or image_picks_new_stones.json. A product photo from a seller cannot be used. If the owner buys a piece, photograph it with the receipt that names the seller's stated mine and treatment. Never use a generic turquoise photo labeled Golden Hills. -->
-
 ## Golden Hills Turquoise Quick Facts
 
 | Fact | Golden Hills turquoise |

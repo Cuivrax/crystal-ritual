@@ -30,8 +30,6 @@ sources:
 
 Maligano jasper is a trade name, and its exact makeup is not documented by any gem lab or reference work we could find. It is sold as a brecciated jasper, a stone of broken and re-healed fragments, said to come from Sulawesi, Indonesia. Like jasper in general, it is linked with grounding and protection, which are modern beliefs.
 
-<!-- PHOTO TO FIND, hero. Our image files have 0 maligano jasper rows (images_candidates.csv, images_commons_candidates.csv and image_picks_new_stones.json). Do not use a generic jasper or brecciated jasper photo, since the point of the page is that the name covers a specific material. Options are a photo taken by the owner of a piece bought with its label, or written permission from a dealer. Alt text suggestion "Polished maligano jasper with red and orange fragments in gray and blue veins". -->
-
 ## Maligano Jasper Quick Facts
 
 | Fact | Maligano jasper |

@@ -32,8 +32,6 @@ sources:
 
 Caribbean calcite, also sold as Caribbean blue calcite, is a shop name for a soft blue and white stone that crystal sellers describe as calcite mixed with aragonite. Its exact makeup is not documented by a gem lab we could find, and sellers disagree even on where it is mined. Crystal lovers keep it for calm and gentle communication, a modern belief.
 
-<!-- PHOTO TO FIND, hero. No Caribbean calcite photo in our image files. images_candidates.csv (Smithsonian CC0) and images_commons_candidates.csv have 0 rows for it, and image_picks_new_stones.json has status "none". No museum or reference source shows the material. Best option, the owner's own photo of a piece whose seller names the minerals and the mine, captioned with what the seller says it is. Never use a stock photo tagged "Caribbean calcite" without checking it, since blue calcite, blue aragonite, larimar and dyed stones all look alike in a photo. -->
-
 ## Caribbean Calcite Quick Facts
 
 | Fact | Caribbean calcite |

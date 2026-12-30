@@ -1,6 +1,6 @@
 ---
 title: "Crystal Meanings A to Z with Photos & Real Facts"
-description: "Crystal meanings A to Z. What each stone really is, where its meaning comes from and how to care for it, with real photos and each belief labeled as one."
+description: "Crystal meanings A to Z. What each stone really is, where its meaning comes from and how to care for it, with photos and each belief labeled as one."
 h1: "Crystal Meanings A to Z with Photos & Real Facts"
 url: "/stones/"
 primary_keyword: "crystal meanings"

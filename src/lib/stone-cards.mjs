@@ -6,6 +6,7 @@
 import { stoneThumbs, stonesIndex, knownFor, stoneExtras, photosOf } from './render.mjs';
 import { figureHtml, cutoutHtml, CUTOUTS } from './images.mjs';
 import careData from '../data/care.json';
+import cutoutData from '../data/cutouts.json';
 import { ratingLabel } from './ui.mjs';
 
 // The care chip of a card, what a rinse does to the stone, when our sources cover it.
@@ -19,6 +20,10 @@ import { listNames } from './worldmap.mjs';
 
 export const firstSentence = (s) => (String(s).match(/^.*?[.!?](\s|$)/) || [s])[0].trim();
 export const fmtMohs = (m) => (m.min === m.max ? `${m.min}` : `${m.min} to ${m.max}`);
+
+// Stones shown by an illustration. Their card carries the cut-out, with its label.
+const drawn = (slug) => Boolean(cutoutData[slug]?.illustration);
+const DRAWN_LABEL = '<span class="cutout-label">Illustration</span>';
 
 let assetsCache = null;
 
@@ -51,7 +56,7 @@ export function stoneCard(slug, assets, { fallbackName = null } = {}) {
   const base = { slug, name, sheet, mohs: sheet?.mohs || null };
   if (p) {
     const top = knownFor(slug, 1).find((k) => k.facets >= 3) || null;
-    const photo = assets.thumbs.get(slug)?.card || null;
+    const photo = drawn(slug) && assets.cutouts.has(slug) ? null : assets.thumbs.get(slug)?.card || null;
     return { ...base, guide: true, url: p.url, line: firstSentence(p.data.description), top, photo, cutout: photo ? null : assets.cutouts.get(slug) || null };
   }
   const cutout = assets.cutouts.get(slug) || null;
@@ -78,7 +83,7 @@ export function fullCardHtml(c) {
     careChip(c.slug),
     c.top ? `<span class="mini-chip tone-lavender">${esc(c.top.label)}, ${esc(FACET_LABELS[c.top.facets])}</span>` : '',
   ].join('');
-  const media = c.photo || `<div class="atlas-cutout-box">${c.cutout || TILE_MARK}</div>`;
+  const media = c.photo || `<div class="atlas-cutout-box">${c.cutout || TILE_MARK}${c.cutout && drawn(c.slug) ? DRAWN_LABEL : ''}</div>`;
   return `${media}<div class="atlas-card-body"><h3><a class="stretched" href="${esc(c.url)}">${esc(c.name)}</a></h3><p>${esc(c.line)}</p>${chips ? `<div class="mini-chips">${chips}</div>` : ''}</div>`;
 }
 
@@ -90,7 +95,7 @@ export function miniCardHtml(c) {
   const chips = [
     careChip(c.slug),
   ].join('');
-  return `<div class="atlas-tile">${c.cutout || c.photo || TILE_MARK}</div><div class="atlas-card-body"><h3>${esc(c.name)}</h3>${dots}${c.fact ? `<p>${esc(c.fact)}</p>` : ''}${chips ? `<div class="mini-chips">${chips}</div>` : ''}</div>`;
+  return `<div class="atlas-tile">${c.cutout || c.photo || TILE_MARK}${c.cutout && drawn(c.slug) ? DRAWN_LABEL : ''}</div><div class="atlas-card-body"><h3>${esc(c.name)}</h3>${dots}${c.fact ? `<p>${esc(c.fact)}</p>` : ''}${chips ? `<div class="mini-chips">${chips}</div>` : ''}</div>`;
 }
 
 /** The card's <article>, with the stone's slug for the tests. */

@@ -994,6 +994,8 @@ body.theme-night { background: var(--night); color: var(--moon); }
 .atlas-tile, .atlas-cutout-box { display: flex; align-items: center; justify-content: center; padding: 12px; background: radial-gradient(circle at 50% 42%, #fff 0, var(--tile) 72%); }
 .atlas-tile { aspect-ratio: 16 / 9; }
 .atlas-cutout-box { aspect-ratio: 4 / 3; }
+.atlas-tile, .atlas-cutout-box { position: relative; }
+.cutout-label { position: absolute; right: 12px; bottom: 8px; font-size: 0.6875rem; line-height: 1.3; color: var(--muted-2); }
 .tile-mark { color: var(--tile-ink); opacity: 0.7; }
 .cutout { flex: none; display: flex; align-items: center; justify-content: center; }
 .cutout img { display: block; width: auto; height: auto; max-width: 128px; max-height: 112px; object-fit: contain; filter: saturate(1.12) contrast(1.05) brightness(1.03) drop-shadow(1.5px 0 0 #fff) drop-shadow(-1.5px 0 0 #fff) drop-shadow(0 1.5px 0 #fff) drop-shadow(0 -1.5px 0 #fff) drop-shadow(0 8px 10px rgba(43, 37, 55, 0.25)); }

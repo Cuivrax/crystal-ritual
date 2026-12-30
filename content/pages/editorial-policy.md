@@ -78,7 +78,7 @@ When a popular belief clashes with the care data, the care data wins and the pag
 
 AI tools help us gather sources, sort what crystal guides say and draft text. AI does not decide what is true. Every fact is checked against its reference source, every belief against the text it is attributed to, and the editor reviews each page before it goes live.
 
-A specific stone is always shown in a real, licensed photo, never a generated image. Illustrations for a mood or a ritual are labeled "Illustration".
+We show a stone in a real, licensed photo whenever a good one exists. A few stones sold under recent trade names have none we can use, so their page carries an illustration instead, labeled "Illustration". Use it for a general idea of the look, not to identify your own piece.
 
 ## Sources & Links
 

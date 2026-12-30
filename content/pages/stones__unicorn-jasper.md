@@ -24,8 +24,6 @@ sources:
 
 Unicorn jasper is a seller's name with no published definition. We found no gem lab, museum or mineral reference that describes it, so what the tag covers depends on the shop. If the stone is true jasper, it is an opaque, fine-grained quartz rock rated 7 on the Mohs hardness scale, which runs from 1 (softest) to 10 (hardest). Any meaning attached to the name is modern.
 
-<!-- PHOTO TO FIND, hero. No unicorn jasper or unicorn stone photo in images_candidates.csv, images_commons_candidates.csv or image_picks_new_stones.json (0 rows), and no reference source shows what unicorn jasper looks like. Only use a photo of a piece whose seller names the material, and caption it with that material, never as a generic "unicorn jasper". -->
-
 ## Unicorn Jasper Quick Facts
 
 | Fact | Unicorn jasper |

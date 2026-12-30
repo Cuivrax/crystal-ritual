@@ -37,8 +37,6 @@ sources:
 
 Cotton candy agate is a trade name for a pastel pink to peach stone that sellers describe as broken jasper cemented back together by white chalcedony, mined in Chihuahua, Mexico. Crystal guides link it to self-love, patience and resilience. The honest note is that its exact makeup is not documented by a gem lab we could find, and dyed pink agate can carry the same name.
 
-<!-- PHOTO TO FIND. HERO, a polished cotton candy agate showing peach to pink angular jasper fragments in white or gray chalcedony seams (the Mexican breccia sellers describe), not a dyed pink slice. Nothing in images_candidates.csv, images_commons_candidates.csv or image_picks_new_stones.json, and a Wikimedia Commons file search for "cotton candy agate" on 2026-11-21 returned no matching photo. Options, a photo by the owner of a piece bought with "natural color" on the receipt, or a free stock bank with a visual check. A second photo of a dyed pink agate with dye pooled in pits would help the Is It Real section. Log license, credit and visual_check before use. -->
-
 ## Cotton Candy Agate Quick Facts
 
 | Fact | Cotton candy agate |

@@ -17,6 +17,7 @@ const licenseUrl = (l) => {
 };
 const name = (slug) => stonesIndex.stones[slug]?.name || slug.replace(/-/g, ' ').replace(/\b[a-z]/g, (c) => c.toUpperCase());
 const rows = Object.entries(cutouts).filter(([, c]) => c.author && needsAttribution(c)).map(([slug, c]) => ({ name: name(slug), ...c, url: licenseUrl(c.license) })).sort((a, b) => a.name.localeCompare(b.name));
+const drawn = Object.entries(cutouts).filter(([, c]) => c.illustration).map(([slug]) => name(slug)).sort();
 const free = Object.entries(cutouts).filter(([, c]) => c.author && !needsAttribution(c)).map(([slug, c]) => ({ name: name(slug), ...c })).sort((a, b) => a.name.localeCompare(b.name));
 ---
 <Base title="Photo Credits | Crystal & Ritual" description="The photographers behind the small stone pictures on our cards, with the license of each photo." url="/sources/photo-credits/" noindexPage={true}>
@@ -27,6 +28,7 @@ const free = Object.entries(cutouts).filter(([, c]) => c.author && !needsAttribu
   <section class="section"><div class="wrap"><ul class="credit-list" role="list">
     {rows.map((c) => <li><strong>{c.name}</strong> <a href={c.source} rel="noopener">{c.author}</a>, {c.url ? <a href={c.url} rel="noopener">{c.license}</a> : c.license}</li>)}
   </ul></div></section>
+  {drawn.length > 0 && <section class="section"><div class="wrap"><h2 class="card-title">Illustrations</h2><p>These stones have no good photo we can use, so their picture is an illustration. {drawn.join(', ')}.</p></div></section>}
   {free.length > 0 && <section class="section"><div class="wrap"><h2 class="card-title">Public Domain & CC0</h2><ul class="credit-list" role="list">
     {free.map((c) => <li><strong>{c.name}</strong> <a href={c.source} rel="noopener">{c.author}</a></li>)}
   </ul></div></section>}

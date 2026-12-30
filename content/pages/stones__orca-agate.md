@@ -31,8 +31,6 @@ sources:
 
 Orca agate is a recent trade name for banded agate in black, white and gray, the colors of an orca, which one seller says comes from Madagascar. Crystal guides call it a stone of protection, grounding and calm speech, and some call it the forgiveness stone. The honest note is that its exact makeup is not documented by a gem lab we could find.
 
-<!-- PHOTO TO FIND, hero. Nothing for orca agate in images_candidates.csv (Smithsonian CC0), images_commons_candidates.csv or image_picks_new_stones.json. Ideal hero, a polished orca agate palm stone or slab showing black, white and gray bands, photographed by the owner from a piece with its label and receipt, or a free stock bank photo with a logged visual check. Caption it as a stone sold as orca agate. Do not use a photo of an orca, a generated image or a dyed agate slab. Log license, credit and visual_check before use. -->
-
 ## Orca Agate Quick Facts
 
 | Fact | Orca agate |

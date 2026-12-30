@@ -95,8 +95,8 @@ Every image has a recorded source page, author, license and retrieval date befor
 - **Wikimedia Commons.** Only public domain, CC0, CC BY and CC BY-SA files, credited with the author and the license as each [license requires](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia/licenses).
 - **USGS.** Images made by the USGS are in the public domain and credited "U.S. Geological Survey", following its credit policy.
 - **The Met.** [Open Access](https://metmuseum.github.io/) images marked public domain, for old amulets and jewels.
-- **Stock photo sites.** Unsplash, Pexels and Pixabay for everyday scenes only, a desk or a nightstand, never to show what a stone looks like.
-- **Illustrations.** Labeled "Illustration" and used for moods and rituals, never in place of a real stone.
+- **Stock photo sites.** Unsplash and Canva, for everyday scenes and for some stones, once we have checked that the picture fits the stone.
+- **Illustrations.** Labeled "Illustration" and used for moods, rituals and the few stones with no good photo we can use.
 
 We never use Mindat or RRUFF photos, and never photos from shops, Etsy, Amazon or Pinterest.
 
